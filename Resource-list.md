@@ -1,7 +1,6 @@
 
 | Icon | Resource name | Attributes |
 | ---- | ------------- | ---------- |
-
 | ![Asphalt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.64.png?raw=true "Asphalt")
 | Asphalt
 | 
