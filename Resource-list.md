@@ -33,6 +33,7 @@
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane | Oily, Seed, Woody |
 | ![Sulfur](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sulfur.64.png?raw=true "Sulfur") | Sulfur | Mineral, Solid |
 | ![Tin](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/tin.64.png?raw=true "Tin") | Tin | |
+| ![Toy](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/toy.64.png?raw=true "Toy") | Toy | Luxury |
 | ![Uraninite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uraninite.64.png?raw=true "Uraninite") | Uraninite | Mineral, Solid |
 | ![Uranium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uranium.64.png?raw=true "Uranium") | Uranium | |
 | ![Water](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/water.64.png?raw=true "Water") | Water | Liquid, Mineral |
