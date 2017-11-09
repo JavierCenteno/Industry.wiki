@@ -17,9 +17,12 @@
 | ![Pineapple](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/pineapple.64.png?raw=true "Pineapple ") | Pineapple |
 | ![Plantain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plantain.64.png?raw=true "Plantain") | Plantain |
 | ![Plastic](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plastic.64.png?raw=true "Plastic") | Plastic |
+| ![Plutonium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plutonium.64.png?raw=true "Plutonium") | Plutonium |
 | ![Rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ricegrain.64.png?raw=true "Rice") | Rice |
 | ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Salt |
 | ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Solvent |
 | ![Sugar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugar.64.png?raw=true "Sugar") | Sugar |
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane |
+| ![Uranium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uranium.64.png?raw=true "Uranium") | Uranium |
 | ![Water](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/water.64.png?raw=true "Water") | Water |
+| ![Wolframite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/wolframite.64.png?raw=true "Wolframite") | Wolframite |
