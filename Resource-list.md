@@ -10,6 +10,7 @@
 | ![Copper](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/copper.64.png?raw=true "Copper") | Copper |
 | ![Corn](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/corn.64.png?raw=true "Corn") | Corn |
 | ![Cotton](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cotton.64.png?raw=true "Cotton") | Cotton |
+| ![Cuprite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cuprite.64.png?raw=true "Cuprite") | Cuprite |
 | ![Drug](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/drug.64.png?raw=true "Drug") | Drug |
 | ![Electricity](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/electricity.64.png?raw=true "Electricity") | Electricity |
 | ![Feldspar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true "Feldspar") | Feldspar |
@@ -27,6 +28,7 @@
 | ![Rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ricegrain.64.png?raw=true "Rice") | Rice |
 | ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Salt |
 | ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Solvent |
+| ![Soybean](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/soybean.64.png?raw=true "Soybean") | Soybean |
 | ![Sugar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugar.64.png?raw=true "Sugar") | Sugar |
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane |
 | ![Sulfur](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sulfur.64.png?raw=true "Sulfur") | Sulfur |
