@@ -15,6 +15,7 @@
 | ![Feldspar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true "Feldspar") | Feldspar |
 | ![Gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "Gears") | Gears |
 | ![Glass](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/glass.64.png?raw=true "Glass") | Glass |
+| ![Hemp leaves](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaf.64.png?raw=true "Hemp leaves") | Hemp leaves |
 | ![Honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey |
 | ![Iron ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ironore.64.png?raw=true "Iron ore") | Iron ore |
 | ![Lead](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/lead.64.png?raw=true "Lead") | Lead |
@@ -24,8 +25,8 @@
 | ![Plastic](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plastic.64.png?raw=true "Plastic") | Plastic |
 | ![Plutonium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plutonium.64.png?raw=true "Plutonium") | Plutonium |
 | ![Rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ricegrain.64.png?raw=true "Rice") | Rice |
-| ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Salt |
-| ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Solvent |
+| ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Salt |
+| ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Solvent |
 | ![Sugar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugar.64.png?raw=true "Sugar") | Sugar |
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane |
 | ![Sulfur](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sulfur.64.png?raw=true "Sulfur") | Sulfur |
