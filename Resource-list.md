@@ -12,7 +12,9 @@
 | ![gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "gear") | Gears |
 | ![honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey |
 | ![petroleum](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/petroleum.64.png?raw=true "petroleum") | Petroleum|
-| ![pineapple ](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/pineapple .64.png?raw=true "pineapple ") | Pineapple |
+| ![pineapple ](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/pineapple.64.png?raw=true "pineapple ") | Pineapple |
 | ![plantain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plantain.64.png?raw=true "plantain") | Plantain |
-| ![rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/rice.64.png?raw=true "rice") | Rice |
+| ![plastic](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plastic.64.png?raw=true "plastic") | Plastic |
+| ![rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ricegrain.64.png?raw=true "rice") | Rice |
 | ![solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "solvent") | Solvent |
+| ![water](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/water.64.png?raw=true "water") | Water|
