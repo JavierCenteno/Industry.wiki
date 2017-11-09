@@ -16,6 +16,7 @@
 | ![Feldspar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true "Feldspar") | Feldspar | Soil |
 | ![Gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "Gears") | Gears | |
 | ![Glass](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/glass.64.png?raw=true "Glass") | Glass | Luxury |
+| ![Gold](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gold.64.png?raw=true "Gold") | Gold | |
 | ![Hemp leaves](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaf.64.png?raw=true "Hemp leaves") | Hemp leaves | Medicinal, Perishable |
 | ![Honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey | Luxury |
 | ![Iron ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ironore.64.png?raw=true "Iron ore") | Iron ore | Mineral, Solid |
