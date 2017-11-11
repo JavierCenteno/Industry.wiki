@@ -22,6 +22,7 @@
 | ![Honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey | Luxury |
 | ![Iron ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ironore.64.png?raw=true "Iron ore") | Iron ore | Mineral, Solid |
 | ![Lead](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/lead.64.png?raw=true "Lead") | Lead | |
+| ![Natural gas](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/naturalgas.64.png?raw=true "Natural gas") | Natural gas | |
 | ![Petroleum](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/petroleum.64.png?raw=true "Petroleum") | Petroleum | Liquid, Mineral |
 | ![Pineapple](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/pineapple.64.png?raw=true "Pineapple ") | Pineapple | Cannable, Edible, Perishable, Seed |
 | ![Plantain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plantain.64.png?raw=true "Plantain") | Plantain | Edible, Perishable, Seed |
