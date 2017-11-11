@@ -44,3 +44,4 @@
 | ![Uranium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uranium.64.png?raw=true "Uranium") | Uranium | |
 | ![Water](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/water.64.png?raw=true "Water") | Water | Liquid, Mineral |
 | ![Wolframite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/wolframite.64.png?raw=true "Wolframite") | Wolframite | Mineral, Solid |
+| ![Yarn](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/yarn.64.png?raw=true "Yarn") | Yarn | |
