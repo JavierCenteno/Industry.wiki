@@ -6,6 +6,7 @@
 | ![Brick](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/brick.64.png?raw=true "Brick") | Brick | |
 | ![Cinnabar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cinnabar.64.png?raw=true "Cinnabar") | Cinnabar | Mineral, Solid |
 | ![Clay](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/clay.64.png?raw=true "Clay") | Clay | Soil |
+| ![Coal](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/coal.64.png?raw=true "Coal") | Coal | Soil |
 | ![Coffee](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/coffeebean.64.png?raw=true "Coffee") | Coffee | Cannable, Luxury, Perishable, Seed |
 | ![Concrete](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/concrete.64.png?raw=true "Concrete") | Concrete | |
 | ![Copper](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/copper.64.png?raw=true "Copper") | Copper | |
