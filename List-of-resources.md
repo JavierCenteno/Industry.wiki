@@ -21,6 +21,7 @@
 | ![Gold](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gold.64.png?raw=true "Gold") | Gold | |
 | ![Hemp leaves](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaf.64.png?raw=true "Hemp leaves") | Hemp leaves | Medicinal, Perishable |
 | ![Honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey | Luxury |
+| ![Iron](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/iron.64.png?raw=true "Iron") | Iron | |
 | ![Iron ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ironore.64.png?raw=true "Iron ore") | Iron ore | Mineral, Solid |
 | ![Lead](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/lead.64.png?raw=true "Lead") | Lead | |
 | ![Natural gas](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/naturalgas.64.png?raw=true "Natural gas") | Natural gas | Liquid, Mineral |
