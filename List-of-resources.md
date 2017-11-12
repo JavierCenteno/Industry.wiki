@@ -32,6 +32,7 @@
 | ![Plastic](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plastic.64.png?raw=true "Plastic") | Plastic | |
 | ![Plutonium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/plutonium.64.png?raw=true "Plutonium") | Plutonium | |
 | ![Rice](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ricegrain.64.png?raw=true "Rice") | Rice | Edible, Oily, Perishable, Seed |
+| ![Rye grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ryegrain.64.png?raw=true "Rye grain") | Rye grain | Edible, Oily, Perishable, Seed |
 | ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Salt | Luxury, Mineral, Solid |
 | ![Silicon](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/silicon.64.png?raw=true "Silicon") | Silicon | |
 | ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Solvent | Luxury |
