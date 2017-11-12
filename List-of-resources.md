@@ -2,6 +2,7 @@
 | Icon | Resource name | Attributes |
 | ---- | ------------- | ---------- |
 | ![Asphalt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.64.png?raw=true "Asphalt") | Asphalt | |
+| ![Barley grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.64.png?raw=true "Barley grain") | Barley grain | Edible, Oily, Perishable, Seed |
 | ![Bauxite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.64.png?raw=true "Bauxite") | Bauxite | Mineral, Solid |
 | ![Beer](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/beer.64.png?raw=true "Beer") | Beer | Luxury |
 | ![Brick](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/brick.64.png?raw=true "Brick") | Brick | |
