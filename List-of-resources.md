@@ -25,6 +25,7 @@
 | ![Iron](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/iron.64.png?raw=true "Iron") | Iron | |
 | ![Iron ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/ironore.64.png?raw=true "Iron ore") | Iron ore | Mineral, Solid |
 | ![Lead](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/lead.64.png?raw=true "Lead") | Lead | |
+| ![Millet grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/milletgrain.64.png?raw=true "Millet grain") | Millet grain | Edible, Oily, Perishable, Seed |
 | ![Natural gas](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/naturalgas.64.png?raw=true "Natural gas") | Natural gas | Liquid, Mineral |
 | ![Petroleum](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/petroleum.64.png?raw=true "Petroleum") | Petroleum | Liquid, Mineral |
 | ![Pineapple](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/pineapple.64.png?raw=true "Pineapple ") | Pineapple | Cannable, Edible, Perishable, Seed |
