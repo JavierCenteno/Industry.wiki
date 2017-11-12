@@ -37,6 +37,7 @@
 | ![Salt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/salt.64.png?raw=true "Salt") | Salt | Luxury, Mineral, Solid |
 | ![Silicon](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/silicon.64.png?raw=true "Silicon") | Silicon | |
 | ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Solvent | Luxury |
+| ![Sorghum grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sorghumgrain.64.png?raw=true "Sorghum grain") | Sorghum grain | Edible, Oily, Perishable, Seed |
 | ![Soybean](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/soybean.64.png?raw=true "Soybean") | Soybean | Cannable, Edible, Oily, Perishable, Seed |
 | ![Sugar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugar.64.png?raw=true "Sugar") | Sugar | Luxury |
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane | Oily, Seed, Woody |
