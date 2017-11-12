@@ -45,5 +45,6 @@
 | ![Uraninite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uraninite.64.png?raw=true "Uraninite") | Uraninite | Mineral, Solid |
 | ![Uranium](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/uranium.64.png?raw=true "Uranium") | Uranium | |
 | ![Water](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/water.64.png?raw=true "Water") | Water | Liquid, Mineral |
+| ![Wheat grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/wheatgrain.64.png?raw=true "Wheat grain") | Wheat grain | Edible, Oily, Perishable, Seed |
 | ![Wolframite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/wolframite.64.png?raw=true "Wolframite") | Wolframite | Mineral, Solid |
 | ![Yarn](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/yarn.64.png?raw=true "Yarn") | Yarn | |
