@@ -16,6 +16,7 @@
 | ![Cotton](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cotton.64.png?raw=true "Cotton") | Cotton | Fibrous |
 | ![Cuprite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cuprite.64.png?raw=true "Cuprite") | Cuprite | Mineral, Solid |
 | ![Drug](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/drug.64.png?raw=true "Drug") | Drug | Luxury |
+| ![Eggs](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/egg.64.png?raw=true "Eggs") | Eggs | Edible, Perishable, Seed |
 | ![Electricity](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/electricity.64.png?raw=true "Electricity") | Electricity | |
 | ![Feldspar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true "Feldspar") | Feldspar | Soil |
 | ![Gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "Gears") | Gears | |
