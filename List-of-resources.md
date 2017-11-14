@@ -43,6 +43,7 @@
 | ![Solvent](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/solvent.64.png?raw=true "Solvent") | Solvent | Luxury |
 | ![Sorghum grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sorghumgrain.64.png?raw=true "Sorghum grain") | Sorghum grain | Edible, Oily, Perishable, Seed |
 | ![Soybean](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/soybean.64.png?raw=true "Soybean") | Soybean | Cannable, Edible, Oily, Perishable, Seed |
+| ![Steel](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/steel.64.png?raw=true "Steel") | Steel | |
 | ![Sugar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugar.64.png?raw=true "Sugar") | Sugar | Luxury |
 | ![Sugarcane](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sugarcane.64.png?raw=true "Sugarcane") | Sugarcane | Oily, Seed, Woody |
 | ![Sulfur](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/sulfur.64.png?raw=true "Sulfur") | Sulfur | Mineral, Solid |
