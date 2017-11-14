@@ -19,6 +19,7 @@
 | ![Eggs](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/egg.64.png?raw=true "Eggs") | Eggs | Edible, Perishable, Seed |
 | ![Electricity](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/electricity.64.png?raw=true "Electricity") | Electricity | |
 | ![Feldspar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true "Feldspar") | Feldspar | Soil |
+| ![Fuel](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/fuel.64.png?raw=true "Fuel") | Fuel | |
 | ![Gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "Gears") | Gears | |
 | ![Glass](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/glass.64.png?raw=true "Glass") | Glass | Luxury |
 | ![Gold](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gold.64.png?raw=true "Gold") | Gold | |
