@@ -24,6 +24,7 @@
 | ![Gears](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gear.64.png?raw=true "Gears") | Gears | |
 | ![Glass](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/glass.64.png?raw=true "Glass") | Glass | Luxury |
 | ![Gold](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/gold.64.png?raw=true "Gold") | Gold | |
+| ![Gold ore](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/goldore.64.png?raw=true "Gold ore") | Gold ore | Mineral, Solid |
 | ![Hemp leaves](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaf.64.png?raw=true "Hemp leaves") | Hemp leaves | Medicinal, Perishable |
 | ![Honey](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/honey.64.png?raw=true "honey") | Honey | Luxury |
 | ![Iron](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/iron.64.png?raw=true "Iron") | Iron | |
