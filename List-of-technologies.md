@@ -1,46 +1,46 @@
 
-| Era | Technology | Unlocks |
-| --- | ---------- | ------- |
-| Era of Workshops | Aquadynamics | Clipper |
-| Era of Workshops | Electric machine | |
-| Era of Workshops | Innoculation | |
-| Era of Workshops | Fractionary reserve | |
-| Era of Workshops | Octant | |
-| Era of Workshops | Semaphores | |
-| Era of Workshops | Semi-automated loom | |
-| Era of Workshops | Spinning jenny | |
-| Era of Workshops | Steam pump | Rig, Water pump, Well |
-| Era of Workshops | Stock | |
-| Era of Workshops | Taxonomy | |
-| First Industrial Revolution | Achromat | |
-| First Industrial Revolution | Automated loom | |
-| First Industrial Revolution | Biology | |
-| First Industrial Revolution | Chemistry | |
-| First Industrial Revolution | Condonimium | |
-| First Industrial Revolution | Spinning mule | |
-| First Industrial Revolution | Steam engine | |
-| First Industrial Revolution | Trade unions | |
-| First Industrial Revolution | Vaccines | |
-| First Industrial Revolution | Voltaic pile | |
-| Contemporary Era | Anesthesia | |
-| Contemporary Era | Assembly line | |
-| Contemporary Era | Canning | Cannery |
-| Contemporary Era | Cathode rays | |
-| Contemporary Era | Cell theory | |
-| Contemporary Era | Dynamo | Coal plant, Fuel plant |
+| Era | Technology | Requirements | Unlocks |
+| --- | ---------- | ------------ | ------- |
+| Era of Workshops | | Aquadynamics | Clipper |
+| Era of Workshops | | Electric machine | |
+| Era of Workshops | | Innoculation | |
+| Era of Workshops | | Fractionary reserve | |
+| Era of Workshops | | Octant | |
+| Era of Workshops | | Semaphores | |
+| Era of Workshops | | Semi-automated loom | |
+| Era of Workshops | | Spinning jenny | |
+| Era of Workshops | | Steam pump | Rig, Water pump, Well |
+| Era of Workshops | | Stock | |
+| Era of Workshops | | Taxonomy | |
+| First Industrial Revolution | Octant | Achromat | |
+| First Industrial Revolution | Semi-automated loom | Automated loom | |
+| First Industrial Revolution | Taxonomy | Biology | |
+| First Industrial Revolution | Steam pump | Chemistry | |
+| First Industrial Revolution | Stock | Condonimium | |
+| First Industrial Revolution | Spinning jenny, Steam engine | Spinning mule | |
+| First Industrial Revolution | Steam pump | Steam engine | |
+| First Industrial Revolution | Steam engine | Trade unions | |
+| First Industrial Revolution | Innoculation | Vaccines | |
+| First Industrial Revolution | Electric machine | Voltaic pile | |
+| Contemporary Era | Chemistry | Anesthesia | |
+| Contemporary Era | Steam engine | Assembly line | |
+| Contemporary Era | Biology | Canning | Cannery |
+| Contemporary Era | Dynamo | Cathode rays | |
+| Contemporary Era | Biology, Vaccines | Cell theory | |
+| Contemporary Era | Steam engine, Voltaic pile | Dynamo | Coal plant, Fuel plant |
 | Contemporary Era | Ideal gas law | Research balloon |
-| Contemporary Era | Inheritance | |
-| Contemporary Era | Internal combustion | |
-| Contemporary Era | Locomotive | Railway |
-| Contemporary Era | Microcredits | |
-| Contemporary Era | Refining | Oil refinery |
-| Contemporary Era | Ring spinner | |
-| Contemporary Era | Separation of powers | Parliament |
-| Contemporary Era | Socialism | |
-| Contemporary Era | Spectroscopy | |
-| Contemporary Era | Telegraph | Communication line |
-| Contemporary Era | Vulcanization | Tire factory |
-| Contemporary Era | Wood pulp | |
+| Contemporary Era | Biology | Inheritance | |
+| Contemporary Era | Steam engine | Internal combustion | |
+| Contemporary Era | Steam engine | Locomotive | Railway |
+| Contemporary Era | Trade unions | Microcredits | |
+| Contemporary Era | Chemistry | Refining | Oil refinery |
+| Contemporary Era | Spinning mule | Ring spinner | |
+| Contemporary Era | Trade unions | Separation of powers | Parliament |
+| Contemporary Era | Trade unions | Socialism | |
+| Contemporary Era | Achromat | Spectroscopy | |
+| Contemporary Era | Semaphores, Voltaic pile | Telegraph | Communication line |
+| Contemporary Era | Chemistry | Vulcanization | Tire factory |
+| Contemporary Era | Chemistry | Wood pulp | |
 | Second Industrial Revolution | Aerodynamics | |
 | Second Industrial Revolution | Alternating current | Substation |
 | Second Industrial Revolution | Analytical engine | |
