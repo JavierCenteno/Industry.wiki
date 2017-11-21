@@ -1,0 +1,1 @@
+Features represent immobile elements of a map. Their main difference with buildings is that they have no workers and may have variable sizes.
