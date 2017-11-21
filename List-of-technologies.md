@@ -1,11 +1,128 @@
 
 | Era | Technology |
 | --- | ---------- |
-| Era of Workshops | |
-| First Industrial Revolution | |
-| Contemporary Era | |
-| Second Industrial Revolution | |
-| The Great Depression | |
-| Digital Era | |
-| Information Era | |
-| Space Era | |
+| Era of Workshops | Aquadynamics |
+| Era of Workshops | Electric machine |
+| Era of Workshops | Innoculation |
+| Era of Workshops | Fractionary reserve |
+| Era of Workshops | Octant |
+| Era of Workshops | Semaphores |
+| Era of Workshops | Semi-automated loom |
+| Era of Workshops | Spinning jenny |
+| Era of Workshops | Steam pump |
+| Era of Workshops | Stock |
+| Era of Workshops | Taxonomy |
+| First Industrial Revolution | Achromat |
+| First Industrial Revolution | Automated loom |
+| First Industrial Revolution | Biology |
+| First Industrial Revolution | Chemistry |
+| First Industrial Revolution | Condonimium |
+| First Industrial Revolution | Spinning mule |
+| First Industrial Revolution | Steam engine |
+| First Industrial Revolution | Trade unions |
+| First Industrial Revolution | Vaccines |
+| First Industrial Revolution | Voltaic pile |
+| Contemporary Era | Anesthesia |
+| Contemporary Era | Assembly line |
+| Contemporary Era | Canning |
+| Contemporary Era | Cathode rays |
+| Contemporary Era | Cell theory |
+| Contemporary Era | Dynamo |
+| Contemporary Era | Ideal gas law |
+| Contemporary Era | Inheritance |
+| Contemporary Era | Internal combustion |
+| Contemporary Era | Locomotive |
+| Contemporary Era | Microcredits |
+| Contemporary Era | Refining |
+| Contemporary Era | Ring spinner |
+| Contemporary Era | Separation of powers |
+| Contemporary Era | Socialism |
+| Contemporary Era | Spectroscopy |
+| Contemporary Era | Telegraph |
+| Contemporary Era | Vulcanization |
+| Contemporary Era | Wood pulp |
+| Second Industrial Revolution | Aerodynamics |
+| Second Industrial Revolution | Alternating current |
+| Second Industrial Revolution | Analytical engine |
+| Second Industrial Revolution | Biochemistry |
+| Second Industrial Revolution | Electrorefining |
+| Second Industrial Revolution | Epidemiology |
+| Second Industrial Revolution | Evolution |
+| Second Industrial Revolution | Froth flotation |
+| Second Industrial Revolution | Hydroponics |
+| Second Industrial Revolution | Mandatory education |
+| Second Industrial Revolution | Microbiology |
+| Second Industrial Revolution | Monorail |
+| Second Industrial Revolution | Neurobiology |
+| Second Industrial Revolution | Optical fiber |
+| Second Industrial Revolution | Phosphate fertilizer |
+| Second Industrial Revolution | Photography |
+| Second Industrial Revolution | Plastic |
+| Second Industrial Revolution | Psychology |
+| Second Industrial Revolution | Public healthcare |
+| Second Industrial Revolution | Quantum mechanics |
+| Second Industrial Revolution | Social security |
+| Second Industrial Revolution | Steel |
+| Second Industrial Revolution | Steerable airship |
+| Second Industrial Revolution | Turbine |
+| Second Industrial Revolution | Telephone |
+| Second Industrial Revolution | Typewriter |
+| Second Industrial Revolution | X-ray |
+| The Great Depression | Antibiotics |
+| The Great Depression | Autogyro |
+| The Great Depression | Combined cycle |
+| The Great Depression | Electrochlorination |
+| The Great Depression | Mass–energy equivalence |
+| The Great Depression | Flight |
+| The Great Depression | Float glass |
+| The Great Depression | Genetics |
+| The Great Depression | Jet engine |
+| The Great Depression | Laparoscope |
+| The Great Depression | Laser |
+| The Great Depression | Minimum wage |
+| The Great Depression | Molecular biology |
+| The Great Depression | Nitrogen fertilizer |
+| The Great Depression | Radio |
+| The Great Depression | Robotics |
+| The Great Depression | Oncology |
+| The Great Depression | Paper recycling |
+| The Great Depression | Prosthetics |
+| The Great Depression | Rigid airship |
+| The Great Depression | Social engineering |
+| The Great Depression | Standard container |
+| The Great Depression | Subway |
+| The Great Depression | Synthetic niter |
+| The Great Depression | Tabulating machine |
+| The Great Depression | Television |
+| The Great Depression | Transistor |
+| Digital Era | 3D printing |
+| Digital Era | Active optics |
+| Digital Era | Computer |
+| Digital Era | Cybernetics |
+| Digital Era | Genetic engineering |
+| Digital Era | GPS |
+| Digital Era | The internet |
+| Digital Era | Maglev |
+| Digital Era | Nuclear fussion |
+| Digital Era | Open-end spinning |
+| Digital Era | Organ transplants |
+| Digital Era | Plastic recycling |
+| Digital Era | Rocket engine |
+| Digital Era | Social market |
+| Digital Era | Telomeres |
+| Information Era | Artificial organs |
+| Information Era | Artificial sapience |
+| Information Era | Brain-computer interfaces |
+| Information Era | Cold fusion |
+| Information Era | CRISPR |
+| Information Era | Cyborgs |
+| Information Era | Drones |
+| Information Era | Graphene |
+| Information Era | Immortality |
+| Information Era | Nanotechnology |
+| Information Era | Quantum computer |
+| Information Era | Quantum teleportation |
+| Information Era | Stem cells |
+| Information Era | Synthetic genome |
+| Information Era | Universal income |
+| Space Era | Theory of everything |
