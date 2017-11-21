@@ -45,32 +45,32 @@
 | Second Industrial Revolution | Alternating current | Dynamo | Substation |
 | Second Industrial Revolution | Analytical engine | Automated loom, Assembly line | |
 | Second Industrial Revolution | Biochemistry | Anesthesia, Cell theory, Refining | |
-| Second Industrial Revolution | Electrorefining | |
-| Second Industrial Revolution | Epidemiology | |
-| Second Industrial Revolution | Evolution | |
-| Second Industrial Revolution | Froth flotation | |
-| Second Industrial Revolution | Hydroponics | |
-| Second Industrial Revolution | Mandatory education | |
-| Second Industrial Revolution | Microbiology | |
-| Second Industrial Revolution | Monorail | |
-| Second Industrial Revolution | Neurobiology | |
-| Second Industrial Revolution | Optical fiber | |
-| Second Industrial Revolution | Phosphate fertilizer | |
-| Second Industrial Revolution | Photography | |
-| Second Industrial Revolution | Plastic | |
-| Second Industrial Revolution | Psychology | |
-| Second Industrial Revolution | Public healthcare | |
-| Second Industrial Revolution | Quantum mechanics | |
-| Second Industrial Revolution | Social security | |
-| Second Industrial Revolution | Steel | Steel mill |
-| Second Industrial Revolution | Steerable airship | Blimp |
-| Second Industrial Revolution | Turbine | |
-| Second Industrial Revolution | Telephone | |
-| Second Industrial Revolution | Typewriter | |
-| Second Industrial Revolution | X-ray | |
-| The Great Depression | Antibiotics | |
-| The Great Depression | Autogyro | |
-| The Great Depression | Combined cycle | |
+| Second Industrial Revolution | Electrorefining | Alternating current, Froth flotation, Refining | |
+| Second Industrial Revolution | Epidemiology | Microbiology | |
+| Second Industrial Revolution | Evolution | Inheritance | |
+| Second Industrial Revolution | Froth flotation | Refining | |
+| Second Industrial Revolution | Hydroponics | Biochemistry, Froth flotation | |
+| Second Industrial Revolution | Mandatory education | Socialism | |
+| Second Industrial Revolution | Microbiology | Canning, Cell theory |
+| Second Industrial Revolution | Monorail | Aerodynamics, Alternating current, Locomotive |
+| Second Industrial Revolution | Neurobiology | Cell theory |
+| Second Industrial Revolution | Optical fiber | Cathode rays, Spectroscopy |
+| Second Industrial Revolution | Phosphate fertilizer | Refining |
+| Second Industrial Revolution | Photography | Refining, Spectroscopy |
+| Second Industrial Revolution | Plastic | Refining, Vulcanization |
+| Second Industrial Revolution | Psychology | Neurobiology |
+| Second Industrial Revolution | Public healthcare | Socialism |
+| Second Industrial Revolution | Quantum mechanics | Cathode rays, Spectroscopy |
+| Second Industrial Revolution | Social security | Socialism |
+| Second Industrial Revolution | Steel | Refining | Steel mill |
+| Second Industrial Revolution | Steerable airship | Ideal gas law, Internal combustion | Blimp |
+| Second Industrial Revolution | Turbine | Alternating current | |
+| Second Industrial Revolution | Telephone | Telegraph | |
+| Second Industrial Revolution | Typewriter | Assembly line | |
+| Second Industrial Revolution | X-ray | Cathode rays, Spectroscopy | |
+| The Great Depression | Antibiotics | Biochemistry, Microbiology | |
+| The Great Depression | Autogyro | Aerodynamics, Steerable airship, Turbine |
+| The Great Depression | Combined cycle | Turbine | Gas plant |
 | The Great Depression | Electrochlorination | |
 | The Great Depression | Mass–energy equivalence | Nuclear bomb, Nuclear plant |
 | The Great Depression | Flight | |
