@@ -1,6 +1,7 @@
-Welcome to the Industry wiki!
+Industry is a strategic game of city building and resource management made in java.  
 
 Basic objects
+* [Feature](./Feature "Feature")
 * [Knot](./Knot "Knot")
 
 Main pages:
