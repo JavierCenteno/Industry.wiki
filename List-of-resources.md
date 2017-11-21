@@ -1,7 +1,8 @@
 
 | Icon | Resource name | Attributes |
 | ---- | ------------- | ---------- |
-| ![Asphalt](/../../../asphalt.64.png "Asphalt") | Asphalt | |
+| ![Asphalt](/../Industry/blob/master/data/graphic/resource/asphalt.64.png "Asphalt") | Asphalt | |
+| ![Asphalt](/../../Industry/blob/master/data/graphic/resource/asphalt.64.png "Asphalt") | Asphalt | |
 | ![Barley grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.64.png?raw=true "Barley grain") | Barley grain | Edible, Oily, Perishable, Seed |
 | ![Bauxite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.64.png?raw=true "Bauxite") | Bauxite | Mineral, Solid |
 | ![Beer](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/beer.64.png?raw=true "Beer") | Beer | Luxury |
