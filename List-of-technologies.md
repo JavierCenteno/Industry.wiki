@@ -71,58 +71,58 @@
 | The Great Depression | Antibiotics | Biochemistry, Microbiology | |
 | The Great Depression | Autogyro | Aerodynamics, Steerable airship, Turbine |
 | The Great Depression | Combined cycle | Turbine | Gas plant |
-| The Great Depression | Electrochlorination | |
-| The Great Depression | Mass–energy equivalence | Nuclear bomb, Nuclear plant |
-| The Great Depression | Flight | |
-| The Great Depression | Float glass | |
-| The Great Depression | Genetics | |
-| The Great Depression | Jet engine | |
-| The Great Depression | Laparoscope | |
-| The Great Depression | Laser | |
-| The Great Depression | Minimum wage | |
-| The Great Depression | Molecular biology | |
-| The Great Depression | Nitrogen fertilizer | |
-| The Great Depression | Radio | Radio station |
-| The Great Depression | Robotics | |
-| The Great Depression | Oncology | |
-| The Great Depression | Paper recycling | |
-| The Great Depression | Prosthetics | |
-| The Great Depression | Rigid airship | Zeppelin |
-| The Great Depression | Social engineering | |
-| The Great Depression | Standard container | |
-| The Great Depression | Subway | |
-| The Great Depression | Synthetic niter | |
-| The Great Depression | Tabulating machine | |
-| The Great Depression | Television | TV station |
-| The Great Depression | Transistor | |
-| Digital Era | 3D printing | |
-| Digital Era | Active optics | |
-| Digital Era | Computer | |
-| Digital Era | Cybernetics | |
-| Digital Era | Genetic engineering | |
-| Digital Era | GPS | |
-| Digital Era | The internet | |
-| Digital Era | Maglev | |
-| Digital Era | Nuclear fussion | Hydrogen bomb |
-| Digital Era | Open-end spinning | |
-| Digital Era | Organ transplants | |
-| Digital Era | Plastic recycling | |
-| Digital Era | Rocket engine | Intercontinental missile, Space program |
-| Digital Era | Social market | |
-| Digital Era | Telomeres | |
-| Information Era | Artificial organs | |
-| Information Era | Artificial sapience | |
-| Information Era | Brain-computer interfaces | |
-| Information Era | Cold fusion | Fusion plant |
-| Information Era | CRISPR | |
-| Information Era | Cyborgs | |
-| Information Era | Drones | |
-| Information Era | Graphene | |
-| Information Era | Immortality | |
-| Information Era | Nanotechnology | |
-| Information Era | Quantum computer | |
-| Information Era | Quantum teleportation | |
-| Information Era | Stem cells | |
-| Information Era | Synthetic genome | |
-| Information Era | Universal income | |
-| Space Era | Theory of everything | |
+| The Great Depression | Electrochlorination | Electrorefining, Epidemiology | |
+| The Great Depression | Mass–energy equivalence | Quantum mechanics | Nuclear bomb, Nuclear plant |
+| The Great Depression | Flight | Aerodynamics, Steerable airship | |
+| The Great Depression | Float glass | Steel | |
+| The Great Depression | Genetics | Biochemistry, Evolution | |
+| The Great Depression | Jet engine | Flight, Turbine |
+| The Great Depression | Laparoscope | Biochemistry, Optical fiber, X-ray | |
+| The Great Depression | Laser | Mass–energy equivalence, Optical fiber, X-ray | |
+| The Great Depression | Minimum wage | Mandatory education, Public healthcare, Social security | |
+| The Great Depression | Molecular biology | Biochemistry | |
+| The Great Depression | Nitrogen fertilizer | Phosphate fertilizer | |
+| The Great Depression | Radio | Spectroscopy, Telephone | Radio station |
+| The Great Depression | Robotics | Tabulating machine | |
+| The Great Depression | Oncology | Biochemistry | |
+| The Great Depression | Paper recycling | Electrorefining, Froth flotation | |
+| The Great Depression | Prosthetics | Robotics | |
+| The Great Depression | Rigid airship | Steerable airship | Zeppelin |
+| The Great Depression | Social engineering | Psychology | |
+| The Great Depression | Standard container | Steel | |
+| The Great Depression | Subway | Monorail | |
+| The Great Depression | Synthetic niter | Phosphate fertilizer  | |
+| The Great Depression | Tabulating machine | Alternating current, Analytical engine, Typewriter | |
+| The Great Depression | Television | Cathode rays, Photography, Radio | TV station |
+| The Great Depression | Transistor | Alternating current | |
+| Digital Era | 3D printing | Computer, Plastic | |
+| Digital Era | Active optics | Computer, Television | |
+| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | |
+| Digital Era | Cybernetics | Computer, Neurobiology, Radio, Robotics | |
+| Digital Era | Genetic engineering | Genetics, Molecular biology | |
+| Digital Era | GPS | Rocket engine | |
+| Digital Era | The internet | Computer, Radio | |
+| Digital Era | Maglev | Subway | |
+| Digital Era | Nuclear fussion | Mass–energy equivalence | Hydrogen bomb |
+| Digital Era | Open-end spinning | Ring spinner, Transistor | |
+| Digital Era | Organ transplants | Antibiotics, Prosthetics | |
+| Digital Era | Plastic recycling | Paper recycling, Plastic | |
+| Digital Era | Rocket engine | Jet engine | Intercontinental missile, Space program |
+| Digital Era | Social market | Minimum wage | |
+| Digital Era | Telomeres | Oncology | |
+| Information Era | Artificial organs | Organ transplants, Prosthetics | |
+| Information Era | Artificial sapience | Cybernetics | |
+| Information Era | Brain-computer interfaces | Cybernetics | |
+| Information Era | Cold fusion | Nuclear fusion | Fusion plant |
+| Information Era | CRISPR | Genetic engineering | |
+| Information Era | Cyborgs | Artificial organs, Artificial sapience, Brain-computer interfaces | |
+| Information Era | Drones | Autogyro, Flight, GPS, Rigid Airship | |
+| Information Era | Graphene | Computer, Plastic recycling, Steel | |
+| Information Era | Immortality | Nanotechnology, Stem cells, Telomeres | |
+| Information Era | Nanotechnology | Graphene | |
+| Information Era | Quantum computer | Computer, Nuclear fusion | |
+| Information Era | Quantum teleportation | Internet, Nuclear fusion | |
+| Information Era | Stem cells | Organ transplants | |
+| Information Era | Synthetic genome | Genetic engineering | |
+| Information Era | Universal income | Social market | |
+| Space Era | Theory of everything | All other technologies | |
