@@ -138,11 +138,23 @@
 		</tr>
 	</thead>
 	<tbody>
-		<tr>
+		<tr style="background-color:#ffcccc;color:#cc0000;">
 			<td>Era of Workshops</td>
 			<td>Aquadynamics</td>
 			<td></td>
 			<td>Clipper</td>
+		</tr>
+		<tr style="background-color:#ffffcc;color:#cccc00;">
+			<td>First Industrial Revolution</td>
+			<td>Achromat</td>
+			<td>Octant</td>
+			<td></td>
+		</tr>
+		<tr style="background-color:#ccffcc;color:#00cc00;">
+			<td>Contemporary Era</td>
+			<td>Anesthesia</td>
+			<td>Chemistry</td>
+			<td></td>
 		</tr>
 	</tbody>
 </table>
