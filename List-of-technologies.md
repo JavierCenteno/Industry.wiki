@@ -126,3 +126,23 @@
 | Information Era | Synthetic genome | Genetic engineering | |
 | Information Era | Universal income | Social market | |
 | Space Era | Theory of everything | All other technologies | |
+
+
+<table>
+	<thead>
+		<tr>
+			<th>Era</th>
+			<th>Technology</th>
+			<th>Unlocks</th>
+			<th>Technology</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Era of Workshops</td>
+			<td>Aquadynamics</td>
+			<td></td>
+			<td>Clipper</td>
+		</tr>
+	</tbody>
+</table>
