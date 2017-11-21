@@ -9,7 +9,7 @@
 | Era of Workshops | Semaphores | |
 | Era of Workshops | Semi-automated loom | |
 | Era of Workshops | Spinning jenny | |
-| Era of Workshops | Steam pump | |
+| Era of Workshops | Steam pump | Rig, Water pump, Well |
 | Era of Workshops | Stock | |
 | Era of Workshops | Taxonomy | |
 | First Industrial Revolution | Achromat | |
@@ -27,7 +27,7 @@
 | Contemporary Era | Canning | Cannery |
 | Contemporary Era | Cathode rays | |
 | Contemporary Era | Cell theory | |
-| Contemporary Era | Dynamo | |
+| Contemporary Era | Dynamo | Coal plant, Fuel plant |
 | Contemporary Era | Ideal gas law | Research balloon |
 | Contemporary Era | Inheritance | |
 | Contemporary Era | Internal combustion | |
@@ -39,7 +39,7 @@
 | Contemporary Era | Socialism | |
 | Contemporary Era | Spectroscopy | |
 | Contemporary Era | Telegraph | Communication line |
-| Contemporary Era | Vulcanization | |
+| Contemporary Era | Vulcanization | Tire factory |
 | Contemporary Era | Wood pulp | |
 | Second Industrial Revolution | Aerodynamics | |
 | Second Industrial Revolution | Alternating current | Substation |
@@ -72,7 +72,7 @@
 | The Great Depression | Autogyro | |
 | The Great Depression | Combined cycle | |
 | The Great Depression | Electrochlorination | |
-| The Great Depression | Mass–energy equivalence | |
+| The Great Depression | Mass–energy equivalence | Nuclear bomb, Nuclear plant |
 | The Great Depression | Flight | |
 | The Great Depression | Float glass | |
 | The Great Depression | Genetics | |
@@ -103,11 +103,11 @@
 | Digital Era | GPS | |
 | Digital Era | The internet | |
 | Digital Era | Maglev | |
-| Digital Era | Nuclear fussion | |
+| Digital Era | Nuclear fussion | Hydrogen bomb |
 | Digital Era | Open-end spinning | |
 | Digital Era | Organ transplants | |
 | Digital Era | Plastic recycling | |
-| Digital Era | Rocket engine | |
+| Digital Era | Rocket engine | Intercontinental missile, Space program |
 | Digital Era | Social market | |
 | Digital Era | Telomeres | |
 | Information Era | Artificial organs | |
