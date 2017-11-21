@@ -1,50 +1,50 @@
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Era of Workshops | | Aquadynamics | Clipper |
-| Era of Workshops | | Electric machine | |
-| Era of Workshops | | Innoculation | |
-| Era of Workshops | | Fractionary reserve | |
-| Era of Workshops | | Octant | |
-| Era of Workshops | | Semaphores | |
-| Era of Workshops | | Semi-automated loom | |
-| Era of Workshops | | Spinning jenny | |
-| Era of Workshops | | Steam pump | Rig, Water pump, Well |
-| Era of Workshops | | Stock | |
-| Era of Workshops | | Taxonomy | |
-| First Industrial Revolution | Octant | Achromat | |
-| First Industrial Revolution | Semi-automated loom | Automated loom | |
-| First Industrial Revolution | Taxonomy | Biology | |
-| First Industrial Revolution | Steam pump | Chemistry | |
-| First Industrial Revolution | Stock | Condonimium | |
-| First Industrial Revolution | Spinning jenny, Steam engine | Spinning mule | |
-| First Industrial Revolution | Steam pump | Steam engine | |
-| First Industrial Revolution | Steam engine | Trade unions | |
-| First Industrial Revolution | Innoculation | Vaccines | |
-| First Industrial Revolution | Electric machine | Voltaic pile | |
-| Contemporary Era | Chemistry | Anesthesia | |
-| Contemporary Era | Steam engine | Assembly line | |
-| Contemporary Era | Biology | Canning | Cannery |
-| Contemporary Era | Dynamo | Cathode rays | |
-| Contemporary Era | Biology, Vaccines | Cell theory | |
-| Contemporary Era | Steam engine, Voltaic pile | Dynamo | Coal plant, Fuel plant |
-| Contemporary Era | Ideal gas law | Research balloon |
-| Contemporary Era | Biology | Inheritance | |
-| Contemporary Era | Steam engine | Internal combustion | |
-| Contemporary Era | Steam engine | Locomotive | Railway |
-| Contemporary Era | Trade unions | Microcredits | |
-| Contemporary Era | Chemistry | Refining | Oil refinery |
-| Contemporary Era | Spinning mule | Ring spinner | |
-| Contemporary Era | Trade unions | Separation of powers | Parliament |
-| Contemporary Era | Trade unions | Socialism | |
-| Contemporary Era | Achromat | Spectroscopy | |
-| Contemporary Era | Semaphores, Voltaic pile | Telegraph | Communication line |
-| Contemporary Era | Chemistry | Vulcanization | Tire factory |
-| Contemporary Era | Chemistry | Wood pulp | |
-| Second Industrial Revolution | Aerodynamics | |
-| Second Industrial Revolution | Alternating current | Substation |
-| Second Industrial Revolution | Analytical engine | |
-| Second Industrial Revolution | Biochemistry | |
+| Era of Workshops | Aquadynamics | | Clipper |
+| Era of Workshops | Electric machine | | |
+| Era of Workshops | Innoculation | | |
+| Era of Workshops | Fractionary reserve | | |
+| Era of Workshops | Octant | | |
+| Era of Workshops | Semaphores | | |
+| Era of Workshops | Semi-automated loom | | |
+| Era of Workshops | Spinning jenny | | |
+| Era of Workshops | Steam pump | | Rig, Water pump, Well |
+| Era of Workshops | Stock | | |
+| Era of Workshops | Taxonomy | | |
+| First Industrial Revolution | Achromat | Octant | |
+| First Industrial Revolution | Automated loom | Semi-automated loom | |
+| First Industrial Revolution | Biology | Taxonomy | |
+| First Industrial Revolution | Chemistry | Steam pump | |
+| First Industrial Revolution | Condonimium | Stock | |
+| First Industrial Revolution | Spinning mule | Spinning jenny, Steam engine | |
+| First Industrial Revolution | Steam engine | Steam pump | |
+| First Industrial Revolution | Trade unions | Steam engine | |
+| First Industrial Revolution | Vaccines | Innoculation | |
+| First Industrial Revolution | Voltaic pile | Electric machine | |
+| Contemporary Era | Anesthesia | Chemistry | |
+| Contemporary Era | Assembly line | Steam engine | |
+| Contemporary Era | Canning | Biology | Cannery |
+| Contemporary Era | Cathode rays | Dynamo | |
+| Contemporary Era | Cell theory | Biology, Vaccines | |
+| Contemporary Era | Dynamo | Steam engine, Voltaic pile | Coal plant, Fuel plant |
+| Contemporary Era | Ideal gas law | Chemistry | Research balloon |
+| Contemporary Era | Inheritance | Biology | |
+| Contemporary Era | Internal combustion | Steam engine | |
+| Contemporary Era | Locomotive | Steam engine | Railway |
+| Contemporary Era | Microcredits | Trade unions | |
+| Contemporary Era | Refining | Chemistry | Oil refinery |
+| Contemporary Era | Ring spinner | Spinning mule | |
+| Contemporary Era | Separation of powers | Trade unions | Parliament |
+| Contemporary Era | Socialism | Trade unions | |
+| Contemporary Era | Spectroscopy | Achromat | |
+| Contemporary Era | Telegraph | Semaphores, Voltaic pile | Communication line |
+| Contemporary Era | Vulcanization | Chemistry | Tire factory |
+| Contemporary Era | Wood pulp | Chemistry | |
+| Second Industrial Revolution | Aerodynamics | Acuadynamics, Internal combustion | |
+| Second Industrial Revolution | Alternating current | Dynamo | Substation |
+| Second Industrial Revolution | Analytical engine | Automated loom, Assembly line | |
+| Second Industrial Revolution | Biochemistry | Anesthesia, Cell theory, Refining | |
 | Second Industrial Revolution | Electrorefining | |
 | Second Industrial Revolution | Epidemiology | |
 | Second Industrial Revolution | Evolution | |
