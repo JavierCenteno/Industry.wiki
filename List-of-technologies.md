@@ -6,7 +6,7 @@
 | Era of Workshops | Innoculation | | |
 | Era of Workshops | Fractionary reserve | | |
 | Era of Workshops | Octant | | |
-| Era of Workshops | Semaphores | | |
+| Era of Workshops | Semaphores | | Telecom tower |
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
 | Era of Workshops | Steam pump | | Rig, Water pump, Well |
@@ -106,7 +106,7 @@
 | Digital Era | Nuclear fussion | Mass–energy equivalence | Hydrogen bomb |
 | Digital Era | Open-end spinning | Ring spinner, Transistor | |
 | Digital Era | Organ transplants | Antibiotics, Prosthetics | |
-| Digital Era | Plastic recycling | Paper recycling, Plastic | |
+| Digital Era | Plastic recycling | Paper recycling, Plastic | Recycling station |
 | Digital Era | Rocket engine | Jet engine | Intercontinental missile, Space program |
 | Digital Era | Social market | Minimum wage | |
 | Digital Era | Telomeres | Oncology | |
