@@ -1,6 +1,4 @@
-# Theory of everything  
-
-*[List of technologies](./List-of-technologies "List of technologies")*  
+[*List of technologies*](./List-of-technologies "List of technologies")  
 
 Theory of everything is a Future era technology. It connects all other technologies into the ultimate explanation for everything.  
 
