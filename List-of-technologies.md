@@ -101,7 +101,7 @@
 | The Great Depression | Standard container | Steel | |
 | The Great Depression | Submachine gun | Machine gun | |
 | The Great Depression | Submarine | Steel, Steerable airship, Turbine | [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
-| The Great Depression | Subway | Monorail | [Subway line](./List-of-communications "Subway line"), [Subway station](./List-of-buildings "Subway station") |
+| The Great Depression | Subway | Monorail | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
 | The Great Depression | Synthetic niter | Phosphate fertilizer  | |
 | The Great Depression | Tabulating machine | Alternating current, Analytical engine, Typewriter | |
 | The Great Depression | Television | Cathode rays, Film, Radio | [TV station](./List-of-buildings "TV station") |
