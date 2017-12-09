@@ -109,7 +109,7 @@
 | Study | | |
 | Substation | | Alternating current |
 | Subway station | | Subway |
-| # Telecom tower | | Semaphores |
+| <div id="telecomtower" /> Telecom tower | | Semaphores |
 | Tenement | | Condonimium |
 | Tepee | | |
 | Theater | | |
