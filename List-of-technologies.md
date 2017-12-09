@@ -11,7 +11,7 @@
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
 | Era of Workshops | Steam pump | | Water pump, Well |
-| Era of Workshops | Stock | | |
+| Era of Workshops | Stock | | Stock market |
 | Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | Octant | |
 | First Industrial Revolution | Automated loom | Semi-automated loom | |
@@ -29,11 +29,11 @@
 | Contemporary Era | Canning | Biology | Cannery |
 | Contemporary Era | Cathode rays | Dynamo | |
 | Contemporary Era | Cell theory | Biology, Vaccines | |
-| Contemporary Era | Dynamo | Steam engine, Voltaic pile | Coal plant, Fuel plant |
+| Contemporary Era | Dynamo | Steam engine, Voltaic pile | Coal plant, Fuel plant, Peat plant |
 | Contemporary Era | Ideal gas law | Chemistry | Aircraft Factory, Research balloon |
 | Contemporary Era | Inheritance | Biology | |
-| Contemporary Era | Internal combustion | Steam engine | Rig |
-| Contemporary Era | Locomotive | Steam engine | Railway |
+| Contemporary Era | Internal combustion | Steam engine | Bus station, Rig, Vehicle factory |
+| Contemporary Era | Locomotive | Steam engine | Railway, Train station |
 | Contemporary Era | Microcredits | Trade unions | |
 | Contemporary Era | Refining | Chemistry | Oil refinery |
 | Contemporary Era | Rifling | Shrapnel shell | |
@@ -42,76 +42,78 @@
 | Contemporary Era | Socialism | Trade unions | |
 | Contemporary Era | Spectroscopy | Achromat | |
 | Contemporary Era | Telegraph | Semaphores, Voltaic pile | Communication line |
-| Contemporary Era | Vulcanization | Chemistry | Tire factory |
+| Contemporary Era | Vulcanization | Chemistry | Rubber factory |
 | Contemporary Era | Wood pulp | Chemistry | |
 | Second Industrial Revolution | Aerodynamics | Acuadynamics, Internal combustion | |
 | Second Industrial Revolution | Alternating current | Dynamo | Substation |
 | Second Industrial Revolution | Analytical engine | Automated loom, Assembly line | |
 | Second Industrial Revolution | Biochemistry | Anesthesia, Cell theory, Refining | |
 | Second Industrial Revolution | Dynamite | Refining | |
-| Second Industrial Revolution | Electrorefining | Alternating current, Froth flotation, Refining | |
-| Second Industrial Revolution | Epidemiology | Microbiology | |
+| Second Industrial Revolution | Electrorefining | Alternating current, Froth flotation, Refining | Pool |
+| Second Industrial Revolution | Epidemiology | Microbiology | Sewer, Waterworks |
 | Second Industrial Revolution | Evolution | Inheritance | |
+| Second Industrial Revolution | Film | Photography | Movie theater |
 | Second Industrial Revolution | Froth flotation | Refining | |
 | Second Industrial Revolution | Hydroponics | Biochemistry, Froth flotation | |
 | Second Industrial Revolution | Machine gun | Rifling | |
-| Second Industrial Revolution | Mandatory education | Socialism | |
+| Second Industrial Revolution | Mandatory education | Socialism | Elementary school, High school |
 | Second Industrial Revolution | Microbiology | Canning, Cell theory | |
 | Second Industrial Revolution | Monorail | Aerodynamics, Alternating current, Locomotive | |
 | Second Industrial Revolution | Neurobiology | Cell theory | |
 | Second Industrial Revolution | Optical fiber | Cathode rays, Spectroscopy | |
 | Second Industrial Revolution | Phosphate fertilizer | Refining | |
 | Second Industrial Revolution | Photography | Refining, Spectroscopy | |
-| Second Industrial Revolution | Plastic | Refining, Vulcanization | |
-| Second Industrial Revolution | Psychology | Neurobiology | Asylum |
+| Second Industrial Revolution | Plastic | Refining, Vulcanization | Plastic factory |
+| Second Industrial Revolution | Psychology | Neurobiology | Asylum, Psychology college |
 | Second Industrial Revolution | Public healthcare | Socialism | |
 | Second Industrial Revolution | Quantum mechanics | Cathode rays, Spectroscopy | |
 | Second Industrial Revolution | Social security | Socialism | |
 | Second Industrial Revolution | Steel | Refining | Steel mill |
 | Second Industrial Revolution | Steerable airship | Ideal gas law, Internal combustion | Blimp |
 | Second Industrial Revolution | Torpedo | Internal combustion | Ironclad, Sea platform |
-| Second Industrial Revolution | Turbine | Alternating current | |
+| Second Industrial Revolution | Turbine | Alternating current | Dam, Geothermal plant, Solar plant, Tidal Plant, Wind turbine |
 | Second Industrial Revolution | Telephone | Telegraph | |
 | Second Industrial Revolution | Typewriter | Assembly line | |
 | Second Industrial Revolution | X-ray | Cathode rays, Spectroscopy | |
-| The Great Depression | Antibiotics | Biochemistry, Microbiology | |
+| The Great Depression | Antibiotics | Biochemistry, Microbiology | Pharmaceutical factory |
 | The Great Depression | Autogyro | Aerodynamics, Steerable airship, Turbine |
 | The Great Depression | Combined cycle | Turbine | Gas plant |
 | The Great Depression | Electrochlorination | Electrorefining, Epidemiology | |
 | The Great Depression | Mass–energy equivalence | Quantum mechanics | Nuclear bomb, Nuclear plant |
 | The Great Depression | Flight | Aerodynamics, Steerable airship | |
-| The Great Depression | Float glass | Steel | |
+| The Great Depression | Float glass | Steel | Condonimium, Tower block |
 | The Great Depression | Genetics | Biochemistry, Evolution | |
 | The Great Depression | Jet engine | Flight, Torpedo, Turbine |
 | The Great Depression | Laparoscope | Biochemistry, Optical fiber, X-ray | |
 | The Great Depression | Laser | Mass–energy equivalence, Optical fiber, X-ray | |
 | The Great Depression | Minimum wage | Mandatory education, Public healthcare, Social security | |
-| The Great Depression | Molecular biology | Biochemistry | |
+| The Great Depression | Molecular biology | Biochemistry | Desalination plant |
 | The Great Depression | Nitrogen fertilizer | Phosphate fertilizer | |
 | The Great Depression | Radio | Spectroscopy, Telephone | Radio station |
 | The Great Depression | Robotics | Tabulating machine | |
 | The Great Depression | Oncology | Biochemistry | |
-| The Great Depression | Plastic explosive | Dynamite, Plastic | |
 | The Great Depression | Paper recycling | Electrorefining, Froth flotation | |
+| The Great Depression | Plastic explosive | Dynamite, Plastic | |
+| The Great Depression | Precast concrete | Condonimium, Steel | Plattenbau |
 | The Great Depression | Prosthetics | Robotics | |
 | The Great Depression | Rigid airship | Steerable airship | Zeppelin |
 | The Great Depression | Social engineering | Psychology | |
 | The Great Depression | Standard container | Steel | |
 | The Great Depression | Submachine gun | Machine gun | |
 | The Great Depression | Submarine | Steel, Steerable airship, Turbine | Subchaser, Submarine |
-| The Great Depression | Subway | Monorail | |
+| The Great Depression | Subway | Monorail | Subway station |
 | The Great Depression | Synthetic niter | Phosphate fertilizer  | |
 | The Great Depression | Tabulating machine | Alternating current, Analytical engine, Typewriter | |
-| The Great Depression | Television | Cathode rays, Photography, Radio | TV station |
+| The Great Depression | Television | Cathode rays, Film, Radio | TV station |
 | The Great Depression | Tank | Internal combustion, Steel | Tank |
-| The Great Depression | Transistor | Alternating current | |
+| The Great Depression | Transistor | Alternating current | Appliance factory, Circuit factory |
 | Digital Era | 3D printing | Computer, Plastic | |
 | Digital Era | Active optics | Computer, Television | |
 | Digital Era | Assault rifle | Submachine gun | |
-| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | Arcade |
+| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | Arcade, Computer factory |
 | Digital Era | Continuous casting | Float glass | |
 | Digital Era | Cybernetics | Computer, Neurobiology, Radio, Robotics | |
-| Digital Era | Genetic engineering | Genetics, Molecular biology | |
+| Digital Era | Genetic engineering | Genetics, Molecular biology | Genetic institute |
 | Digital Era | GPS | Rocket engine | |
 | Digital Era | The internet | Computer, Radio | |
 | Digital Era | Maglev | Subway | |
@@ -120,7 +122,7 @@
 | Digital Era | Open-end spinning | Ring spinner, Transistor | |
 | Digital Era | Organ transplants | Antibiotics, Prosthetics | |
 | Digital Era | Plastic recycling | Paper recycling, Plastic | Recycling station |
-| Digital Era | Rocket engine | Jet engine | Intercontinental missile |
+| Digital Era | Rocket engine | Jet engine | Intercontinental missile, Missile silo |
 | Digital Era | Social market | Minimum wage | |
 | Digital Era | Spaceship | Rocket engine | Space program, Spacecraft carrier |
 | Digital Era | Telomeres | Oncology | |
