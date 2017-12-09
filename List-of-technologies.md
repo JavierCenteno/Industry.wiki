@@ -10,14 +10,14 @@
 | Era of Workshops | Semaphores | | Telecom tower |
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
-| Era of Workshops | Steam pump | | Rig, Water pump, Well |
+| Era of Workshops | Steam pump | | Water pump, Well |
 | Era of Workshops | Stock | | |
 | Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | Octant | |
 | First Industrial Revolution | Automated loom | Semi-automated loom | |
 | First Industrial Revolution | Biology | Taxonomy | |
 | First Industrial Revolution | Chemistry | Steam pump | |
-| First Industrial Revolution | Condonimium | Stock | |
+| First Industrial Revolution | Condonimium | Stock | Apartments |
 | First Industrial Revolution | Shrapnel shell | Grenade | |
 | First Industrial Revolution | Spinning mule | Spinning jenny, Steam engine | |
 | First Industrial Revolution | Steam engine | Steam pump | |
@@ -25,14 +25,14 @@
 | First Industrial Revolution | Vaccines | Innoculation | |
 | First Industrial Revolution | Voltaic pile | Electric machine | |
 | Contemporary Era | Anesthesia | Chemistry | |
-| Contemporary Era | Assembly line | Steam engine | |
+| Contemporary Era | Assembly line | Steam engine | Assembly plant |
 | Contemporary Era | Canning | Biology | Cannery |
 | Contemporary Era | Cathode rays | Dynamo | |
 | Contemporary Era | Cell theory | Biology, Vaccines | |
 | Contemporary Era | Dynamo | Steam engine, Voltaic pile | Coal plant, Fuel plant |
-| Contemporary Era | Ideal gas law | Chemistry | Research balloon |
+| Contemporary Era | Ideal gas law | Chemistry | Aircraft Factory, Research balloon |
 | Contemporary Era | Inheritance | Biology | |
-| Contemporary Era | Internal combustion | Steam engine | |
+| Contemporary Era | Internal combustion | Steam engine | Rig |
 | Contemporary Era | Locomotive | Steam engine | Railway |
 | Contemporary Era | Microcredits | Trade unions | |
 | Contemporary Era | Refining | Chemistry | Oil refinery |
@@ -56,20 +56,20 @@
 | Second Industrial Revolution | Hydroponics | Biochemistry, Froth flotation | |
 | Second Industrial Revolution | Machine gun | Rifling | |
 | Second Industrial Revolution | Mandatory education | Socialism | |
-| Second Industrial Revolution | Microbiology | Canning, Cell theory |
-| Second Industrial Revolution | Monorail | Aerodynamics, Alternating current, Locomotive |
-| Second Industrial Revolution | Neurobiology | Cell theory |
-| Second Industrial Revolution | Optical fiber | Cathode rays, Spectroscopy |
-| Second Industrial Revolution | Phosphate fertilizer | Refining |
-| Second Industrial Revolution | Photography | Refining, Spectroscopy |
-| Second Industrial Revolution | Plastic | Refining, Vulcanization |
-| Second Industrial Revolution | Psychology | Neurobiology |
-| Second Industrial Revolution | Public healthcare | Socialism |
-| Second Industrial Revolution | Quantum mechanics | Cathode rays, Spectroscopy |
-| Second Industrial Revolution | Social security | Socialism |
+| Second Industrial Revolution | Microbiology | Canning, Cell theory | |
+| Second Industrial Revolution | Monorail | Aerodynamics, Alternating current, Locomotive | |
+| Second Industrial Revolution | Neurobiology | Cell theory | |
+| Second Industrial Revolution | Optical fiber | Cathode rays, Spectroscopy | |
+| Second Industrial Revolution | Phosphate fertilizer | Refining | |
+| Second Industrial Revolution | Photography | Refining, Spectroscopy | |
+| Second Industrial Revolution | Plastic | Refining, Vulcanization | |
+| Second Industrial Revolution | Psychology | Neurobiology | Asylum |
+| Second Industrial Revolution | Public healthcare | Socialism | |
+| Second Industrial Revolution | Quantum mechanics | Cathode rays, Spectroscopy | |
+| Second Industrial Revolution | Social security | Socialism | |
 | Second Industrial Revolution | Steel | Refining | Steel mill |
 | Second Industrial Revolution | Steerable airship | Ideal gas law, Internal combustion | Blimp |
-| Second Industrial Revolution | Torpedo | Internal combustion | Ironclad |
+| Second Industrial Revolution | Torpedo | Internal combustion | Ironclad, Sea platform |
 | Second Industrial Revolution | Turbine | Alternating current | |
 | Second Industrial Revolution | Telephone | Telegraph | |
 | Second Industrial Revolution | Typewriter | Assembly line | |
@@ -108,7 +108,7 @@
 | Digital Era | 3D printing | Computer, Plastic | |
 | Digital Era | Active optics | Computer, Television | |
 | Digital Era | Assault rifle | Submachine gun | |
-| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | |
+| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | Arcade |
 | Digital Era | Continuous casting | Float glass | |
 | Digital Era | Cybernetics | Computer, Neurobiology, Radio, Robotics | |
 | Digital Era | Genetic engineering | Genetics, Molecular biology | |

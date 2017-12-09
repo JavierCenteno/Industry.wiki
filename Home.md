@@ -7,5 +7,6 @@ Basic types:
 * [Unit](./Unit "Unit")
 
 Main pages:  
+* [List of buildings](./List-of-buildings "List of buildings")
 * [List of resources](./List-of-resources "List of resources")
 * [List of technologies](./List-of-technologies "List of technologies")
