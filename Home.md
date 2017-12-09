@@ -8,5 +8,7 @@ Basic types:
 
 Main pages:  
 * [List of buildings](./List-of-buildings "List of buildings")
+* [List of connections](./List-of-connections "List of connections")
 * [List of resources](./List-of-resources "List of resources")
 * [List of technologies](./List-of-technologies "List of technologies")
+* [List of units](./List-of-units "List of units")
