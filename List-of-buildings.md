@@ -31,7 +31,7 @@
 | Conventillo | | |
 | Council | | |
 | Crematorium | | |
-| Dam | | Turbine |
+| Dam | | [Turbine](./List-of-technologies "Turbine") |
 | Desalination plant | | [Molecular biology](./List-of-technologies "Molecular biology") |
 | Nightclub | | |
 | Distillery | | |
@@ -84,7 +84,7 @@
 | Plastic factory | | [Plastic](./List-of-technologies "Plastic") |
 | Plattenbau | | [Precast concrete](./List-of-technologies "Precast concrete") |
 | Politechnic college | | |
-| Pool | | Electrorefining |
+| Pool | | [Electrorefining](./List-of-technologies "Electrorefining") |
 | Psychology college | | [Psychology](./List-of-technologies "Psychology") |
 | Pub | | |
 | Quarry | | |

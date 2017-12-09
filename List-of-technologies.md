@@ -17,7 +17,7 @@
 | First Industrial Revolution | Automated loom | Semi-automated loom | |
 | First Industrial Revolution | Biology | Taxonomy | |
 | First Industrial Revolution | Chemistry | Steam pump | |
-| First Industrial Revolution | Condonimium | Stock | Apartments |
+| First Industrial Revolution | Condonimium | Stock | [Apartments](./List-of-buildings "Apartments") |
 | First Industrial Revolution | Shrapnel shell | Grenade | |
 | First Industrial Revolution | Spinning mule | Spinning jenny, Steam engine | |
 | First Industrial Revolution | Steam engine | Steam pump | |
@@ -26,7 +26,7 @@
 | First Industrial Revolution | Voltaic pile | Electric machine | |
 | Contemporary Era | Anesthesia | Chemistry | |
 | Contemporary Era | Assembly line | Steam engine | [Assembly plant](./List-of-buildings "Assembly plant") |
-| Contemporary Era | Canning | Biology | Cannery |
+| Contemporary Era | Canning | Biology | [Cannery](./List-of-buildings "Cannery") |
 | Contemporary Era | Cathode rays | Dynamo | |
 | Contemporary Era | Cell theory | Biology, Vaccines | |
 | Contemporary Era | Dynamo | Steam engine, Voltaic pile | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
@@ -70,7 +70,7 @@
 | Second Industrial Revolution | Social security | Socialism | |
 | Second Industrial Revolution | Steel | Refining | [Steel mill](./List-of-buildings "Steel mill") |
 | Second Industrial Revolution | Steerable airship | Ideal gas law, Internal combustion | [Blimp](./List-of-units "Blimp") |
-| Second Industrial Revolution | Torpedo | Internal combustion | [Ironclad](./List-of-units "Ironclad"), Sea platform |
+| Second Industrial Revolution | Torpedo | Internal combustion | [Ironclad](./List-of-units "Ironclad"), [Sea platform](./List-of-buildings "Sea platform") |
 | Second Industrial Revolution | Turbine | Alternating current | [Dam](./List-of-buildings "Dam"), [Geothermal plant](./List-of-buildings "Geothermal plant"), [Solar plant](./List-of-buildings "Solar plant"), [Tidal Plant](./List-of-buildings "Tidal Plant"), [Wind turbine](./List-of-buildings "Wind turbine") |
 | Second Industrial Revolution | Telephone | Telegraph | |
 | Second Industrial Revolution | Typewriter | Assembly line | |
