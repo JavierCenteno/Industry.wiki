@@ -7,7 +7,7 @@
 | Era of Workshops | Fractionary reserve | | |
 | Era of Workshops | Grenade | | Grenadier |
 | Era of Workshops | Octant | | |
-| Era of Workshops | Semaphores | | Telecom tower |
+| Era of Workshops | Semaphores | | [Telecom tower](./List-of-buildings#Telecom%20tower "Telecom tower") |
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
 | Era of Workshops | Steam pump | | Water pump, Well |
