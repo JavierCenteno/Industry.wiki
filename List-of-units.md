@@ -1,3 +1,3 @@
 
-| Connection | Resources | Unlocked at |
-| ---------- | --------- | ----------- |
+| Unit | Resources | Unlocked at |
+| ---- | --------- | ----------- |

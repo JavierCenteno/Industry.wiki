@@ -10,7 +10,7 @@
 | Era of Workshops | Semaphores | | [Telecom tower](./List-of-buildings "Telecom tower") |
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
-| Era of Workshops | Steam pump | | [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well") |
+| Era of Workshops | Steam pump | | [Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well") |
 | Era of Workshops | Stock | | [Stock market](./List-of-buildings "Stock market") |
 | Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | Octant | |
@@ -45,7 +45,7 @@
 | Contemporary Era | Vulcanization | Chemistry | [Rubber factory](./List-of-buildings "Rubber factory") |
 | Contemporary Era | Wood pulp | Chemistry | |
 | Second Industrial Revolution | Aerodynamics | Acuadynamics, Internal combustion | |
-| Second Industrial Revolution | Alternating current | Dynamo | [Substation](./List-of-buildings "Substation") |
+| Second Industrial Revolution | Alternating current | Dynamo | [Power line](./List-of-connections "Power line"), [Substation](./List-of-buildings "Substation") |
 | Second Industrial Revolution | Analytical engine | Automated loom, Assembly line | |
 | Second Industrial Revolution | Biochemistry | Anesthesia, Cell theory, Refining | |
 | Second Industrial Revolution | Dynamite | Refining | |
@@ -101,7 +101,7 @@
 | The Great Depression | Standard container | Steel | |
 | The Great Depression | Submachine gun | Machine gun | |
 | The Great Depression | Submarine | Steel, Steerable airship, Turbine | [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
-| The Great Depression | Subway | Monorail | [Subway station](./List-of-buildings "Subway station") |
+| The Great Depression | Subway | Monorail | [Subway line](./List-of-communications "Subway line"), [Subway station](./List-of-buildings "Subway station") |
 | The Great Depression | Synthetic niter | Phosphate fertilizer  | |
 | The Great Depression | Tabulating machine | Alternating current, Analytical engine, Typewriter | |
 | The Great Depression | Television | Cathode rays, Film, Radio | [TV station](./List-of-buildings "TV station") |
