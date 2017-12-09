@@ -13,69 +13,69 @@
 | Era of Workshops | Steam pump | | [Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well") |
 | Era of Workshops | Stock | | [Stock market](./List-of-buildings "Stock market") |
 | Era of Workshops | Taxonomy | | |
-| First Industrial Revolution | Achromat | Octant | |
-| First Industrial Revolution | Automated loom | Semi-automated loom | |
-| First Industrial Revolution | Biology | Taxonomy | |
-| First Industrial Revolution | Chemistry | Steam pump | |
-| First Industrial Revolution | Condonimium | Stock | [Apartments](./List-of-buildings "Apartments") |
-| First Industrial Revolution | Shrapnel shell | Grenade | |
-| First Industrial Revolution | Spinning mule | Spinning jenny, Steam engine | |
-| First Industrial Revolution | Steam engine | Steam pump | |
-| First Industrial Revolution | Trade unions | Steam engine | |
-| First Industrial Revolution | Vaccines | Innoculation | |
-| First Industrial Revolution | Voltaic pile | Electric machine | |
-| Contemporary Era | Anesthesia | Chemistry | |
-| Contemporary Era | Assembly line | Steam engine | [Assembly plant](./List-of-buildings "Assembly plant") |
-| Contemporary Era | Canning | Biology | [Cannery](./List-of-buildings "Cannery") |
-| Contemporary Era | Cathode rays | Dynamo | |
-| Contemporary Era | Cell theory | Biology, Vaccines | |
-| Contemporary Era | Dynamo | Steam engine, Voltaic pile | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
-| Contemporary Era | Ideal gas law | Chemistry | [Aircraft factory](./List-of-buildings "Aircraft factory"), [Research balloon](./List-of-units "Research balloon") |
-| Contemporary Era | Inheritance | Biology | |
-| Contemporary Era | Internal combustion | Steam engine | [Bus station](./List-of-buildings "Bus station"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
-| Contemporary Era | Locomotive | Steam engine | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
-| Contemporary Era | Microcredits | Trade unions | |
-| Contemporary Era | Refining | Chemistry | [Oil refinery](./List-of-buildings "Oil refinery") |
-| Contemporary Era | Rifling | Shrapnel shell | |
-| Contemporary Era | Ring spinner | Spinning mule | |
-| Contemporary Era | Separation of powers | Trade unions | [Parliament](./List-of-buildings "Parliament") |
-| Contemporary Era | Socialism | Trade unions | |
-| Contemporary Era | Spectroscopy | Achromat | |
-| Contemporary Era | Telegraph | Semaphores, Voltaic pile | [Communication line](./List-of-connections "Communication line") |
-| Contemporary Era | Vulcanization | Chemistry | [Rubber factory](./List-of-buildings "Rubber factory") |
-| Contemporary Era | Wood pulp | Chemistry | |
-| Second Industrial Revolution | Aerodynamics | Acuadynamics, Internal combustion | |
-| Second Industrial Revolution | Alternating current | Dynamo | [Power line](./List-of-connections "Power line"), [Substation](./List-of-buildings "Substation") |
-| Second Industrial Revolution | Analytical engine | Automated loom, Assembly line | |
-| Second Industrial Revolution | Biochemistry | Anesthesia, Cell theory, Refining | |
-| Second Industrial Revolution | Dynamite | Refining | |
-| Second Industrial Revolution | Electrorefining | Alternating current, Froth flotation, Refining | [Pool](./List-of-buildings "Pool") |
-| Second Industrial Revolution | Epidemiology | Microbiology | [Sewer](./List-of-connections "Sewer"), [Waterworks](./List-of-buildings "Waterworks") |
-| Second Industrial Revolution | Evolution | Inheritance | |
-| Second Industrial Revolution | Film | Photography | [Movie theater](./List-of-buildings "Movie theater") |
-| Second Industrial Revolution | Froth flotation | Refining | |
-| Second Industrial Revolution | Hydroponics | Biochemistry, Froth flotation | |
-| Second Industrial Revolution | Machine gun | Rifling | |
-| Second Industrial Revolution | Mandatory education | Socialism | [Elementary school](./List-of-buildings "Elementary school"), [High school](./List-of-buildings "High school") |
-| Second Industrial Revolution | Microbiology | Canning, Cell theory | |
-| Second Industrial Revolution | Monorail | Aerodynamics, Alternating current, Locomotive | |
-| Second Industrial Revolution | Neurobiology | Cell theory | |
-| Second Industrial Revolution | Optical fiber | Cathode rays, Spectroscopy | |
-| Second Industrial Revolution | Phosphate fertilizer | Refining | |
-| Second Industrial Revolution | Photography | Refining, Spectroscopy | |
-| Second Industrial Revolution | Plastic | Refining, Vulcanization | [Plastic factory](./List-of-buildings "Plastic factory") |
-| Second Industrial Revolution | Psychology | Neurobiology | [Asylum](./List-of-buildings "Asylum"), [Psychology college](./List-of-buildings "Psychology college") |
-| Second Industrial Revolution | Public healthcare | Socialism | |
-| Second Industrial Revolution | Quantum mechanics | Cathode rays, Spectroscopy | |
-| Second Industrial Revolution | Social security | Socialism | |
-| Second Industrial Revolution | Steel | Refining | [Steel mill](./List-of-buildings "Steel mill") |
-| Second Industrial Revolution | Steerable airship | Ideal gas law, Internal combustion | [Blimp](./List-of-units "Blimp") |
-| Second Industrial Revolution | Torpedo | Internal combustion | [Ironclad](./List-of-units "Ironclad"), [Sea platform](./List-of-buildings "Sea platform") |
-| Second Industrial Revolution | Turbine | Alternating current | [Dam](./List-of-buildings "Dam"), [Geothermal plant](./List-of-buildings "Geothermal plant"), [Solar plant](./List-of-buildings "Solar plant"), [Tidal Plant](./List-of-buildings "Tidal Plant"), [Wind turbine](./List-of-buildings "Wind turbine") |
-| Second Industrial Revolution | Telephone | Telegraph | |
-| Second Industrial Revolution | Typewriter | Assembly line | |
-| Second Industrial Revolution | X-ray | Cathode rays, Spectroscopy | |
-| The Great Depression | Antibiotics | Biochemistry, Microbiology | [Pharmaceutical factory](./List-of-buildings "Pharmaceutical factory") |
+| First Industrial Revolution | Achromat | [Octant](./List-of-technologies "Octant") | |
+| First Industrial Revolution | Automated loom | [Semi-automated loom](./List-of-technologies "Semi-automated loom") | |
+| First Industrial Revolution | Biology | [Taxonomy](./List-of-technologies "Taxonomy") | |
+| First Industrial Revolution | Chemistry | [Steam pump](./List-of-technologies "Steam pump") | |
+| First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
+| First Industrial Revolution | Shrapnel shell | [Grenade](./List-of-technologies "Grenade") | |
+| First Industrial Revolution | Spinning mule | [Spinning jenny](./List-of-technologies "Spinning jenny"), [Steam engine](./List-of-technologies "Steam engine") | |
+| First Industrial Revolution | Steam engine | [Steam pump](./List-of-technologies "Steam pump") | |
+| First Industrial Revolution | Trade unions | [Steam engine](./List-of-technologies "Steam engine") | |
+| First Industrial Revolution | Vaccines | [Innoculation](./List-of-technologies "Innoculation") | |
+| First Industrial Revolution | Voltaic pile | [Electric machine](./List-of-technologies "Electric machine") | |
+| Contemporary Era | Anesthesia | [Chemistry](./List-of-technologies "Chemistry") | |
+| Contemporary Era | Assembly line | [Steam engine](./List-of-technologies "Steam engine") | [Assembly plant](./List-of-buildings "Assembly plant") |
+| Contemporary Era | Canning | [Biology](./List-of-technologies "Biology") | [Cannery](./List-of-buildings "Cannery") |
+| Contemporary Era | Cathode rays | [Dynamo](./List-of-technologies "Dynamo") | |
+| Contemporary Era | Cell theory | [Biology](./List-of-technologies "Biology"), [Vaccines](./List-of-technologies "Vaccines") | |
+| Contemporary Era | Dynamo | [Steam engine](./List-of-technologies "Steam engine"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
+| Contemporary Era | Ideal gas law | [Chemistry](./List-of-technologies "Chemistry") | [Aircraft factory](./List-of-buildings "Aircraft factory"), [Research balloon](./List-of-units "Research balloon") |
+| Contemporary Era | Inheritance | [Biology](./List-of-technologies "Biology") | |
+| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bus station](./List-of-buildings "Bus station"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
+| Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
+| Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
+| Contemporary Era | Refining | [Chemistry](./List-of-technologies "Chemistry") | [Oil refinery](./List-of-buildings "Oil refinery") |
+| Contemporary Era | Rifling | [Shrapnel shell](./List-of-technologies "Shrapnel shell") | |
+| Contemporary Era | Ring spinner | [Spinning mule](./List-of-technologies "Spinning mule") | |
+| Contemporary Era | Separation of powers | [Trade unions](./List-of-technologies "Trade unions") | [Parliament](./List-of-buildings "Parliament") |
+| Contemporary Era | Socialism | [Trade unions](./List-of-technologies "Trade unions") | |
+| Contemporary Era | Spectroscopy | [Achromat](./List-of-technologies "Achromat") | |
+| Contemporary Era | Telegraph | [Semaphores](./List-of-technologies "Semaphores"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Communication line](./List-of-connections "Communication line") |
+| Contemporary Era | Vulcanization | [Chemistry](./List-of-technologies "Chemistry") | [Rubber factory](./List-of-buildings "Rubber factory") |
+| Contemporary Era | Wood pulp | [Chemistry](./List-of-technologies "Chemistry") | |
+| Second Industrial Revolution | Aerodynamics | [Acuadynamics](./List-of-technologies "Acuadynamics"), [Internal combustion](./List-of-technologies "Internal combustion") | |
+| Second Industrial Revolution | Alternating current | [Dynamo](./List-of-technologies "Dynamo") | [Power line](./List-of-connections "Power line"), [Substation](./List-of-buildings "Substation") |
+| Second Industrial Revolution | Analytical engine | [Automated loom](./List-of-technologies "Automated loom"), [Assembly line](./List-of-technologies "Assembly line") | |
+| Second Industrial Revolution | Biochemistry | [Anesthesia](./List-of-technologies "Anesthesia"), [Cell theory](./List-of-technologies "Cell theory"), [Refining](./List-of-technologies "Refining") | |
+| Second Industrial Revolution | Dynamite | [Refining](./List-of-technologies "Refining") | |
+| Second Industrial Revolution | Electrorefining | [Alternating current](./List-of-technologies "Alternating current"), [Froth flotation](./List-of-technologies "Froth flotation"), [Refining](./List-of-technologies "Refining") | [Pool](./List-of-buildings "Pool") |
+| Second Industrial Revolution | Epidemiology | [Microbiology](./List-of-technologies "Microbiology") | [Sewer](./List-of-connections "Sewer"), [Waterworks](./List-of-buildings "Waterworks") |
+| Second Industrial Revolution | Evolution | [Inheritance](./List-of-technologies "Inheritance") | |
+| Second Industrial Revolution | Film | [Photography](./List-of-technologies "Photography") | [Movie theater](./List-of-buildings "Movie theater") |
+| Second Industrial Revolution | Froth flotation | [Refining](./List-of-technologies "Refining") | |
+| Second Industrial Revolution | Hydroponics | [Biochemistry](./List-of-technologies "Biochemistry"), [Froth flotation](./List-of-technologies "Froth flotation") | |
+| Second Industrial Revolution | Machine gun | [Rifling](./List-of-technologies "Rifling") | |
+| Second Industrial Revolution | Mandatory education | [Socialism](./List-of-technologies "Socialism") | [Elementary school](./List-of-buildings "Elementary school"), [High school](./List-of-buildings "High school") |
+| Second Industrial Revolution | Microbiology | [Canning](./List-of-technologies "Canning"), [Cell theory](./List-of-technologies "Cell theory") | |
+| Second Industrial Revolution | Monorail | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Alternating current](./List-of-technologies "Alternating current"), [Locomotive](./List-of-technologies "Locomotive") | |
+| Second Industrial Revolution | Neurobiology | [Cell theory](./List-of-technologies "Cell theory") | |
+| Second Industrial Revolution | Optical fiber | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
+| Second Industrial Revolution | Phosphate fertilizer | [Refining](./List-of-technologies "Refining") | |
+| Second Industrial Revolution | Photography | [Refining](./List-of-technologies "Refining"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
+| Second Industrial Revolution | Plastic | [Refining](./List-of-technologies "Refining"), [Vulcanization](./List-of-technologies "Vulcanization"), | [Plastic factory](./List-of-buildings "Plastic factory") |
+| Second Industrial Revolution | Psychology | [Neurobiology](./List-of-technologies "Neurobiology") | [Asylum](./List-of-buildings "Asylum"), [Psychology college](./List-of-buildings "Psychology college") |
+| Second Industrial Revolution | Public healthcare | [Socialism](./List-of-technologies "Socialism") | |
+| Second Industrial Revolution | Quantum mechanics | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
+| Second Industrial Revolution | Social security | [Socialism](./List-of-technologies "Socialism") | |
+| Second Industrial Revolution | Steel | [Refining](./List-of-technologies "Refining") | [Steel mill](./List-of-buildings "Steel mill") |
+| Second Industrial Revolution | Steerable airship | [Ideal gas law](./List-of-technologies "Ideal gas law"), [Internal combustion](./List-of-technologies "Internal combustion") | [Blimp](./List-of-units "Blimp") |
+| Second Industrial Revolution | Torpedo | [Internal combustion](./List-of-technologies "Internal combustion") | [Ironclad](./List-of-units "Ironclad"), [Sea platform](./List-of-buildings "Sea platform") |
+| Second Industrial Revolution | Turbine | [Alternating current](./List-of-technologies "Alternating current") | [Dam](./List-of-buildings "Dam"), [Geothermal plant](./List-of-buildings "Geothermal plant"), [Solar plant](./List-of-buildings "Solar plant"), [Tidal Plant](./List-of-buildings "Tidal Plant"), [Wind turbine](./List-of-buildings "Wind turbine") |
+| Second Industrial Revolution | Telephone | [Telegraph](./List-of-technologies "Telegraph") | |
+| Second Industrial Revolution | Typewriter | [Assembly line](./List-of-technologies "Assembly line") | |
+| Second Industrial Revolution | X-ray | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
+| The Great Depression | Antibiotics | [Biochemistry](./List-of-technologies "Biochemistry"), [Microbiology](./List-of-technologies "Microbiology") | [Pharmaceutical factory](./List-of-buildings "Pharmaceutical factory") |
 | The Great Depression | Autogyro | Aerodynamics, Steerable airship, Turbine | |
 | The Great Depression | Combined cycle | Turbine | [Gas plant](./List-of-buildings "Gas plant") |
 | The Great Depression | Electrochlorination | Electrorefining, Epidemiology | |
