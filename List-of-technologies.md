@@ -76,69 +76,69 @@
 | Second Industrial Revolution | Typewriter | [Assembly line](./List-of-technologies "Assembly line") | |
 | Second Industrial Revolution | X-ray | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
 | The Great Depression | Antibiotics | [Biochemistry](./List-of-technologies "Biochemistry"), [Microbiology](./List-of-technologies "Microbiology") | [Pharmaceutical factory](./List-of-buildings "Pharmaceutical factory") |
-| The Great Depression | Autogyro | Aerodynamics, Steerable airship, Turbine | |
-| The Great Depression | Combined cycle | Turbine | [Gas plant](./List-of-buildings "Gas plant") |
-| The Great Depression | Electrochlorination | Electrorefining, Epidemiology | |
-| The Great Depression | Mass–energy equivalence | Quantum mechanics | Nuclear bomb, [Nuclear plant](./List-of-buildings "Nuclear plant") |
-| The Great Depression | Flight | Aerodynamics, Steerable airship | |
-| The Great Depression | Float glass | Steel | [Condonimium](./List-of-buildings "Condonimium"), [Tower block](./List-of-buildings "Tower block") |
-| The Great Depression | Genetics | Biochemistry, Evolution | |
-| The Great Depression | Jet engine | Flight, Torpedo, Turbine | |
-| The Great Depression | Laparoscope | Biochemistry, Optical fiber, X-ray | |
-| The Great Depression | Laser | Mass–energy equivalence, Optical fiber, X-ray | |
-| The Great Depression | Minimum wage | Mandatory education, Public healthcare, Social security | |
-| The Great Depression | Molecular biology | Biochemistry | [Desalination plant](./List-of-buildings "Desalination plant") |
-| The Great Depression | Nitrogen fertilizer | Phosphate fertilizer | |
-| The Great Depression | Radio | Spectroscopy, Telephone | [Radio station](./List-of-buildings "Radio station") |
-| The Great Depression | Robotics | Tabulating machine | |
-| The Great Depression | Oncology | Biochemistry | |
-| The Great Depression | Paper recycling | Electrorefining, Froth flotation | |
-| The Great Depression | Plastic explosive | Dynamite, Plastic | |
-| The Great Depression | Precast concrete | Condonimium, Steel | [Plattenbau](./List-of-buildings "Plattenbau") |
-| The Great Depression | Prosthetics | Robotics | |
-| The Great Depression | Rigid airship | Steerable airship | [Zeppelin](./List-of-units "Zeppelin") |
-| The Great Depression | Social engineering | Psychology | |
-| The Great Depression | Standard container | Steel | |
-| The Great Depression | Submachine gun | Machine gun | |
-| The Great Depression | Submarine | Steel, Steerable airship, Turbine | [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
-| The Great Depression | Subway | Monorail | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
-| The Great Depression | Synthetic niter | Phosphate fertilizer  | |
-| The Great Depression | Tabulating machine | Alternating current, Analytical engine, Typewriter | |
-| The Great Depression | Television | Cathode rays, Film, Radio | [TV station](./List-of-buildings "TV station") |
-| The Great Depression | Tank | Internal combustion, Steel | [Tank](./List-of-units "Tank") |
-| The Great Depression | Transistor | Alternating current | [Appliance factory](./List-of-buildings "Appliance factory"), [Circuit factory](./List-of-buildings "Circuit factory") |
-| Digital Era | 3D printing | Computer, Plastic | |
-| Digital Era | Active optics | Computer, Television | |
-| Digital Era | Assault rifle | Submachine gun | |
-| Digital Era | Computer | Float glass, Laser, Optical fiber, Plastic, Tabulating machine, Transistor | [Arcade](./List-of-buildings "Arcade"), [Computer factory](./List-of-buildings "Computer factory") |
-| Digital Era | Continuous casting | Float glass | |
-| Digital Era | Cybernetics | Computer, Neurobiology, Radio, Robotics | |
-| Digital Era | Genetic engineering | Genetics, Molecular biology | [Genetic institute](./List-of-buildings "Genetic institute") |
-| Digital Era | GPS | Rocket engine | |
-| Digital Era | The internet | Computer, Radio | |
-| Digital Era | Maglev | Subway | |
-| Digital Era | Napalm | Plastic explosive, Vulcanization | |
-| Digital Era | Nuclear fussion | Mass–energy equivalence | Hydrogen bomb |
-| Digital Era | Open-end spinning | Ring spinner, Transistor | |
-| Digital Era | Organ transplants | Antibiotics, Prosthetics | |
-| Digital Era | Plastic recycling | Paper recycling, Plastic | [Recycling station](./List-of-buildings "Recycling station") |
-| Digital Era | Rocket engine | Jet engine | Intercontinental missile, [Missile silo](./List-of-buildings "Missile silo") |
-| Digital Era | Social market | Minimum wage | |
-| Digital Era | Spaceship | Rocket engine | [Space program](./List-of-buildings "Space program"), [Spacecraft carrier](./List-of-units "Spacecraft carrier") |
-| Digital Era | Telomeres | Oncology | |
-| Information Era | Artificial organs | Organ transplants, Prosthetics | |
-| Information Era | Artificial sapience | Cybernetics | |
-| Information Era | Brain-computer interfaces | Cybernetics | |
-| Information Era | Cold fusion | Nuclear fusion | [Fusion plant](./List-of-buildings "Fusion plant") |
-| Information Era | CRISPR | Genetic engineering | |
-| Information Era | Cyborgs | Artificial organs, Artificial sapience, Brain-computer interfaces | |
-| Information Era | Drones | Autogyro, Flight, GPS, Rigid Airship | |
-| Information Era | Graphene | Computer, Plastic recycling, Steel | |
-| Information Era | Immortality | Nanotechnology, Stem cells, Telomeres | |
-| Information Era | Nanotechnology | Graphene | |
-| Information Era | Quantum computer | Computer, Nuclear fusion | |
-| Information Era | Quantum teleportation | Internet, Nuclear fusion | |
-| Information Era | Stem cells | Organ transplants | |
-| Information Era | Synthetic genome | Genetic engineering | |
-| Information Era | Universal income | Social market | |
+| The Great Depression | Autogyro | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship"), [Turbine](./List-of-technologies "Turbine") | |
+| The Great Depression | Combined cycle | [Turbine](./List-of-technologies "Turbine") | [Gas plant](./List-of-buildings "Gas plant") |
+| The Great Depression | Electrochlorination | [Electrorefining](./List-of-technologies "Electrorefining"), [Epidemiology](./List-of-technologies "Epidemiology") | |
+| The Great Depression | Mass–energy equivalence | [Quantum mechanics](./List-of-technologies "Quantum mechanics") | Nuclear bomb, [Nuclear plant](./List-of-buildings "Nuclear plant") |
+| The Great Depression | Flight | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship") | |
+| The Great Depression | Float glass | [Steel](./List-of-technologies "Steel") | [Condonimium](./List-of-buildings "Condonimium"), [Tower block](./List-of-buildings "Tower block") |
+| The Great Depression | Genetics | [Biochemistry](./List-of-technologies "Biochemistry"), [Evolution](./List-of-technologies "Evolution") | |
+| The Great Depression | Jet engine | [Flight](./List-of-technologies "Flight"), [Torpedo](./List-of-technologies "Torpedo"), [Turbine](./List-of-technologies "Turbine") | |
+| The Great Depression | Laparoscope | [Biochemistry](./List-of-technologies "Biochemistry"), [Optical fiber](./List-of-technologies "Optical fiber"), [X-ray](./List-of-technologies "X-ray") | |
+| The Great Depression | Laser | [Mass–energy equivalence](./List-of-technologies "Mass–energy equivalence"), [Optical fiber](./List-of-technologies "Optical fiber"), [X-ray](./List-of-technologies "X-ray") | |
+| The Great Depression | Minimum wage | [Mandatory education](./List-of-technologies "Mandatory education"), [Public healthcare](./List-of-technologies "Public healthcare"), [Social security](./List-of-technologies "Social security") | |
+| The Great Depression | Molecular biology | [Biochemistry](./List-of-technologies "Biochemistry") | [Desalination plant](./List-of-buildings "Desalination plant") |
+| The Great Depression | Nitrogen fertilizer | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer") | |
+| The Great Depression | Radio | [Spectroscopy](./List-of-technologies "Spectroscopy"), [Telephone](./List-of-technologies "Telephone") | [Radio station](./List-of-buildings "Radio station") |
+| The Great Depression | Robotics | [Tabulating machine](./List-of-technologies "Tabulating machine") | |
+| The Great Depression | Oncology | [Biochemistry](./List-of-technologies "Biochemistry") | |
+| The Great Depression | Paper recycling | [Electrorefining](./List-of-technologies "Electrorefining"), [Froth flotation](./List-of-technologies "Froth flotation") | |
+| The Great Depression | Plastic explosive | [Dynamite](./List-of-technologies "Dynamite"), [Plastic](./List-of-technologies "Plastic") | |
+| The Great Depression | Precast concrete | [Condonimium](./List-of-technologies "Condonimium"), [Steel](./List-of-technologies "Steel") | [Plattenbau](./List-of-buildings "Plattenbau") |
+| The Great Depression | Prosthetics | [Robotics](./List-of-technologies "Robotics") | |
+| The Great Depression | Rigid airship | [Steerable airship](./List-of-technologies "Steerable airship") | [Zeppelin](./List-of-units "Zeppelin") |
+| The Great Depression | Social engineering | [Psychology](./List-of-technologies "Psychology") | |
+| The Great Depression | Standard container | [Steel](./List-of-technologies "Steel") | |
+| The Great Depression | Submachine gun | [Machine gun](./List-of-technologies "Machine gun") | |
+| The Great Depression | Submarine | [Steel](./List-of-technologies "Steel"), [Steerable airship](./List-of-technologies "Steerable airship"), [Turbine](./List-of-technologies "Turbine") | [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
+| The Great Depression | Subway | [Monorail](./List-of-technologies "Monorail") | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
+| The Great Depression | Synthetic niter | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer")  | |
+| The Great Depression | Tabulating machine | [Alternating current](./List-of-technologies "Alternating current"), [Analytical engine](./List-of-technologies "Analytical engine"), [Typewriter](./List-of-technologies "Typewriter") | |
+| The Great Depression | Television | [Cathode rays](./List-of-technologies "Cathode rays", [Film](./List-of-technologies "Film", [Radio](./List-of-technologies "Radio") | [TV station](./List-of-buildings "TV station") |
+| The Great Depression | Tank | [Internal combustion](./List-of-technologies "Internal combustion"), [Steel](./List-of-technologies "Steel") | [Tank](./List-of-units "Tank") |
+| The Great Depression | Transistor | [Alternating current](./List-of-technologies "Alternating current") | [Appliance factory](./List-of-buildings "Appliance factory"), [Circuit factory](./List-of-buildings "Circuit factory") |
+| Digital Era | 3D printing | [Computer](./List-of-technologies "Computer"), [Plastic](./List-of-technologies "Plastic") | |
+| Digital Era | Active optics | [Computer](./List-of-technologies "Computer"), [Television](./List-of-technologies "Television") | |
+| Digital Era | Assault rifle | [Submachine gun](./List-of-technologies "Submachine gun") | |
+| Digital Era | Computer | [Float glass](./List-of-technologies "Float glass"), [Laser](./List-of-technologies "Laser"), [Optical fiber](./List-of-technologies "Optical fiber"), [Plastic](./List-of-technologies "Plastic"), [Tabulating machine](./List-of-technologies "Tabulating machine"), [Transistor](./List-of-technologies "Transistor") | [Arcade](./List-of-buildings "Arcade"), [Computer factory](./List-of-buildings "Computer factory") |
+| Digital Era | Continuous casting | [Float glass](./List-of-technologies "Float glass") | |
+| Digital Era | Cybernetics | [Computer](./List-of-technologies "Computer"), [Neurobiology](./List-of-technologies "Neurobiology"), [Radio](./List-of-technologies "Radio"), [Robotics](./List-of-technologies "Robotics") | |
+| Digital Era | Genetic engineering | [Genetics](./List-of-technologies "Genetics"), [Molecular biology](./List-of-technologies "Molecular biology") | [Genetic institute](./List-of-buildings "Genetic institute") |
+| Digital Era | GPS | [Rocket engine](./List-of-technologies "Rocket engine") | |
+| Digital Era | The internet | [Computer](./List-of-technologies "Computer"), [Radio](./List-of-technologies "Radio") | |
+| Digital Era | Maglev | [Subway](./List-of-technologies "Subway") | |
+| Digital Era | Napalm | [Plastic explosive](./List-of-technologies "Plastic explosive"), [Vulcanization](./List-of-technologies "Vulcanization") | |
+| Digital Era | Nuclear fussion | [Mass–energy equivalence](./List-of-technologies "Mass–energy equivalence") | Hydrogen bomb |
+| Digital Era | Open-end spinning | [Ring spinner](./List-of-technologies "Ring spinner"), [Transistor](./List-of-technologies "Transistor") | |
+| Digital Era | Organ transplants | [Antibiotics](./List-of-technologies "Antibiotics"), [Prosthetics](./List-of-technologies "Prosthetics") | |
+| Digital Era | Plastic recycling | [Paper recycling](./List-of-technologies "Paper recycling"), [Plastic](./List-of-technologies "Plastic") | [Recycling station](./List-of-buildings "Recycling station") |
+| Digital Era | Rocket engine | [Jet engine](./List-of-technologies "Jet engine") | Intercontinental missile, [Missile silo](./List-of-buildings "Missile silo") |
+| Digital Era | Social market | [Minimum wage](./List-of-technologies "Minimum wage") | |
+| Digital Era | Spaceship | [Rocket engine](./List-of-technologies "Rocket engine") | [Space program](./List-of-buildings "Space program"), [Spacecraft carrier](./List-of-units "Spacecraft carrier") |
+| Digital Era | Telomeres | [Oncology](./List-of-technologies "Oncology") | |
+| Information Era | Artificial organs | [Organ transplants](./List-of-technologies "Organ transplants"), [Prosthetics](./List-of-technologies "Prosthetics") | |
+| Information Era | Artificial sapience | [Cybernetics](./List-of-technologies "Cybernetics") | |
+| Information Era | Brain-computer interfaces | [Cybernetics](./List-of-technologies "Cybernetics") | |
+| Information Era | Cold fusion | [Nuclear fusion](./List-of-technologies "Nuclear fusion") | [Fusion plant](./List-of-buildings "Fusion plant") |
+| Information Era | CRISPR | [Genetic engineering](./List-of-technologies "Genetic engineering") | |
+| Information Era | Cyborgs | [Artificial organs](./List-of-technologies "Artificial organs"), [Artificial sapience](./List-of-technologies "Artificial sapience"), [Brain-computer interfaces](./List-of-technologies "Brain-computer interfaces") | |
+| Information Era | Drones | [Autogyro](./List-of-technologies "Autogyro"), [Flight](./List-of-technologies "Flight"), [GPS](./List-of-technologies "Rigid Airship"), [GPS](./List-of-technologies "Rigid Airship") | |
+| Information Era | Graphene | [Computer](./List-of-technologies "Computer"), [Plastic recycling](./List-of-technologies "Plastic recycling"), [Steel](./List-of-technologies "Steel") | |
+| Information Era | Immortality | [Nanotechnology](./List-of-technologies "Nanotechnology"), [Stem cells](./List-of-technologies "Stem cells"), [Telomeres](./List-of-technologies "Telomeres") | |
+| Information Era | Nanotechnology | [Graphene](./List-of-technologies "Graphene") | |
+| Information Era | Quantum computer | [Computer](./List-of-technologies "Computer"), [Nuclear fusion](./List-of-technologies "Nuclear fusion") | |
+| Information Era | Quantum teleportation | [Internet](./List-of-technologies "Internet"), [Nuclear fusion](./List-of-technologies "Nuclear fusion") | |
+| Information Era | Stem cells | [Organ transplants](./List-of-technologies "Organ transplants") | |
+| Information Era | Synthetic genome | [Genetic engineering](./List-of-technologies "Genetic engineering") | |
+| Information Era | Universal income | [Social market](./List-of-technologies "Social market") | |
 | Space Era | Theory of everything | All other technologies | |
