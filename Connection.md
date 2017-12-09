@@ -1,4 +1,6 @@
-Knots represent connection points in the map. They can pipeline people and resources between them as long as they're connected.
+Connections, as their name says, connect points in a map. They're represented by knots, which are elements that can create connections with other knots.
+
+Knots can pipeline people and resources between them as long as they're connected.
 
 Knots have a reach property. A reach of 0 means that a knot can only be connected to itself.
 
