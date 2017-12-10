@@ -32,7 +32,7 @@
 | Contemporary Era | Dynamo | [Steam engine](./List-of-technologies "Steam engine"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
 | Contemporary Era | Ideal gas law | [Chemistry](./List-of-technologies "Chemistry") | [Aircraft factory](./List-of-buildings "Aircraft factory"), [Research balloon](./List-of-units "Research balloon") |
 | Contemporary Era | Inheritance | [Biology](./List-of-technologies "Biology") | |
-| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bus station](./List-of-buildings "Bus station"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
+| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
 | Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
 | Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
 | Contemporary Era | Refining | [Chemistry](./List-of-technologies "Chemistry") | [Oil refinery](./List-of-buildings "Oil refinery") |
