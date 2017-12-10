@@ -20,7 +20,7 @@
 | First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
 | First Industrial Revolution | Shrapnel shell | [Grenade](./List-of-technologies "Grenade") | |
 | First Industrial Revolution | Spinning mule | [Spinning jenny](./List-of-technologies "Spinning jenny"), [Steam engine](./List-of-technologies "Steam engine") | |
-| First Industrial Revolution | Steam engine | [Steam pump](./List-of-technologies "Steam pump") | |
+| First Industrial Revolution | Steam engine | [Steam pump](./List-of-technologies "Steam pump") | [Bulk carrier](./List-of-units "Bulk carrier"), [Dredge](./List-of-units "Dredge"), [Gunboat](./List-of-units "Gunboat"), [Steamship](./List-of-units "Steamship"), [Tanker](./List-of-units "Tanker"), [Tugboat](./List-of-units "Tugboat") |
 | First Industrial Revolution | Trade unions | [Steam engine](./List-of-technologies "Steam engine") | |
 | First Industrial Revolution | Vaccines | [Innoculation](./List-of-technologies "Innoculation") | |
 | First Industrial Revolution | Voltaic pile | [Electric machine](./List-of-technologies "Electric machine") | |
@@ -32,11 +32,11 @@
 | Contemporary Era | Dynamo | [Steam engine](./List-of-technologies "Steam engine"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
 | Contemporary Era | Ideal gas law | [Chemistry](./List-of-technologies "Chemistry") | [Aircraft factory](./List-of-buildings "Aircraft factory"), [Research balloon](./List-of-units "Research balloon") |
 | Contemporary Era | Inheritance | [Biology](./List-of-technologies "Biology") | |
-| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
+| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bagger](./List-of-units "Bagger"), [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
 | Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
 | Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
 | Contemporary Era | Refining | [Chemistry](./List-of-technologies "Chemistry") | [Oil refinery](./List-of-buildings "Oil refinery") |
-| Contemporary Era | Rifling | [Shrapnel shell](./List-of-technologies "Shrapnel shell") | |
+| Contemporary Era | Rifling | [Shrapnel shell](./List-of-technologies "Shrapnel shell") | [Rifleman](./List-of-units "Rifleman") |
 | Contemporary Era | Ring spinner | [Spinning mule](./List-of-technologies "Spinning mule") | |
 | Contemporary Era | Separation of powers | [Trade unions](./List-of-technologies "Trade unions") | [Parliament](./List-of-buildings "Parliament") |
 | Contemporary Era | Socialism | [Trade unions](./List-of-technologies "Trade unions") | |
@@ -80,7 +80,7 @@
 | The Great Depression | Combined cycle | [Turbine](./List-of-technologies "Turbine") | [Gas plant](./List-of-buildings "Gas plant") |
 | The Great Depression | Electrochlorination | [Electrorefining](./List-of-technologies "Electrorefining"), [Epidemiology](./List-of-technologies "Epidemiology") | |
 | The Great Depression | Mass–energy equivalence | [Quantum mechanics](./List-of-technologies "Quantum mechanics") | Nuclear bomb, [Nuclear plant](./List-of-buildings "Nuclear plant") |
-| The Great Depression | Flight | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship") | |
+| The Great Depression | Flight | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship") | [Aircraft carrier](./List-of-units "Aircraft carrier"), [Cargo plane](./List-of-units "Cargo plane") |
 | The Great Depression | Float glass | [Steel](./List-of-technologies "Steel") | [Condonimium](./List-of-buildings "Condonimium"), [Tower block](./List-of-buildings "Tower block") |
 | The Great Depression | Genetics | [Biochemistry](./List-of-technologies "Biochemistry"), [Evolution](./List-of-technologies "Evolution") | |
 | The Great Depression | Jet engine | [Flight](./List-of-technologies "Flight"), [Torpedo](./List-of-technologies "Torpedo"), [Turbine](./List-of-technologies "Turbine") | |
@@ -98,9 +98,9 @@
 | The Great Depression | Prosthetics | [Robotics](./List-of-technologies "Robotics") | |
 | The Great Depression | Rigid airship | [Steerable airship](./List-of-technologies "Steerable airship") | [Zeppelin](./List-of-units "Zeppelin") |
 | The Great Depression | Social engineering | [Psychology](./List-of-technologies "Psychology") | |
-| The Great Depression | Standard container | [Steel](./List-of-technologies "Steel") | |
+| The Great Depression | Standard container | [Steel](./List-of-technologies "Steel") | [Freighter](./List-of-units "Freighter") |
 | The Great Depression | Submachine gun | [Machine gun](./List-of-technologies "Machine gun") | |
-| The Great Depression | Submarine | [Steel](./List-of-technologies "Steel"), [Steerable airship](./List-of-technologies "Steerable airship"), [Turbine](./List-of-technologies "Turbine") | [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
+| The Great Depression | Submarine | [Steel](./List-of-technologies "Steel"), [Steerable airship](./List-of-technologies "Steerable airship"), [Torpedo](./List-of-technologies "Torpedo"), [Turbine](./List-of-technologies "Turbine") | [Battleship](./List-of-units "Battleship"), [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
 | The Great Depression | Subway | [Monorail](./List-of-technologies "Monorail") | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
 | The Great Depression | Synthetic niter | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer")  | |
 | The Great Depression | Tabulating machine | [Alternating current](./List-of-technologies "Alternating current"), [Analytical engine](./List-of-technologies "Analytical engine"), [Typewriter](./List-of-technologies "Typewriter") | |
