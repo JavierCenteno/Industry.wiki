@@ -7,6 +7,7 @@
 | Era of Workshops | Fractionary reserve | | |
 | Era of Workshops | Grenade | | [Grenadier](./List-of-units "Grenadier") |
 | Era of Workshops | Octant | | |
+| Era of Workshops | Physiology | | |
 | Era of Workshops | Semaphores | | [Telecom tower](./List-of-buildings "Telecom tower") |
 | Era of Workshops | Semi-automated loom | | |
 | Era of Workshops | Spinning jenny | | |
@@ -15,7 +16,7 @@
 | Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | [Octant](./List-of-technologies "Octant") | |
 | First Industrial Revolution | Automated loom | [Semi-automated loom](./List-of-technologies "Semi-automated loom") | |
-| First Industrial Revolution | Biology | [Taxonomy](./List-of-technologies "Taxonomy") | |
+| First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation", [Physiology](./List-of-technologies "Physiology", [Taxonomy](./List-of-technologies "Taxonomy") | |
 | First Industrial Revolution | Chemistry | [Steam pump](./List-of-technologies "Steam pump") | |
 | First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
 | First Industrial Revolution | Shrapnel shell | [Grenade](./List-of-technologies "Grenade") | |
