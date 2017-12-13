@@ -4,7 +4,7 @@
 | Era of Workshops | Aquadynamics | | [Clipper](./List-of-units "Clipper") |
 | Era of Workshops | Electric machine | | |
 | Era of Workshops | Innoculation | | |
-| Era of Workshops | Fractionary reserve | | |
+| Era of Workshops | Fractional reserve | | |
 | Era of Workshops | Grenade | | [Grenadier](./List-of-units "Grenadier") |
 | Era of Workshops | Octant | | |
 | Era of Workshops | Physiology | | |
