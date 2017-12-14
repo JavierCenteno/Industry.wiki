@@ -19,6 +19,7 @@
 | First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation", [Physiology](./List-of-technologies "Physiology", [Taxonomy](./List-of-technologies "Taxonomy") | |
 | First Industrial Revolution | Chemistry | [Steam pump](./List-of-technologies "Steam pump") | |
 | First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
+| First Industrial Revolution | Lathe | [Steam engine](./List-of-technologies "Steam engine") | |
 | First Industrial Revolution | Shrapnel shell | [Grenade](./List-of-technologies "Grenade") | |
 | First Industrial Revolution | Spinning mule | [Spinning jenny](./List-of-technologies "Spinning jenny"), [Steam engine](./List-of-technologies "Steam engine") | |
 | First Industrial Revolution | Steam engine | [Steam pump](./List-of-technologies "Steam pump") | [Bulk carrier](./List-of-units "Bulk carrier"), [Dredge](./List-of-units "Dredge"), [Gunboat](./List-of-units "Gunboat"), [Steamship](./List-of-units "Steamship"), [Tanker](./List-of-units "Tanker"), [Tugboat](./List-of-units "Tugboat") |
@@ -36,6 +37,7 @@
 | Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bagger](./List-of-units "Bagger"), [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
 | Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
 | Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
+| Contemporary Era | Milling | [Lathe](./List-of-technologies "Lathe") | |
 | Contemporary Era | Refining | [Chemistry](./List-of-technologies "Chemistry") | [Oil refinery](./List-of-buildings "Oil refinery") |
 | Contemporary Era | Rifling | [Shrapnel shell](./List-of-technologies "Shrapnel shell") | [Rifleman](./List-of-units "Rifleman") |
 | Contemporary Era | Ring spinner | [Spinning mule](./List-of-technologies "Spinning mule") | |
@@ -65,6 +67,7 @@
 | Second Industrial Revolution | Phosphate fertilizer | [Refining](./List-of-technologies "Refining") | |
 | Second Industrial Revolution | Photography | [Refining](./List-of-technologies "Refining"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
 | Second Industrial Revolution | Plastic | [Refining](./List-of-technologies "Refining"), [Vulcanization](./List-of-technologies "Vulcanization"), | [Plastic factory](./List-of-buildings "Plastic factory") |
+| Second Industrial Revolution | Powder metallurgy | [Milling](./List-of-technologies "Milling") | |
 | Second Industrial Revolution | Psychology | [Neurobiology](./List-of-technologies "Neurobiology") | [Asylum](./List-of-buildings "Asylum"), [Psychology college](./List-of-buildings "Psychology college") |
 | Second Industrial Revolution | Public healthcare | [Socialism](./List-of-technologies "Socialism") | |
 | Second Industrial Revolution | Quantum mechanics | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
