@@ -16,7 +16,7 @@
 | Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | [Octant](./List-of-technologies "Octant") | |
 | First Industrial Revolution | Automated loom | [Semi-automated loom](./List-of-technologies "Semi-automated loom") | |
-| First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation", [Physiology](./List-of-technologies "Physiology", [Taxonomy](./List-of-technologies "Taxonomy") | |
+| First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation"), [Physiology](./List-of-technologies "Physiology"), [Taxonomy](./List-of-technologies "Taxonomy") | |
 | First Industrial Revolution | Chemistry | [Steam pump](./List-of-technologies "Steam pump") | |
 | First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
 | First Industrial Revolution | Lathe | [Steam engine](./List-of-technologies "Steam engine") | |
