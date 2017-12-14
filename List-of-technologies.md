@@ -108,7 +108,7 @@
 | The Great Depression | Subway | [Monorail](./List-of-technologies "Monorail") | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
 | The Great Depression | Synthetic niter | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer")  | |
 | The Great Depression | Tabulating machine | [Alternating current](./List-of-technologies "Alternating current"), [Analytical engine](./List-of-technologies "Analytical engine"), [Typewriter](./List-of-technologies "Typewriter") | |
-| The Great Depression | Television | [Cathode rays](./List-of-technologies "Cathode rays", [Film](./List-of-technologies "Film", [Radio](./List-of-technologies "Radio") | [TV station](./List-of-buildings "TV station") |
+| The Great Depression | Television | [Cathode rays](./List-of-technologies "Cathode rays"), [Film](./List-of-technologies "Film"), [Radio](./List-of-technologies "Radio") | [TV station](./List-of-buildings "TV station") |
 | The Great Depression | Tank | [Internal combustion](./List-of-technologies "Internal combustion"), [Steel](./List-of-technologies "Steel") | [Tank](./List-of-units "Tank") |
 | The Great Depression | Transistor | [Alternating current](./List-of-technologies "Alternating current") | [Appliance factory](./List-of-buildings "Appliance factory"), [Circuit factory](./List-of-buildings "Circuit factory") |
 | Digital Era | 3D printing | [Computer](./List-of-technologies "Computer"), [Plastic](./List-of-technologies "Plastic") | |
