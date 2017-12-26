@@ -10,6 +10,7 @@
 | Caravan | | |
 | Cargo plane | | [Flight](./List-of-technologies "Flight") |
 | Clipper | | [Aquadynamics](./List-of-technologies "Aquadynamics") |
+| Destroyer | | [Spaceship](./List-of-technologies "Spaceship") |
 | Dredge | | [Steam engine](./List-of-technologies "Steam engine") |
 | Emigrant | | |
 | Explorer | | |
