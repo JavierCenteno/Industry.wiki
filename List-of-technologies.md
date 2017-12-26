@@ -128,7 +128,7 @@
 | Digital Era | Plastic recycling | [Paper recycling](./List-of-technologies "Paper recycling"), [Plastic](./List-of-technologies "Plastic") | [Recycling station](./List-of-buildings "Recycling station") |
 | Digital Era | Rocket engine | [Jet engine](./List-of-technologies "Jet engine") | Intercontinental missile, [Missile silo](./List-of-buildings "Missile silo") |
 | Digital Era | Social market | [Minimum wage](./List-of-technologies "Minimum wage") | |
-| Digital Era | Spaceship | [Rocket engine](./List-of-technologies "Rocket engine") | [Space program](./List-of-buildings "Space program"), [Spacecraft carrier](./List-of-units "Spacecraft carrier") |
+| Digital Era | Spaceship | [Computer](./List-of-technologies "Computer"), [Mass-energy equivalence](./List-of-technologies "Mass-energy equivalence"), [Rocket engine](./List-of-technologies "Rocket engine"), [Submarine](./List-of-technologies "Submarine") | [Space program](./List-of-buildings "Space program"), [Spacecraft carrier](./List-of-units "Spacecraft carrier") |
 | Digital Era | Telomeres | [Oncology](./List-of-technologies "Oncology") | |
 | Information Era | Artificial organs | [Organ transplants](./List-of-technologies "Organ transplants"), [Prosthetics](./List-of-technologies "Prosthetics") | |
 | Information Era | Artificial sapience | [Cybernetics](./List-of-technologies "Cybernetics") | |
