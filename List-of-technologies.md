@@ -1,7 +1,11 @@
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Era of Workshops | Aquadynamics | | [Clipper](./List-of-units "Clipper") |
+| Era of Workshops
+| Aquadynamics
+|
+| [Clipper](./List-of-units "Clipper")
+|
 | Era of Workshops | Electric machine | | |
 | Era of Workshops | Innoculation | | |
 | Era of Workshops | Fractional reserve | | |
