@@ -10,7 +10,7 @@
 	<tr>
 		<td>Aquadynamics</td>
 		<td></td>
-		<td> [Clipper](./List-of-units "Clipper") </td>
+		<td><a href="./List-of-units#Clipper">Clipper</a></td>
 	</tr>
 	<tr>
 		<td>Electric machine</td>
