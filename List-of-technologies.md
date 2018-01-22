@@ -10,7 +10,7 @@
 	<tr>
 		<td>Aquadynamics</td>
 		<td></td>
-		<td><a href="./List-of-units#Clipper">Clipper</a></td>
+		<td><a href="List-of-units">Clipper</a></td>
 	</tr>
 	<tr>
 		<td>Electric machine</td>
@@ -30,7 +30,7 @@
 	<tr>
 		<td>Grenade</td>
 		<td></td>
-		<td>[Grenadier](./List-of-units "Grenadier")</td>
+		<td><a href="./List-of-units">Grenadier</a></td>
 	</tr>
 	<tr>
 		<td>Octant</td>
@@ -45,7 +45,9 @@
 	<tr>
 		<td>Semaphores</td>
 		<td></td>
-		<td>[Telecom tower](./List-of-buildings "Telecom tower")</td>
+		<td>
+			<a href="./List-of-buildings">Telecom tower</a>
+		</td>
 	</tr>
 	<tr>
 		<td>Semi-automated loom</td>
@@ -60,12 +62,21 @@
 	<tr>
 		<td>Steam pump</td>
 		<td></td>
-		<td>[Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well")</td>
+		<td>
+			<a href="./List-of-connections">Gasoduct</a><br>
+			<a href="./List-of-connections">Oleoduct</a><br>
+			<a href="./List-of-connections">Pipe</a><br>
+			<a href="./List-of-connections">Poliduct</a><br>
+			<a href="./List-of-buildings">Water pump</a><br>
+			<a href="./List-of-buildings">Well</a>
+		</td>
 	</tr>
 	<tr>
 		<td>Stock</td>
 		<td></td>
-		<td>[Stock market](./List-of-buildings "Stock market")</td>
+		<td>
+			<a href="./List-of-buildings">Stock market</a>
+		</td>
 	</tr>
 	<tr>
 		<td>Taxonomy</td>
