@@ -3,85 +3,162 @@
 .
 <table>
 	<tr>
-		<th>Technology</th>
-		<th>Requirements</th>
-		<th>Unlocks</th>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
 	</tr>
 	<tr>
-		<td>Aquadynamics</td>
-		<td></td>
-		<td><a href="List-of-units">Clipper</a></td>
+		<td>
+			Aquadynamics
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Clipper</a>
+		</td>
 	</tr>
 	<tr>
 		<td>Electric machine</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Innoculation</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Fractional reserve</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Grenade</td>
-		<td></td>
-		<td><a href="./List-of-units">Grenadier</a></td>
-	</tr>
-	<tr>
-		<td>Octant</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Physiology</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Semaphores</td>
-		<td></td>
 		<td>
-			<a href="./List-of-buildings">Telecom tower</a>
+			None
+		</td>
+		<td>
+			Nothing
 		</td>
 	</tr>
 	<tr>
-		<td>Semi-automated loom</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Spinning jenny</td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>Steam pump</td>
-		<td></td>
 		<td>
-			<a href="./List-of-connections">Gasoduct</a><br>
-			<a href="./List-of-connections">Oleoduct</a><br>
-			<a href="./List-of-connections">Pipe</a><br>
-			<a href="./List-of-connections">Poliduct</a><br>
-			<a href="./List-of-buildings">Water pump</a><br>
-			<a href="./List-of-buildings">Well</a>
+			Innoculation
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
 		</td>
 	</tr>
 	<tr>
-		<td>Stock</td>
-		<td></td>
 		<td>
-			<a href="./List-of-buildings">Stock market</a>
+			Fractional reserve
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
 		</td>
 	</tr>
 	<tr>
-		<td>Taxonomy</td>
+		<td>
+			Grenade
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Grenadier</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Octant
+		</td>
 		<td></td>
-		<td></td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Physiology
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Semaphores
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Telecom tower</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Semi-automated loom
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Spinning jenny
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Steam pump
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-connections">Gasoduct</a><br>
+			<a href="List-of-connections">Oleoduct</a><br>
+			<a href="List-of-connections">Pipe</a><br>
+			<a href="List-of-connections">Poliduct</a><br>
+			<a href="List-of-buildings">Water pump</a><br>
+			<a href="List-of-buildings">Well</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Stock
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Stock market</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Taxonomy
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
 	</tr>
 </table>
 
@@ -89,27 +166,162 @@
 .
 <table>
 	<tr>
-		<th>Technology</th>
-		<th>Requirements</th>
-		<th>Unlocks</th>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Achromat
+		</td>
+		<td>
+			<a href="List-of-technologies">Octant</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Automated loom
+		</td>
+		<td>
+			<a href="List-of-technologies">Semi-automated loom</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Biology
+		</td>
+		<td>
+			<a href="List-of-technologies">Innoculation</a><br>
+			<a href="List-of-technologies">Physiology</a><br>
+			<a href="List-of-technologies">Taxonomy</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Chemistry
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam pump</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Condonimium
+		</td>
+		<td>
+			<a href="List-of-technologies">Stock</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Apartments</a><br>
+			<a href="List-of-buildings">Tenement</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Lathe
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Shrapnel shell
+		</td>
+		<td>
+			<a href="List-of-technologies">Grenade</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Spinning mule
+		</td>
+		<td>
+			<a href="List-of-technologies">Spinning jenny</a><br>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Steam engine
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam pump</a>
+		</td>
+		<td>
+			<a href="List-of-units">Bulk carrier</a><br>
+			<a href="List-of-units">Dredge</a><br>
+			<a href="List-of-units">Gunboat</a><br>
+			<a href="List-of-units">Steamship</a><br>
+			<a href="List-of-units">Tanker</a><br>
+			<a href="List-of-units">Tugboat</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Trade unions
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vaccines
+		</td>
+		<td>
+			<a href="List-of-technologies">Innoculation</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Voltaic pile
+		</td>
+		<td>
+			<a href="List-of-technologies">Electric machine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
 	</tr>
 </table>
 
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| First Industrial Revolution | Achromat | [Octant](./List-of-technologies "Octant") | |
-| First Industrial Revolution | Automated loom | [Semi-automated loom](./List-of-technologies "Semi-automated loom") | |
-| First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation"), [Physiology](./List-of-technologies "Physiology"), [Taxonomy](./List-of-technologies "Taxonomy") | |
-| First Industrial Revolution | Chemistry | [Steam pump](./List-of-technologies "Steam pump") | |
-| First Industrial Revolution | Condonimium | [Stock](./List-of-technologies "Stock") | [Apartments](./List-of-buildings "Apartments") |
-| First Industrial Revolution | Lathe | [Steam engine](./List-of-technologies "Steam engine") | |
-| First Industrial Revolution | Shrapnel shell | [Grenade](./List-of-technologies "Grenade") | |
-| First Industrial Revolution | Spinning mule | [Spinning jenny](./List-of-technologies "Spinning jenny"), [Steam engine](./List-of-technologies "Steam engine") | |
-| First Industrial Revolution | Steam engine | [Steam pump](./List-of-technologies "Steam pump") | [Bulk carrier](./List-of-units "Bulk carrier"), [Dredge](./List-of-units "Dredge"), [Gunboat](./List-of-units "Gunboat"), [Steamship](./List-of-units "Steamship"), [Tanker](./List-of-units "Tanker"), [Tugboat](./List-of-units "Tugboat") |
-| First Industrial Revolution | Trade unions | [Steam engine](./List-of-technologies "Steam engine") | |
-| First Industrial Revolution | Vaccines | [Innoculation](./List-of-technologies "Innoculation") | |
-| First Industrial Revolution | Voltaic pile | [Electric machine](./List-of-technologies "Electric machine") | |
 | Contemporary Era | Anesthesia | [Chemistry](./List-of-technologies "Chemistry") | |
 | Contemporary Era | Assembly line | [Steam engine](./List-of-technologies "Steam engine") | [Assembly plant](./List-of-buildings "Assembly plant") |
 | Contemporary Era | Canning | [Biology](./List-of-technologies "Biology") | [Cannery](./List-of-buildings "Cannery") |
