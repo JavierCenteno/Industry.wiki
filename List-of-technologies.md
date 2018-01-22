@@ -1,6 +1,6 @@
 
 ## Era of Workshops technologies
-
+.
 <table>
 	<tr>
 		<th>Technology</th>
@@ -57,15 +57,36 @@
 		<td></td>
 		<td></td>
 	</tr>
+	<tr>
+		<td>Steam pump</td>
+		<td></td>
+		<td>[Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well")</td>
+	</tr>
+	<tr>
+		<td>Stock</td>
+		<td></td>
+		<td>[Stock market](./List-of-buildings "Stock market")</td>
+	</tr>
+	<tr>
+		<td>Taxonomy</td>
+		<td></td>
+		<td></td>
+	</tr>
 </table>
 
+## First Industrial Revolution
+.
+<table>
+	<tr>
+		<th>Technology</th>
+		<th>Requirements</th>
+		<th>Unlocks</th>
+	</tr>
+</table>
 
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Era of Workshops | Steam pump | | [Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well") |
-| Era of Workshops | Stock | | [Stock market](./List-of-buildings "Stock market") |
-| Era of Workshops | Taxonomy | | |
 | First Industrial Revolution | Achromat | [Octant](./List-of-technologies "Octant") | |
 | First Industrial Revolution | Automated loom | [Semi-automated loom](./List-of-technologies "Semi-automated loom") | |
 | First Industrial Revolution | Biology | [Innoculation](./List-of-technologies "Innoculation"), [Physiology](./List-of-technologies "Physiology"), [Taxonomy](./List-of-technologies "Taxonomy") | |
