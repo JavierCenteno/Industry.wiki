@@ -1,33 +1,68 @@
 
+## Era of Workshops technologies
+
 <table>
 	<tr>
-		<th>
-			Era
-		</th>
-		<th>
-			Technology
-		</th>
-		<th>
-			Requirements
-		</th>
-		<th>
-			Unlocks
-		</th>
+		<th>Technology</th>
+		<th>Requirements</th>
+		<th>Unlocks</th>
+	</tr>
+	<tr>
+		<td>Aquadynamics</td>
+		<td></td>
+		<td>[Clipper](./List-of-units "Clipper")</td>
+	</tr>
+	<tr>
+		<td>Electric machine</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Innoculation</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Fractional reserve</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Grenade</td>
+		<td></td>
+		<td>[Grenadier](./List-of-units "Grenadier")</td>
+	</tr>
+	<tr>
+		<td>Octant</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Physiology</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Semaphores</td>
+		<td></td>
+		<td>[Telecom tower](./List-of-buildings "Telecom tower")</td>
+	</tr>
+	<tr>
+		<td>Semi-automated loom</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Spinning jenny</td>
+		<td></td>
+		<td></td>
 	</tr>
 </table>
 
+
+
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Era of Workshops | Aquadynamics | | [Clipper](./List-of-units "Clipper") |
-| Era of Workshops | Electric machine | | |
-| Era of Workshops | Innoculation | | |
-| Era of Workshops | Fractional reserve | | |
-| Era of Workshops | Grenade | | [Grenadier](./List-of-units "Grenadier") |
-| Era of Workshops | Octant | | |
-| Era of Workshops | Physiology | | |
-| Era of Workshops | Semaphores | | [Telecom tower](./List-of-buildings "Telecom tower") |
-| Era of Workshops | Semi-automated loom | | |
-| Era of Workshops | Spinning jenny | | |
 | Era of Workshops | Steam pump | | [Gasoduct](./List-of-connections "Gasoduct"), [Oleoduct](./List-of-connections "Oleoduct"), [Pipe](./List-of-connections "Pipe"), [Poliduct](./List-of-connections "Poliduct"), [Water pump](./List-of-buildings "Water pump"), [Well](./List-of-buildings "Well") |
 | Era of Workshops | Stock | | [Stock market](./List-of-buildings "Stock market") |
 | Era of Workshops | Taxonomy | | |
