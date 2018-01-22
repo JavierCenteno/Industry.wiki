@@ -70,7 +70,6 @@
 		<td>
 			Octant
 		</td>
-		<td></td>
 		<td>
 			None
 		</td>
@@ -319,17 +318,118 @@
 	</tr>
 </table>
 
+## Contemporary era
+.
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Anesthesia
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Assembly line
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Assembly plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Canning
+		</td>
+		<td>
+			<a href="List-of-technologies">Biology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Cannery</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Cathode rays
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamo</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Cell theory
+		</td>
+		<td>
+			<a href="List-of-technologies">Biology</a><br>
+			<a href="List-of-technologies">Vaccines</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dynamo
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a><br>
+			<a href="List-of-technologies">Voltaic pile</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Coal plant</a><br>
+			<a href="List-of-buildings">Fuel plant</a><br>
+			<a href="List-of-buildings">Peat plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Ideal gas law
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Aircraft factory</a><br>
+			<a href="List-of-units">Research balloon</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Inheritance
+		</td>
+		<td>
+			<a href="List-of-technologies">Biology</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+</table>
+
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Contemporary Era | Anesthesia | [Chemistry](./List-of-technologies "Chemistry") | |
-| Contemporary Era | Assembly line | [Steam engine](./List-of-technologies "Steam engine") | [Assembly plant](./List-of-buildings "Assembly plant") |
-| Contemporary Era | Canning | [Biology](./List-of-technologies "Biology") | [Cannery](./List-of-buildings "Cannery") |
-| Contemporary Era | Cathode rays | [Dynamo](./List-of-technologies "Dynamo") | |
-| Contemporary Era | Cell theory | [Biology](./List-of-technologies "Biology"), [Vaccines](./List-of-technologies "Vaccines") | |
-| Contemporary Era | Dynamo | [Steam engine](./List-of-technologies "Steam engine"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Coal plant](./List-of-buildings "Coal plant"), [Fuel plant](./List-of-buildings "Fuel plant"), [Peat plant](./List-of-buildings "Peat plant") |
-| Contemporary Era | Ideal gas law | [Chemistry](./List-of-technologies "Chemistry") | [Aircraft factory](./List-of-buildings "Aircraft factory"), [Research balloon](./List-of-units "Research balloon") |
-| Contemporary Era | Inheritance | [Biology](./List-of-technologies "Biology") | |
 | Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bagger](./List-of-units "Bagger"), [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
 | Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
 | Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
