@@ -425,25 +425,186 @@
 			Nothing
 		</td>
 	</tr>
+	<tr>
+		<td>
+			Internal combustion
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Rig</a><br>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Locomotive
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-connections">Railway</a><br>
+			<a href="List-of-buildings">Train station</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Microcredits
+		</td>
+		<td>
+			<a href="List-of-technologies">Trade unions</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Milling
+		</td>
+		<td>
+			<a href="List-of-technologies">Lathe</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Refining
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Oil refinery</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Rifling
+		</td>
+		<td>
+			<a href="List-of-technologies">Shrapnel shell</a>
+		</td>
+		<td>
+			<a href="List-of-units">Rifleman</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Ring spinner
+		</td>
+		<td>
+			<a href="List-of-technologies">Spinning mule</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Separation of powers
+		</td>
+		<td>
+			<a href="List-of-technologies">Trade unions</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Parliament</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Socialism
+		</td>
+		<td>
+			<a href="List-of-technologies">Trade unions</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Spectroscopy
+		</td>
+		<td>
+			<a href="List-of-technologies">Achromat</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Telegraph
+		</td>
+		<td>
+			<a href="List-of-technologies">Semaphores</a><br>
+			<a href="List-of-technologies">Voltaic pile</a>
+		</td>
+		<td>
+			<a href="List-of-connections">Communication line</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vulcanization
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Rubber factory</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Wood pulp
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
 </table>
 
+## Second industrial revolution
+.
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Aerodynamics
+		</td>
+		<td>
+			<a href="List-of-technologies">Aquadynamics</a>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			<a href="List-of-units">Bagger</a><br>
+			<a href="List-of-buildings">Bus station</a><br>
+			<a href="List-of-connections">Highway</a><br>
+			<a href="List-of-buildings">Vehicle factory</a>
+		</td>
+	</tr>
+</table>
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Contemporary Era | Internal combustion | [Steam engine](./List-of-technologies "Steam engine") | [Bagger](./List-of-units "Bagger"), [Bus station](./List-of-buildings "Bus station"), [Highway](./List-of-connections "Highway"), [Rig](./List-of-buildings "Rig"), [Vehicle factory](./List-of-buildings "Vehicle factory") |
-| Contemporary Era | Locomotive | [Steam engine](./List-of-technologies "Steam engine") | [Railway](./List-of-connections "Railway"), [Train station](./List-of-buildings "Train station") |
-| Contemporary Era | Microcredits | [Trade unions](./List-of-technologies "Trade unions") | |
-| Contemporary Era | Milling | [Lathe](./List-of-technologies "Lathe") | |
-| Contemporary Era | Refining | [Chemistry](./List-of-technologies "Chemistry") | [Oil refinery](./List-of-buildings "Oil refinery") |
-| Contemporary Era | Rifling | [Shrapnel shell](./List-of-technologies "Shrapnel shell") | [Rifleman](./List-of-units "Rifleman") |
-| Contemporary Era | Ring spinner | [Spinning mule](./List-of-technologies "Spinning mule") | |
-| Contemporary Era | Separation of powers | [Trade unions](./List-of-technologies "Trade unions") | [Parliament](./List-of-buildings "Parliament") |
-| Contemporary Era | Socialism | [Trade unions](./List-of-technologies "Trade unions") | |
-| Contemporary Era | Spectroscopy | [Achromat](./List-of-technologies "Achromat") | |
-| Contemporary Era | Telegraph | [Semaphores](./List-of-technologies "Semaphores"), [Voltaic pile](./List-of-technologies "Voltaic pile") | [Communication line](./List-of-connections "Communication line") |
-| Contemporary Era | Vulcanization | [Chemistry](./List-of-technologies "Chemistry") | [Rubber factory](./List-of-buildings "Rubber factory") |
-| Contemporary Era | Wood pulp | [Chemistry](./List-of-technologies "Chemistry") | |
-| Second Industrial Revolution | Aerodynamics | [Acuadynamics](./List-of-technologies "Acuadynamics"), [Internal combustion](./List-of-technologies "Internal combustion") | |
 | Second Industrial Revolution | Alternating current | [Dynamo](./List-of-technologies "Dynamo") | [Power line](./List-of-connections "Power line"), [Substation](./List-of-buildings "Substation") |
 | Second Industrial Revolution | Analytical engine | [Automated loom](./List-of-technologies "Automated loom"), [Assembly line](./List-of-technologies "Assembly line") | |
 | Second Industrial Revolution | Biochemistry | [Anesthesia](./List-of-technologies "Anesthesia"), [Cell theory](./List-of-technologies "Cell theory"), [Refining](./List-of-technologies "Refining") | |
