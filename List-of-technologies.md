@@ -999,48 +999,456 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Microbiology</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Pharmaceutical factory</a><br>
+			<a href="List-of-buildings">Pharmaceutical factory</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Autogyro
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a><br>
+			<a href="List-of-technologies">Steerable airship</a><br>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Combined cycle
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Gas plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Electrochlorination
+		</td>
+		<td>
+			<a href="List-of-technologies">Electrorefining</a><br>
+			<a href="List-of-technologies">Epidemiology</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Mass–energy equivalence
+		</td>
+		<td>
+			<a href="List-of-technologies">Quantum mechanics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Nuclear plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Flight
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a><br>
+			<a href="List-of-technologies">Steerable airship</a>
+		</td>
+		<td>
+			<a href="List-of-units">Aircraft carrier</a><br>
+			<a href="List-of-units">Cargo plane</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Float glass
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Condonimium</a><br>
+			<a href="List-of-buildings">Tower block</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Genetics
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a><br>
+			<a href="List-of-technologies">Evolution</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Jet engine
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a><br>
+			<a href="List-of-technologies">Torpedo</a><br>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Laparoscope
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a><br>
+			<a href="List-of-technologies">Optical fiber</a><br>
+			<a href="List-of-technologies">X-ray</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Laser
+		</td>
+		<td>
+			<a href="List-of-technologies">Mass–energy equivalence</a><br>
+			<a href="List-of-technologies">Optical fiber</a><br>
+			<a href="List-of-technologies">X-ray</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Minimum wage
+		</td>
+		<td>
+			<a href="List-of-technologies">Mandatory education</a><br>
+			<a href="List-of-technologies">Public healthcare</a><br>
+			<a href="List-of-technologies">Social security</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Molecular biology
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Desalination plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Nitrogen fertilizer
+		</td>
+		<td>
+			<a href="List-of-technologies">Phosphate fertilizer</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Radio
+		</td>
+		<td>
+			<a href="List-of-technologies">Spectroscopy</a><br>
+			<a href="List-of-technologies">Telephone</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Radio station</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Robotics
+		</td>
+		<td>
+			<a href="List-of-technologies">Tabulating machine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Oncology
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Paper recycling
+		</td>
+		<td>
+			<a href="List-of-technologies">Electrorefining</a><br>
+			<a href="List-of-technologies">Froth flotation</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Plastic explosive
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamite</a><br>
+			<a href="List-of-technologies">Plastic</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Precast concrete
+		</td>
+		<td>
+			<a href="List-of-technologies">Condonimium</a><br>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Plattenbau</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Prosthetics
+		</td>
+		<td>
+			<a href="List-of-technologies">Robotics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Rigid airship
+		</td>
+		<td>
+			<a href="List-of-technologies">Steerable airship</a>
+		</td>
+		<td>
+			<a href="List-of-units">Zeppelin</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Social engineering
+		</td>
+		<td>
+			<a href="List-of-technologies">Psychology</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Standard container
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-units">Freighter</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Submachine gun
+		</td>
+		<td>
+			<a href="List-of-technologies">Machine gun</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Submarine
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a><br>
+			<a href="List-of-technologies">Steerable airship</a><br>
+			<a href="List-of-technologies">Torpedo</a><br>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			<a href="List-of-units">Battleship</a><br>
+			<a href="List-of-units">Subchaser</a><br>
+			<a href="List-of-units">Submarine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Subway
+		</td>
+		<td>
+			<a href="List-of-technologies">Monorail</a>
+		</td>
+		<td>
+			<a href="List-of-connections">Subway line</a><br>
+			<a href="List-of-buildings">Subway station</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Synthetic niter
+		</td>
+		<td>
+			<a href="List-of-technologies">Phosphate fertilizer</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Tabulating machine
+		</td>
+		<td>
+			<a href="List-of-technologies">Alternating current</a><br>
+			<a href="List-of-technologies">Analytical engine</a><br>
+			<a href="List-of-technologies">Typewriter</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Television
+		</td>
+		<td>
+			<a href="List-of-technologies">Cathode rays</a><br>
+			<a href="List-of-technologies">Film</a><br>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">TV station</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Tank
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a><br>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-units">Tank</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Transistor
+		</td>
+		<td>
+			<a href="List-of-technologies">Alternating current</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Appliance factory</a><br>
+			<a href="List-of-buildings">Circuit factory</a>
+		</td>
+	</tr>
+</table>
+
+## Digital Era
+
+Technologies that make up the Digital Era, starting by default in the year 1950.
+
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			3D printing
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Plastic</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Active optics
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Television</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Assault rifle
+		</td>
+		<td>
+			<a href="List-of-technologies">Submachine gun</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Computer
+		</td>
+		<td>
+			<a href="List-of-technologies">Float glass</a><br>
+			<a href="List-of-technologies">Laser</a><br>
+			<a href="List-of-technologies">Optical fiber</a><br>
+			<a href="List-of-technologies">Plastic</a><br>
+			<a href="List-of-technologies">Tabulating machine</a><br>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Arcade</a><br>
+			<a href="List-of-buildings">Computer factory</a>
 		</td>
 	</tr>
 </table>
 
 
 
-| The Great Depression | Autogyro | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship"), [Turbine](./List-of-technologies "Turbine") | |
-| The Great Depression | Combined cycle | [Turbine](./List-of-technologies "Turbine") | [Gas plant](./List-of-buildings "Gas plant") |
-| The Great Depression | Electrochlorination | [Electrorefining](./List-of-technologies "Electrorefining"), [Epidemiology](./List-of-technologies "Epidemiology") | |
-| The Great Depression | Mass–energy equivalence | [Quantum mechanics](./List-of-technologies "Quantum mechanics") | Nuclear bomb, [Nuclear plant](./List-of-buildings "Nuclear plant") |
-| The Great Depression | Flight | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship") | [Aircraft carrier](./List-of-units "Aircraft carrier"), [Cargo plane](./List-of-units "Cargo plane") |
-| The Great Depression | Float glass | [Steel](./List-of-technologies "Steel") | [Condonimium](./List-of-buildings "Condonimium"), [Tower block](./List-of-buildings "Tower block") |
-| The Great Depression | Genetics | [Biochemistry](./List-of-technologies "Biochemistry"), [Evolution](./List-of-technologies "Evolution") | |
-| The Great Depression | Jet engine | [Flight](./List-of-technologies "Flight"), [Torpedo](./List-of-technologies "Torpedo"), [Turbine](./List-of-technologies "Turbine") | |
-| The Great Depression | Laparoscope | [Biochemistry](./List-of-technologies "Biochemistry"), [Optical fiber](./List-of-technologies "Optical fiber"), [X-ray](./List-of-technologies "X-ray") | |
-| The Great Depression | Laser | [Mass–energy equivalence](./List-of-technologies "Mass–energy equivalence"), [Optical fiber](./List-of-technologies "Optical fiber"), [X-ray](./List-of-technologies "X-ray") | |
-| The Great Depression | Minimum wage | [Mandatory education](./List-of-technologies "Mandatory education"), [Public healthcare](./List-of-technologies "Public healthcare"), [Social security](./List-of-technologies "Social security") | |
-| The Great Depression | Molecular biology | [Biochemistry](./List-of-technologies "Biochemistry") | [Desalination plant](./List-of-buildings "Desalination plant") |
-| The Great Depression | Nitrogen fertilizer | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer") | |
-| The Great Depression | Radio | [Spectroscopy](./List-of-technologies "Spectroscopy"), [Telephone](./List-of-technologies "Telephone") | [Radio station](./List-of-buildings "Radio station") |
-| The Great Depression | Robotics | [Tabulating machine](./List-of-technologies "Tabulating machine") | |
-| The Great Depression | Oncology | [Biochemistry](./List-of-technologies "Biochemistry") | |
-| The Great Depression | Paper recycling | [Electrorefining](./List-of-technologies "Electrorefining"), [Froth flotation](./List-of-technologies "Froth flotation") | |
-| The Great Depression | Plastic explosive | [Dynamite](./List-of-technologies "Dynamite"), [Plastic](./List-of-technologies "Plastic") | |
-| The Great Depression | Precast concrete | [Condonimium](./List-of-technologies "Condonimium"), [Steel](./List-of-technologies "Steel") | [Plattenbau](./List-of-buildings "Plattenbau") |
-| The Great Depression | Prosthetics | [Robotics](./List-of-technologies "Robotics") | |
-| The Great Depression | Rigid airship | [Steerable airship](./List-of-technologies "Steerable airship") | [Zeppelin](./List-of-units "Zeppelin") |
-| The Great Depression | Social engineering | [Psychology](./List-of-technologies "Psychology") | |
-| The Great Depression | Standard container | [Steel](./List-of-technologies "Steel") | [Freighter](./List-of-units "Freighter") |
-| The Great Depression | Submachine gun | [Machine gun](./List-of-technologies "Machine gun") | |
-| The Great Depression | Submarine | [Steel](./List-of-technologies "Steel"), [Steerable airship](./List-of-technologies "Steerable airship"), [Torpedo](./List-of-technologies "Torpedo"), [Turbine](./List-of-technologies "Turbine") | [Battleship](./List-of-units "Battleship"), [Subchaser](./List-of-units "Subchaser"), [Submarine](./List-of-units "Submarine") |
-| The Great Depression | Subway | [Monorail](./List-of-technologies "Monorail") | [Subway line](./List-of-connections "Subway line"), [Subway station](./List-of-buildings "Subway station") |
-| The Great Depression | Synthetic niter | [Phosphate fertilizer](./List-of-technologies "Phosphate fertilizer")  | |
-| The Great Depression | Tabulating machine | [Alternating current](./List-of-technologies "Alternating current"), [Analytical engine](./List-of-technologies "Analytical engine"), [Typewriter](./List-of-technologies "Typewriter") | |
-| The Great Depression | Television | [Cathode rays](./List-of-technologies "Cathode rays"), [Film](./List-of-technologies "Film"), [Radio](./List-of-technologies "Radio") | [TV station](./List-of-buildings "TV station") |
-| The Great Depression | Tank | [Internal combustion](./List-of-technologies "Internal combustion"), [Steel](./List-of-technologies "Steel") | [Tank](./List-of-units "Tank") |
-| The Great Depression | Transistor | [Alternating current](./List-of-technologies "Alternating current") | [Appliance factory](./List-of-buildings "Appliance factory"), [Circuit factory](./List-of-buildings "Circuit factory") |
-| Digital Era | 3D printing | [Computer](./List-of-technologies "Computer"), [Plastic](./List-of-technologies "Plastic") | |
-| Digital Era | Active optics | [Computer](./List-of-technologies "Computer"), [Television](./List-of-technologies "Television") | |
-| Digital Era | Assault rifle | [Submachine gun](./List-of-technologies "Submachine gun") | |
-| Digital Era | Computer | [Float glass](./List-of-technologies "Float glass"), [Laser](./List-of-technologies "Laser"), [Optical fiber](./List-of-technologies "Optical fiber"), [Plastic](./List-of-technologies "Plastic"), [Tabulating machine](./List-of-technologies "Tabulating machine"), [Transistor](./List-of-technologies "Transistor") | [Arcade](./List-of-buildings "Arcade"), [Computer factory](./List-of-buildings "Computer factory") |
+
 | Digital Era | Continuous casting | [Float glass](./List-of-technologies "Float glass") | |
 | Digital Era | Cybernetics | [Computer](./List-of-technologies "Computer"), [Neurobiology](./List-of-technologies "Neurobiology"), [Radio](./List-of-technologies "Radio"), [Robotics](./List-of-technologies "Robotics") | |
 | Digital Era | Genetic engineering | [Genetics](./List-of-technologies "Genetics"), [Molecular biology](./List-of-technologies "Molecular biology") | [Genetic institute](./List-of-buildings "Genetic institute") |
