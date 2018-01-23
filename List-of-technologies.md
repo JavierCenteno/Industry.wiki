@@ -1,6 +1,8 @@
 
-## Era of Workshops technologies
-.
+## Era of Workshops
+
+Technologies that make up the Era of Workshops, starting by default in the year 1700.
+
 <table>
 	<tr>
 		<th>
@@ -162,7 +164,9 @@
 </table>
 
 ## First Industrial Revolution
-.
+
+Technologies that make up the First Industrial Revolution, starting by default in the year 1750.
+
 <table>
 	<tr>
 		<th>
@@ -319,7 +323,9 @@
 </table>
 
 ## Contemporary era
-.
+
+Technologies that make up the Contemporary era, starting by default in the year 1800.
+
 <table>
 	<tr>
 		<th>
@@ -573,7 +579,9 @@
 </table>
 
 ## Second industrial revolution
-.
+
+Technologies that make up the Second Industrial Revolution, starting by default in the year 1850.
+
 <table>
 	<tr>
 		<th>
@@ -730,31 +738,274 @@
 			Nothing
 		</td>
 	</tr>
+	<tr>
+		<td>
+			Mandatory education
+		</td>
+		<td>
+			<a href="List-of-technologies">Socialism</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Elementary school</a><br>
+			<a href="List-of-buildings">High school</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Microbiology
+		</td>
+		<td>
+			<a href="List-of-technologies">Canning</a><br>
+			<a href="List-of-technologies">Cell theory</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Monorail
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a><br>
+			<a href="List-of-technologies">Alternating current</a><br>
+			<a href="List-of-technologies">Locomotive</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Neurobiology
+		</td>
+		<td>
+			<a href="List-of-technologies">Cell theory</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Optical fiber
+		</td>
+		<td>
+			<a href="List-of-technologies">Cathode rays</a><br>
+			<a href="List-of-technologies">Spectroscopy</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Phosphate fertilizer
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Photography
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a><br>
+			<a href="List-of-technologies">Spectroscopy</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Plastic
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a><br>
+			<a href="List-of-technologies">Vulcanization</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Plastic factory</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Powder metallurgy
+		</td>
+		<td>
+			<a href="List-of-technologies">Milling</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Psychology
+		</td>
+		<td>
+			<a href="List-of-technologies">Neurobiology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Asylum</a><br>
+			<a href="List-of-buildings">Psychology college</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Public healthcare
+		</td>
+		<td>
+			<a href="List-of-technologies">Socialism</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Quantum mechanics
+		</td>
+		<td>
+			<a href="List-of-technologies">Cathode rays</a><br>
+			<a href="List-of-technologies">Spectroscopy</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Social security
+		</td>
+		<td>
+			<a href="List-of-technologies">Socialism</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Steel
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Steel mill</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Steerable airship
+		</td>
+		<td>
+			<a href="List-of-technologies">Ideal gas law</a><br>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			<a href="List-of-units">Blimp</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Torpedo
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a><br>
+			<a href="List-of-technologies">Rifling</a>
+		</td>
+		<td>
+			<a href="List-of-units">Ironclad</a><br>
+			<a href="List-of-buildings">Sea platform</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Turbine
+		</td>
+		<td>
+			<a href="List-of-technologies">Alternating current</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Dam</a><br>
+			<a href="List-of-buildings">Geothermal plant</a><br>
+			<a href="List-of-buildings">Solar plant</a><br>
+			<a href="List-of-buildings">Tidal Plant</a><br>
+			<a href="List-of-buildings">Wind turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Telephone
+		</td>
+		<td>
+			<a href="List-of-technologies">Telegraph</a>
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Typewriter
+		</td>
+		<td>
+			<a href="List-of-technologies">Assembly line</a>
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			X-ray
+		</td>
+		<td>
+			<a href="List-of-technologies">Cathode rays</a><br>
+			<a href="List-of-technologies">Spectroscopy</a>
+		</td>
+		<td>
+		</td>
+	</tr>
 </table>
 
-| Era | Technology | Requirements | Unlocks |
-| --- | ---------- | ------------ | ------- |
-| Second Industrial Revolution | Mandatory education | [Socialism](./List-of-technologies "Socialism") | [Elementary school](./List-of-buildings "Elementary school"), [High school](./List-of-buildings "High school") |
-| Second Industrial Revolution | Microbiology | [Canning](./List-of-technologies "Canning"), [Cell theory](./List-of-technologies "Cell theory") | |
-| Second Industrial Revolution | Monorail | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Alternating current](./List-of-technologies "Alternating current"), [Locomotive](./List-of-technologies "Locomotive") | |
-| Second Industrial Revolution | Neurobiology | [Cell theory](./List-of-technologies "Cell theory") | |
-| Second Industrial Revolution | Optical fiber | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
-| Second Industrial Revolution | Phosphate fertilizer | [Refining](./List-of-technologies "Refining") | |
-| Second Industrial Revolution | Photography | [Refining](./List-of-technologies "Refining"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
-| Second Industrial Revolution | Plastic | [Refining](./List-of-technologies "Refining"), [Vulcanization](./List-of-technologies "Vulcanization"), | [Plastic factory](./List-of-buildings "Plastic factory") |
-| Second Industrial Revolution | Powder metallurgy | [Milling](./List-of-technologies "Milling") | |
-| Second Industrial Revolution | Psychology | [Neurobiology](./List-of-technologies "Neurobiology") | [Asylum](./List-of-buildings "Asylum"), [Psychology college](./List-of-buildings "Psychology college") |
-| Second Industrial Revolution | Public healthcare | [Socialism](./List-of-technologies "Socialism") | |
-| Second Industrial Revolution | Quantum mechanics | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
-| Second Industrial Revolution | Social security | [Socialism](./List-of-technologies "Socialism") | |
-| Second Industrial Revolution | Steel | [Refining](./List-of-technologies "Refining") | [Steel mill](./List-of-buildings "Steel mill") |
-| Second Industrial Revolution | Steerable airship | [Ideal gas law](./List-of-technologies "Ideal gas law"), [Internal combustion](./List-of-technologies "Internal combustion") | [Blimp](./List-of-units "Blimp") |
-| Second Industrial Revolution | Torpedo | [Internal combustion](./List-of-technologies "Internal combustion") | [Ironclad](./List-of-units "Ironclad"), [Sea platform](./List-of-buildings "Sea platform") |
-| Second Industrial Revolution | Turbine | [Alternating current](./List-of-technologies "Alternating current") | [Dam](./List-of-buildings "Dam"), [Geothermal plant](./List-of-buildings "Geothermal plant"), [Solar plant](./List-of-buildings "Solar plant"), [Tidal Plant](./List-of-buildings "Tidal Plant"), [Wind turbine](./List-of-buildings "Wind turbine") |
-| Second Industrial Revolution | Telephone | [Telegraph](./List-of-technologies "Telegraph") | |
-| Second Industrial Revolution | Typewriter | [Assembly line](./List-of-technologies "Assembly line") | |
-| Second Industrial Revolution | X-ray | [Cathode rays](./List-of-technologies "Cathode rays"), [Spectroscopy](./List-of-technologies "Spectroscopy") | |
-| The Great Depression | Antibiotics | [Biochemistry](./List-of-technologies "Biochemistry"), [Microbiology](./List-of-technologies "Microbiology") | [Pharmaceutical factory](./List-of-buildings "Pharmaceutical factory") |
+## The Great Depression
+
+Technologies that make up the Great Depression, starting by default in the year 1900.
+
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Antibiotics
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a><br>
+			<a href="List-of-technologies">Microbiology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Pharmaceutical factory</a><br>
+		</td>
+	</tr>
+</table>
+
+
+
 | The Great Depression | Autogyro | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Steerable airship](./List-of-technologies "Steerable airship"), [Turbine](./List-of-technologies "Turbine") | |
 | The Great Depression | Combined cycle | [Turbine](./List-of-technologies "Turbine") | [Gas plant](./List-of-buildings "Gas plant") |
 | The Great Depression | Electrochlorination | [Electrorefining](./List-of-technologies "Electrorefining"), [Epidemiology](./List-of-technologies "Epidemiology") | |
