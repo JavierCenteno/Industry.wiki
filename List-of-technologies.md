@@ -591,7 +591,7 @@
 			Aerodynamics
 		</td>
 		<td>
-			<a href="List-of-technologies">Aquadynamics</a>
+			<a href="List-of-technologies">Aquadynamics</a><br>
 			<a href="List-of-technologies">Internal combustion</a>
 		</td>
 		<td>
@@ -601,21 +601,139 @@
 			<a href="List-of-buildings">Vehicle factory</a>
 		</td>
 	</tr>
+	<tr>
+		<td>
+			Alternating current
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamo</a>
+		</td>
+		<td>
+			<a href="List-of-connections">Power line</a><br>
+			<a href="List-of-buildings">Substation</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Analytical engine
+		</td>
+		<td>
+			<a href="List-of-technologies">Automated loom</a><br>
+			<a href="List-of-technologies">Assembly line</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Biochemistry
+		</td>
+		<td>
+			<a href="List-of-technologies">Anesthesia</a><br>
+			<a href="List-of-technologies">Cell theory</a><br>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dynamite
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Electrorefining
+		</td>
+		<td>
+			<a href="List-of-technologies">Alternating current</a><br>
+			<a href="List-of-technologies">Froth flotation</a><br>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Pool</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Epidemiology
+		</td>
+		<td>
+			<a href="List-of-technologies">Microbiology</a>
+		</td>
+		<td>
+			<a href="List-of-connections">Sewer</a><br>
+			<a href="List-of-buildings">Waterworks</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Evolution
+		</td>
+		<td>
+			<a href="List-of-technologies">Inheritance</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Film
+		</td>
+		<td>
+			<a href="List-of-technologies">Photography</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Movie theater</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Froth flotation
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Hydroponics
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a><br>
+			<a href="List-of-technologies">Froth flotation</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Machine gun
+		</td>
+		<td>
+			<a href="List-of-technologies">Rifling</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
 </table>
 
 | Era | Technology | Requirements | Unlocks |
 | --- | ---------- | ------------ | ------- |
-| Second Industrial Revolution | Alternating current | [Dynamo](./List-of-technologies "Dynamo") | [Power line](./List-of-connections "Power line"), [Substation](./List-of-buildings "Substation") |
-| Second Industrial Revolution | Analytical engine | [Automated loom](./List-of-technologies "Automated loom"), [Assembly line](./List-of-technologies "Assembly line") | |
-| Second Industrial Revolution | Biochemistry | [Anesthesia](./List-of-technologies "Anesthesia"), [Cell theory](./List-of-technologies "Cell theory"), [Refining](./List-of-technologies "Refining") | |
-| Second Industrial Revolution | Dynamite | [Refining](./List-of-technologies "Refining") | |
-| Second Industrial Revolution | Electrorefining | [Alternating current](./List-of-technologies "Alternating current"), [Froth flotation](./List-of-technologies "Froth flotation"), [Refining](./List-of-technologies "Refining") | [Pool](./List-of-buildings "Pool") |
-| Second Industrial Revolution | Epidemiology | [Microbiology](./List-of-technologies "Microbiology") | [Sewer](./List-of-connections "Sewer"), [Waterworks](./List-of-buildings "Waterworks") |
-| Second Industrial Revolution | Evolution | [Inheritance](./List-of-technologies "Inheritance") | |
-| Second Industrial Revolution | Film | [Photography](./List-of-technologies "Photography") | [Movie theater](./List-of-buildings "Movie theater") |
-| Second Industrial Revolution | Froth flotation | [Refining](./List-of-technologies "Refining") | |
-| Second Industrial Revolution | Hydroponics | [Biochemistry](./List-of-technologies "Biochemistry"), [Froth flotation](./List-of-technologies "Froth flotation") | |
-| Second Industrial Revolution | Machine gun | [Rifling](./List-of-technologies "Rifling") | |
 | Second Industrial Revolution | Mandatory education | [Socialism](./List-of-technologies "Socialism") | [Elementary school](./List-of-buildings "Elementary school"), [High school](./List-of-buildings "High school") |
 | Second Industrial Revolution | Microbiology | [Canning](./List-of-technologies "Canning"), [Cell theory](./List-of-technologies "Cell theory") | |
 | Second Industrial Revolution | Monorail | [Aerodynamics](./List-of-technologies "Aerodynamics"), [Alternating current](./List-of-technologies "Alternating current"), [Locomotive](./List-of-technologies "Locomotive") | |
