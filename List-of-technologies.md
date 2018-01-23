@@ -1444,39 +1444,407 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-buildings">Computer factory</a>
 		</td>
 	</tr>
+	<tr>
+		<td>
+			Continuous casting
+		</td>
+		<td>
+			<a href="List-of-technologies">Float glass</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Cybernetics
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Neurobiology</a><br>
+			<a href="List-of-technologies">Radio</a><br>
+			<a href="List-of-technologies">Robotics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Genetic engineering
+		</td>
+		<td>
+			<a href="List-of-technologies">Genetics</a><br>
+			<a href="List-of-technologies">Molecular biology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Genetic institute</a><br>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			GPS
+		</td>
+		<td>
+			<a href="List-of-technologies">Rocket engine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Internet
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Maglev
+		</td>
+		<td>
+			<a href="List-of-technologies">Subway</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Napalm
+		</td>
+		<td>
+			<a href="List-of-technologies">Plastic explosive</a><br>
+			<a href="List-of-technologies">Vulcanization</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Nuclear fussion
+		</td>
+		<td>
+			<a href="List-of-technologies">Mass–energy equivalence</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Open-end spinning
+		</td>
+		<td>
+			<a href="List-of-technologies">Ring spinner</a><br>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Organ transplants
+		</td>
+		<td>
+			<a href="List-of-technologies">Antibiotics</a><br>
+			<a href="List-of-technologies">Prosthetics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Plastic recycling
+		</td>
+		<td>
+			<a href="List-of-technologies">Paper recycling</a><br>
+			<a href="List-of-technologies">Plastic</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Recycling station</a><br>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Rocket engine
+		</td>
+		<td>
+			<a href="List-of-technologies">Jet engine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Missile silo</a><br>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Social market
+		</td>
+		<td>
+			<a href="List-of-technologies">Minimum wage</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Spaceship
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Mass-energy equivalence</a><br>
+			<a href="List-of-technologies">Rocket engine</a><br>
+			<a href="List-of-technologies">Submarine</a>
+		</td>
+		<td>
+			<a href="List-of-units">Destroyer</a><br>
+			<a href="List-of-buildings">Space program</a><br>
+			<a href="List-of-units">Spacecraft carrier</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Telomeres
+		</td>
+		<td>
+			<a href="List-of-technologies">Oncology</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
 </table>
 
+## Information Era
 
+Technologies that make up the Information Era, starting by default in the year 2000.
 
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Artificial organs
+		</td>
+		<td>
+			<a href="List-of-technologies">Organ transplants</a><br>
+			<a href="List-of-technologies">Prosthetics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Artificial sapience
+		</td>
+		<td>
+			<a href="List-of-technologies">Cybernetics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Brain-computer interfaces
+		</td>
+		<td>
+			<a href="List-of-technologies">Cybernetics</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Cold fusion
+		</td>
+		<td>
+			<a href="List-of-technologies">Nuclear fusion</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Fusion plant</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			CRISPR
+		</td>
+		<td>
+			<a href="List-of-technologies">Genetic engineering</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Cyborgs
+		</td>
+		<td>
+			<a href="List-of-technologies">Artificial organs</a><br>
+			<a href="List-of-technologies">Artificial sapience</a><br>
+			<a href="List-of-technologies">Brain-computer interfaces</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Drones
+		</td>
+		<td>
+			<a href="List-of-technologies">Autogyro</a><br>
+			<a href="List-of-technologies">Flight</a><br>
+			<a href="List-of-technologies">GPS</a><br>
+			<a href="List-of-technologies">Rigid Airship</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Graphene
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Plastic recycling</a><br>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Immortality
+		</td>
+		<td>
+			<a href="List-of-technologies">Nanotechnology</a><br>
+			<a href="List-of-technologies">Stem cells</a><br>
+			<a href="List-of-technologies">Telomeres</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Nanotechnology
+		</td>
+		<td>
+			<a href="List-of-technologies">Graphene</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Quantum computer
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Nuclear fusion</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Quantum teleportation
+		</td>
+		<td>
+			<a href="List-of-technologies">Internet</a><br>
+			<a href="List-of-technologies">Nuclear fusion</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Stem cells
+		</td>
+		<td>
+			<a href="List-of-technologies">Organ transplants</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Synthetic genome
+		</td>
+		<td>
+			<a href="List-of-technologies">Genetic engineering</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Universal income
+		</td>
+		<td>
+			<a href="List-of-technologies">Social market</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+</table>
 
-| Digital Era | Continuous casting | [Float glass](./List-of-technologies "Float glass") | |
-| Digital Era | Cybernetics | [Computer](./List-of-technologies "Computer"), [Neurobiology](./List-of-technologies "Neurobiology"), [Radio](./List-of-technologies "Radio"), [Robotics](./List-of-technologies "Robotics") | |
-| Digital Era | Genetic engineering | [Genetics](./List-of-technologies "Genetics"), [Molecular biology](./List-of-technologies "Molecular biology") | [Genetic institute](./List-of-buildings "Genetic institute") |
-| Digital Era | GPS | [Rocket engine](./List-of-technologies "Rocket engine") | |
-| Digital Era | The internet | [Computer](./List-of-technologies "Computer"), [Radio](./List-of-technologies "Radio") | |
-| Digital Era | Maglev | [Subway](./List-of-technologies "Subway") | |
-| Digital Era | Napalm | [Plastic explosive](./List-of-technologies "Plastic explosive"), [Vulcanization](./List-of-technologies "Vulcanization") | |
-| Digital Era | Nuclear fussion | [Mass–energy equivalence](./List-of-technologies "Mass–energy equivalence") | Hydrogen bomb |
-| Digital Era | Open-end spinning | [Ring spinner](./List-of-technologies "Ring spinner"), [Transistor](./List-of-technologies "Transistor") | |
-| Digital Era | Organ transplants | [Antibiotics](./List-of-technologies "Antibiotics"), [Prosthetics](./List-of-technologies "Prosthetics") | |
-| Digital Era | Plastic recycling | [Paper recycling](./List-of-technologies "Paper recycling"), [Plastic](./List-of-technologies "Plastic") | [Recycling station](./List-of-buildings "Recycling station") |
-| Digital Era | Rocket engine | [Jet engine](./List-of-technologies "Jet engine") | Intercontinental missile, [Missile silo](./List-of-buildings "Missile silo") |
-| Digital Era | Social market | [Minimum wage](./List-of-technologies "Minimum wage") | |
-| Digital Era | Spaceship | [Computer](./List-of-technologies "Computer"), [Mass-energy equivalence](./List-of-technologies "Mass-energy equivalence"), [Rocket engine](./List-of-technologies "Rocket engine"), [Submarine](./List-of-technologies "Submarine") | [Space program](./List-of-buildings "Space program"), [Destroyer](./List-of-units "Destroyer"), [Spacecraft carrier](./List-of-units "Spacecraft carrier") |
-| Digital Era | Telomeres | [Oncology](./List-of-technologies "Oncology") | |
-| Information Era | Artificial organs | [Organ transplants](./List-of-technologies "Organ transplants"), [Prosthetics](./List-of-technologies "Prosthetics") | |
-| Information Era | Artificial sapience | [Cybernetics](./List-of-technologies "Cybernetics") | |
-| Information Era | Brain-computer interfaces | [Cybernetics](./List-of-technologies "Cybernetics") | |
-| Information Era | Cold fusion | [Nuclear fusion](./List-of-technologies "Nuclear fusion") | [Fusion plant](./List-of-buildings "Fusion plant") |
-| Information Era | CRISPR | [Genetic engineering](./List-of-technologies "Genetic engineering") | |
-| Information Era | Cyborgs | [Artificial organs](./List-of-technologies "Artificial organs"), [Artificial sapience](./List-of-technologies "Artificial sapience"), [Brain-computer interfaces](./List-of-technologies "Brain-computer interfaces") | |
-| Information Era | Drones | [Autogyro](./List-of-technologies "Autogyro"), [Flight](./List-of-technologies "Flight"), [GPS](./List-of-technologies "Rigid Airship"), [GPS](./List-of-technologies "Rigid Airship") | |
-| Information Era | Graphene | [Computer](./List-of-technologies "Computer"), [Plastic recycling](./List-of-technologies "Plastic recycling"), [Steel](./List-of-technologies "Steel") | |
-| Information Era | Immortality | [Nanotechnology](./List-of-technologies "Nanotechnology"), [Stem cells](./List-of-technologies "Stem cells"), [Telomeres](./List-of-technologies "Telomeres") | |
-| Information Era | Nanotechnology | [Graphene](./List-of-technologies "Graphene") | |
-| Information Era | Quantum computer | [Computer](./List-of-technologies "Computer"), [Nuclear fusion](./List-of-technologies "Nuclear fusion") | |
-| Information Era | Quantum teleportation | [Internet](./List-of-technologies "Internet"), [Nuclear fusion](./List-of-technologies "Nuclear fusion") | |
-| Information Era | Stem cells | [Organ transplants](./List-of-technologies "Organ transplants") | |
-| Information Era | Synthetic genome | [Genetic engineering](./List-of-technologies "Genetic engineering") | |
-| Information Era | Universal income | [Social market](./List-of-technologies "Social market") | |
-| Space Era | [Theory of everything](./Theory-of-everything "Theory of everything") | [All other technologies](./List-of-technologies "All other technologies") | |
+## Space Era
+
+Technologies that make up the Space Era, starting by default in the year 2050.
+
+<table>
+	<tr>
+		<th>
+			Technology
+		</th>
+		<th>
+			Requirements
+		</th>
+		<th>
+			Unlocks
+		</th>
+	</tr>
+	<tr>
+		<td>
+			Theory of everything
+		</td>
+		<td>
+			All other technologies
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+</table>
