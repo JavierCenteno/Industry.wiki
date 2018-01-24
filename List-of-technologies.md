@@ -1046,7 +1046,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-technologies">Mass&dash;energy equivalence</a>
+			<a href="List-of-technologies">Mass&hyphen;energy equivalence</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Quantum mechanics</a>
