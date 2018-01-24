@@ -224,7 +224,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam pump</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Chemical plant</a>
 		</td>
 	</tr>
 	<tr>
@@ -680,6 +680,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Microbiology</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Crematorium</a><br>
 			<a href="List-of-connections">Sewer</a><br>
 			<a href="List-of-buildings">Waterworks</a>
 		</td>
