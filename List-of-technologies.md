@@ -17,7 +17,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Aquadynamics
+			<a href="List-of-technologies">Aquadynamics</a>
 		</td>
 		<td>
 			None
@@ -27,17 +27,8 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 	</tr>
 	<tr>
-		<td>Electric machine</td>
 		<td>
-			None
-		</td>
-		<td>
-			Nothing
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Innoculation
+			<a href="List-of-technologies">Electric machine</a>
 		</td>
 		<td>
 			None
@@ -48,7 +39,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Fractional reserve
+			<a href="List-of-technologies">Innoculation</a>
 		</td>
 		<td>
 			None
@@ -59,7 +50,18 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Grenade
+			<a href="List-of-technologies">Fractional reserve</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Grenade</a>
 		</td>
 		<td>
 			None
@@ -70,7 +72,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Octant
+			<a href="List-of-technologies">Octant</a>
 		</td>
 		<td>
 			None
@@ -81,7 +83,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Physiology
+			<a href="List-of-technologies">Physiology</a>
 		</td>
 		<td>
 			None
@@ -92,7 +94,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Semaphores
+			<a href="List-of-technologies">Semaphores</a>
 		</td>
 		<td>
 			None
@@ -103,7 +105,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Semi-automated loom
+			<a href="List-of-technologies">Semi-automated loom</a>
 		</td>
 		<td>
 			None
@@ -114,7 +116,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Spinning jenny
+			<a href="List-of-technologies">Spinning jenny</a>
 		</td>
 		<td>
 			None
@@ -125,7 +127,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Steam pump
+			<a href="List-of-technologies">Steam pump</a>
 		</td>
 		<td>
 			None
@@ -141,7 +143,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Stock
+			<a href="List-of-technologies">Stock</a>
 		</td>
 		<td>
 			None
@@ -152,7 +154,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Taxonomy
+			<a href="List-of-technologies">Taxonomy</a>
 		</td>
 		<td>
 			None
@@ -181,7 +183,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Achromat
+			<a href="List-of-technologies">Achromat</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Octant</a>
@@ -192,7 +194,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Automated loom
+			<a href="List-of-technologies">Automated loom</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Semi-automated loom</a>
@@ -203,7 +205,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Biology
+			<a href="List-of-technologies">Biology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Innoculation</a><br>
@@ -216,7 +218,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Chemistry
+			<a href="List-of-technologies">Chemistry</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam pump</a>
@@ -227,7 +229,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Condonimium
+			<a href="List-of-technologies">Condonimium</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Stock</a>
@@ -239,7 +241,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Lathe
+			<a href="List-of-technologies">Lathe</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
@@ -250,7 +252,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Shrapnel shell
+			<a href="List-of-technologies">Shrapnel shell</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Grenade</a>
@@ -261,7 +263,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Spinning mule
+			<a href="List-of-technologies">Spinning mule</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Spinning jenny</a><br>
@@ -273,23 +275,21 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Steam engine
+			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam pump</a>
 		</td>
 		<td>
-			<a href="List-of-units">Bulk carrier</a><br>
 			<a href="List-of-units">Dredge</a><br>
 			<a href="List-of-units">Gunboat</a><br>
 			<a href="List-of-units">Steamship</a><br>
-			<a href="List-of-units">Tanker</a><br>
 			<a href="List-of-units">Tugboat</a>
 		</td>
 	</tr>
 	<tr>
 		<td>
-			Trade unions
+			<a href="List-of-technologies">Trade unions</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
@@ -300,7 +300,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Vaccines
+			<a href="List-of-technologies">Vaccines</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Innoculation</a>
@@ -311,7 +311,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			Voltaic pile
+			<a href="List-of-technologies">Voltaic pile</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Electric machine</a>
@@ -340,7 +340,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Anesthesia
+			<a href="List-of-technologies">Anesthesia</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
@@ -351,7 +351,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Assembly line
+			<a href="List-of-technologies">Assembly line</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
@@ -362,7 +362,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Canning
+			<a href="List-of-technologies">Canning</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biology</a>
@@ -373,7 +373,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Cathode rays
+			<a href="List-of-technologies">Cathode rays</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamo</a>
@@ -384,7 +384,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Cell theory
+			<a href="List-of-technologies">Cell theory</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biology</a><br>
@@ -396,7 +396,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Dynamo
+			<a href="List-of-technologies">Dynamo</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a><br>
@@ -410,7 +410,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Ideal gas law
+			<a href="List-of-technologies">Ideal gas law</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
@@ -422,7 +422,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Inheritance
+			<a href="List-of-technologies">Inheritance</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biology</a>
@@ -433,18 +433,20 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Internal combustion
+			<a href="List-of-technologies">Internal combustion</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-units">Research vessel</a><br>
 			<a href="List-of-buildings">Rig</a><br>
+			<a href="List-of-units">Tanker</a>
 		</td>
 	</tr>
 	<tr>
 		<td>
-			Locomotive
+			<a href="List-of-technologies">Locomotive</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
@@ -456,7 +458,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Microcredits
+			<a href="List-of-technologies">Microcredits</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Trade unions</a>
@@ -467,7 +469,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Milling
+			<a href="List-of-technologies">Milling</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Lathe</a>
@@ -478,7 +480,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Refining
+			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
@@ -489,7 +491,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Rifling
+			<a href="List-of-technologies">Rifling</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Shrapnel shell</a>
@@ -500,7 +502,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Ring spinner
+			<a href="List-of-technologies">Ring spinner</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Spinning mule</a>
@@ -511,7 +513,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Separation of powers
+			<a href="List-of-technologies">Separation of powers</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Trade unions</a>
@@ -522,7 +524,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Socialism
+			<a href="List-of-technologies">Socialism</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Trade unions</a>
@@ -533,7 +535,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Spectroscopy
+			<a href="List-of-technologies">Spectroscopy</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Achromat</a>
@@ -544,7 +546,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Telegraph
+			<a href="List-of-technologies">Telegraph</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Semaphores</a><br>
@@ -556,7 +558,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Vulcanization
+			<a href="List-of-technologies">Vulcanization</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
@@ -567,7 +569,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Wood pulp
+			<a href="List-of-technologies">Wood pulp</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
@@ -596,7 +598,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Aerodynamics
+			<a href="List-of-technologies">Aerodynamics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Aquadynamics</a><br>
@@ -611,7 +613,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Alternating current
+			<a href="List-of-technologies">Alternating current</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamo</a>
@@ -623,7 +625,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Analytical engine
+			<a href="List-of-technologies">Analytical engine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Automated loom</a><br>
@@ -635,7 +637,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Biochemistry
+			<a href="List-of-technologies">Biochemistry</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Anesthesia</a><br>
@@ -648,7 +650,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Dynamite
+			<a href="List-of-technologies">Dynamite</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
@@ -659,7 +661,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Electrorefining
+			<a href="List-of-technologies">Electrorefining</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a><br>
@@ -672,7 +674,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Epidemiology
+			<a href="List-of-technologies">Epidemiology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Microbiology</a>
@@ -684,7 +686,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Evolution
+			<a href="List-of-technologies">Evolution</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Inheritance</a>
@@ -695,7 +697,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Film
+			<a href="List-of-technologies">Film</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Photography</a>
@@ -706,7 +708,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Froth flotation
+			<a href="List-of-technologies">Froth flotation</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
@@ -717,7 +719,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Hydroponics
+			<a href="List-of-technologies">Hydroponics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
@@ -729,7 +731,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Machine gun
+			<a href="List-of-technologies">Machine gun</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Rifling</a>
@@ -740,7 +742,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Mandatory education
+			<a href="List-of-technologies">Mandatory education</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Socialism</a>
@@ -752,7 +754,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Microbiology
+			<a href="List-of-technologies">Microbiology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Canning</a><br>
@@ -764,7 +766,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Monorail
+			<a href="List-of-technologies">Monorail</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Aerodynamics</a><br>
@@ -777,7 +779,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Neurobiology
+			<a href="List-of-technologies">Neurobiology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cell theory</a>
@@ -788,7 +790,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Optical fiber
+			<a href="List-of-technologies">Optical fiber</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cathode rays</a><br>
@@ -800,7 +802,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Phosphate fertilizer
+			<a href="List-of-technologies">Phosphate fertilizer</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
@@ -811,7 +813,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Photography
+			<a href="List-of-technologies">Photography</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a><br>
@@ -823,7 +825,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Plastic
+			<a href="List-of-technologies">Plastic</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a><br>
@@ -835,7 +837,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Powder metallurgy
+			<a href="List-of-technologies">Powder metallurgy</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Milling</a>
@@ -846,7 +848,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Psychology
+			<a href="List-of-technologies">Psychology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Neurobiology</a>
@@ -858,7 +860,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Public healthcare
+			<a href="List-of-technologies">Public healthcare</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Socialism</a>
@@ -869,7 +871,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Quantum mechanics
+			<a href="List-of-technologies">Quantum mechanics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cathode rays</a><br>
@@ -881,7 +883,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Social security
+			<a href="List-of-technologies">Social security</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Socialism</a>
@@ -892,7 +894,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Steel
+			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
@@ -903,7 +905,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Steerable airship
+			<a href="List-of-technologies">Steerable airship</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Ideal gas law</a><br>
@@ -915,7 +917,18 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Torpedo
+			<a href="List-of-technologies">Telephone</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Telegraph</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Torpedo</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Internal combustion</a><br>
@@ -928,7 +941,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Turbine
+			<a href="List-of-technologies">Turbine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a>
@@ -943,33 +956,25 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
-			Telephone
-		</td>
-		<td>
-			<a href="List-of-technologies">Telegraph</a>
-		</td>
-		<td>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Typewriter
+			<a href="List-of-technologies">Typewriter</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Assembly line</a>
 		</td>
 		<td>
+			Nothing
 		</td>
 	</tr>
 	<tr>
 		<td>
-			X-ray
+			<a href="List-of-technologies">X-ray</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cathode rays</a><br>
 			<a href="List-of-technologies">Spectroscopy</a>
 		</td>
 		<td>
+			Nothing
 		</td>
 	</tr>
 </table>
@@ -992,7 +997,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Antibiotics
+			<a href="List-of-technologies">Antibiotics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
@@ -1004,7 +1009,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Autogyro
+			<a href="List-of-technologies">Autogyro</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Aerodynamics</a><br>
@@ -1017,7 +1022,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Combined cycle
+			<a href="List-of-technologies">Combined cycle</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Turbine</a>
@@ -1028,7 +1033,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Electrochlorination
+			<a href="List-of-technologies">Electrochlorination</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Electrorefining</a><br>
@@ -1040,7 +1045,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Mass–energy equivalence
+			<a href="List-of-technologies">Mass–energy equivalence</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Quantum mechanics</a>
@@ -1051,7 +1056,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Flight
+			<a href="List-of-technologies">Flight</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Aerodynamics</a><br>
@@ -1064,7 +1069,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Float glass
+			<a href="List-of-technologies">Float glass</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steel</a>
@@ -1076,7 +1081,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Genetics
+			<a href="List-of-technologies">Genetics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
@@ -1088,7 +1093,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Jet engine
+			<a href="List-of-technologies">Jet engine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Flight</a><br>
@@ -1101,7 +1106,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Laparoscope
+			<a href="List-of-technologies">Laparoscope</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
@@ -1114,7 +1119,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Laser
+			<a href="List-of-technologies">Laser</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Mass–energy equivalence</a><br>
@@ -1127,7 +1132,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Minimum wage
+			<a href="List-of-technologies">Minimum wage</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Mandatory education</a><br>
@@ -1140,7 +1145,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Molecular biology
+			<a href="List-of-technologies">Molecular biology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a>
@@ -1151,7 +1156,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Nitrogen fertilizer
+			<a href="List-of-technologies">Nitrogen fertilizer</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Phosphate fertilizer</a>
@@ -1162,30 +1167,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Radio
-		</td>
-		<td>
-			<a href="List-of-technologies">Spectroscopy</a><br>
-			<a href="List-of-technologies">Telephone</a>
-		</td>
-		<td>
-			<a href="List-of-buildings">Radio station</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Robotics
-		</td>
-		<td>
-			<a href="List-of-technologies">Tabulating machine</a>
-		</td>
-		<td>
-			Nothing
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Oncology
+			<a href="List-of-technologies">Oncology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a>
@@ -1196,7 +1178,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Paper recycling
+			<a href="List-of-technologies">Paper recycling</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Electrorefining</a><br>
@@ -1208,7 +1190,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Plastic explosive
+			<a href="List-of-technologies">Plastic explosive</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamite</a><br>
@@ -1220,7 +1202,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Precast concrete
+			<a href="List-of-technologies">Precast concrete</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Condonimium</a><br>
@@ -1232,7 +1214,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Prosthetics
+			<a href="List-of-technologies">Prosthetics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Robotics</a>
@@ -1243,7 +1225,19 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Rigid airship
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Spectroscopy</a><br>
+			<a href="List-of-technologies">Telephone</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Radio station</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Rigid airship</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steerable airship</a>
@@ -1254,7 +1248,18 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Social engineering
+			<a href="List-of-technologies">Robotics</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Tabulating machine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Social engineering</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Psychology</a>
@@ -1265,7 +1270,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Standard container
+			<a href="List-of-technologies">Standard container</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steel</a>
@@ -1276,7 +1281,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Submachine gun
+			<a href="List-of-technologies">Submachine gun</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Machine gun</a>
@@ -1287,7 +1292,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Submarine
+			<a href="List-of-technologies">Submarine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Steel</a><br>
@@ -1303,7 +1308,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Subway
+			<a href="List-of-technologies">Subway</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Monorail</a>
@@ -1315,7 +1320,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Synthetic niter
+			<a href="List-of-technologies">Synthetic niter</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Phosphate fertilizer</a>
@@ -1326,7 +1331,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Tabulating machine
+			<a href="List-of-technologies">Tabulating machine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a><br>
@@ -1339,7 +1344,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Television
+			<a href="List-of-technologies">Television</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cathode rays</a><br>
@@ -1352,7 +1357,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Tank
+			<a href="List-of-technologies">Tank</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Internal combustion</a><br>
@@ -1364,7 +1369,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			Transistor
+			<a href="List-of-technologies">Transistor</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a>
@@ -1394,7 +1399,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			3D printing
+			<a href="List-of-technologies">3D printing</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1406,7 +1411,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Active optics
+			<a href="List-of-technologies">Active optics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1418,7 +1423,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Assault rifle
+			<a href="List-of-technologies">Assault rifle</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Submachine gun</a>
@@ -1429,7 +1434,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Computer
+			<a href="List-of-technologies">Computer</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Float glass</a><br>
@@ -1446,7 +1451,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Continuous casting
+			<a href="List-of-technologies">Continuous casting</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Float glass</a>
@@ -1457,7 +1462,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Cybernetics
+			<a href="List-of-technologies">Cybernetics</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1471,7 +1476,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Genetic engineering
+			<a href="List-of-technologies">Genetic engineering</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Genetics</a><br>
@@ -1483,7 +1488,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			GPS
+			<a href="List-of-technologies">GPS</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Rocket engine</a>
@@ -1494,7 +1499,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Internet
+			<a href="List-of-technologies">Internet</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1506,7 +1511,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Maglev
+			<a href="List-of-technologies">Maglev</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Subway</a>
@@ -1517,7 +1522,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Napalm
+			<a href="List-of-technologies">Napalm</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Plastic explosive</a><br>
@@ -1529,7 +1534,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Nuclear fussion
+			<a href="List-of-technologies">Nuclear fussion</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Mass–energy equivalence</a>
@@ -1540,7 +1545,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Open-end spinning
+			<a href="List-of-technologies">Open-end spinning</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Ring spinner</a><br>
@@ -1552,7 +1557,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Organ transplants
+			<a href="List-of-technologies">Organ transplants</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Antibiotics</a><br>
@@ -1564,7 +1569,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Plastic recycling
+			<a href="List-of-technologies">Plastic recycling</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Paper recycling</a><br>
@@ -1576,7 +1581,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Rocket engine
+			<a href="List-of-technologies">Rocket engine</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Jet engine</a>
@@ -1587,7 +1592,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Social market
+			<a href="List-of-technologies">Social market</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Minimum wage</a>
@@ -1598,7 +1603,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Spaceship
+			<a href="List-of-technologies">Spaceship</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1614,7 +1619,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
-			Telomeres
+			<a href="List-of-technologies">Telomeres</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Oncology</a>
@@ -1643,7 +1648,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Artificial organs
+			<a href="List-of-technologies">Artificial organs</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Organ transplants</a><br>
@@ -1655,7 +1660,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Artificial sapience
+			<a href="List-of-technologies">Artificial sapience</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cybernetics</a>
@@ -1666,7 +1671,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Brain-computer interfaces
+			<a href="List-of-technologies">Brain-computer interfaces</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Cybernetics</a>
@@ -1677,7 +1682,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Cold fusion
+			<a href="List-of-technologies">Cold fusion</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Nuclear fusion</a>
@@ -1688,7 +1693,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			CRISPR
+			<a href="List-of-technologies">CRISPR</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Genetic engineering</a>
@@ -1699,7 +1704,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Cyborgs
+			<a href="List-of-technologies">Cyborgs</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Artificial organs</a><br>
@@ -1712,7 +1717,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Drones
+			<a href="List-of-technologies">Drones</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Autogyro</a><br>
@@ -1726,7 +1731,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Graphene
+			<a href="List-of-technologies">Graphene</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1739,7 +1744,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Immortality
+			<a href="List-of-technologies">Immortality</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Nanotechnology</a><br>
@@ -1752,7 +1757,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Nanotechnology
+			<a href="List-of-technologies">Nanotechnology</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Graphene</a>
@@ -1763,7 +1768,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Quantum computer
+			<a href="List-of-technologies">Quantum computer</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
@@ -1775,7 +1780,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Quantum teleportation
+			<a href="List-of-technologies">Quantum teleportation</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Internet</a><br>
@@ -1787,7 +1792,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Stem cells
+			<a href="List-of-technologies">Stem cells</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Organ transplants</a>
@@ -1798,7 +1803,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Synthetic genome
+			<a href="List-of-technologies">Synthetic genome</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Genetic engineering</a>
@@ -1809,7 +1814,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
-			Universal income
+			<a href="List-of-technologies">Universal income</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Social market</a>

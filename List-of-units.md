@@ -1,38 +1,535 @@
 
-| Unit | Resources | Unlocked at |
-| ---- | --------- | ----------- |
-| Aircraft carrier | | [Flight](./List-of-technologies "Flight") |
-| Bagger | | [Internal combustion](./List-of-technologies "Internal combustion") |
-| Battleship | | [Submarine](./List-of-technologies "Submarine") |
-| Blimp | | [Steerable airship](./List-of-technologies "Steerable airship") |
-| Bulk carrier | | [Steam engine](./List-of-technologies "Steam engine") |
-| Cannoneer | | |
-| Caravan | | |
-| Cargo plane | | [Flight](./List-of-technologies "Flight") |
-| Clipper | | [Aquadynamics](./List-of-technologies "Aquadynamics") |
-| Destroyer | | [Spaceship](./List-of-technologies "Spaceship") |
-| Dredge | | [Steam engine](./List-of-technologies "Steam engine") |
-| Emigrant | | |
-| Explorer | | |
-| Freighter | | [Standard container](./List-of-technologies "Standard container") |
-| Frigate | | |
-| Galleon | | |
-| Grenadier | | [Grenade](./List-of-technologies "Grenade") |
-| Guard | | |
-| Gunboat | | [Steam engine](./List-of-technologies "Steam engine") |
-| Ironclad | | [Torpedo](./List-of-technologies "Torpedo") |
-| Lancer | | |
-| Musketeer | | |
-| Plane | | |
-| Research balloon | | [Ideal gas law](./List-of-technologies "Ideal gas law") |
-| Research vessel | | |
-| Rifleman | | [Rifleman](./List-of-technologies "Rifleman") |
-| Settler | | |
-| Spacecraft carrier | | [Spaceship](./List-of-technologies "Spaceship") |
-| Steamship | | [Steam engine](./List-of-technologies "Steam engine") |
-| Subchaser | | [Submarine](./List-of-technologies "Submarine") |
-| Submarine | | [Submarine](./List-of-technologies "Submarine") |
-| Tank | | [Tank](./List-of-technologies "Tank") |
-| Tanker | | [Steam engine](./List-of-technologies "Steam engine") |
-| Tugboat | | [Steam engine](./List-of-technologies "Steam engine") |
-| Zeppelin | | [Rigid airship](./List-of-technologies "Rigid airship") |
+<table>
+	<tr>
+		<th>
+			Unit
+		</th>
+		<th>
+			Resources
+		</th>
+		<th>
+			Unlocked at
+		</th>
+		<th>
+			Obsolete with
+		</th>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Aircraft carrier</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Artillery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Machine gun</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Bagger</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Battleship</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Submarine</a>
+		</td>
+		<td>
+			<a href="List-of-units">Destroyer</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Blimp</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steerable airship</a>
+		</td>
+		<td>
+			<a href="List-of-units">Zeppelin</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Bomber</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Cannoneer</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Artillery</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Caravan</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Cargo plane</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Clipper</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aquadynamics</a>
+		</td>
+		<td>
+			<a href="List-of-units">Steamship</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Destroyer</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Spaceship</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Dredge</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Emigrant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Explorer</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Fighter</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Freighter</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Standard container</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Frigate</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Gunboat</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Galleon</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Clipper</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Grenadier</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Grenade</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Guard</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Gunboat</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-units">Ironclad</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Infantry</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Submachine gun</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Ironclad</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Torpedo</a>
+		</td>
+		<td>
+			<a href="List-of-units">Battleship</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Lancer</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Tank</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Musketeer</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Rifleman</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Research balloon</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Ideal gas law</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Research vessel</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Rifleman</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Rifling</a>
+		</td>
+		<td>
+			<a href="List-of-units">Infantry</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Settler</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Spacecraft carrier</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Spaceship</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Steamship</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-units">Freighter</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Subchaser</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Submarine</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Submarine</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Submarine</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Tank</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Tank</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Tanker</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Tugboat</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Zeppelin</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Rigid airship</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
