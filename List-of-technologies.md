@@ -160,7 +160,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Seed bank</a>
 		</td>
 	</tr>
 </table>
@@ -213,7 +213,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Taxonomy</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Fish farm</a>
 		</td>
 	</tr>
 	<tr>
@@ -229,7 +229,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-technologies">Condonimium</a>
+			<a href="List-of-technologies">Condominium</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Stock</a>
@@ -681,6 +681,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-buildings">Crematorium</a><br>
+			<a href="List-of-buildings">Transfer station</a><br>
 			<a href="List-of-connections">Sewer</a><br>
 			<a href="List-of-buildings">Waterworks</a>
 		</td>
@@ -727,7 +728,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Froth flotation</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Hydroponic farm</a>
 		</td>
 	</tr>
 	<tr>
@@ -901,6 +902,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Stadium</a><br>
 			<a href="List-of-buildings">Steel mill</a>
 		</td>
 	</tr>
@@ -1065,7 +1067,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Aircraft carrier</a><br>
-			<a href="List-of-units">Cargo plane</a>
+			<a href="List-of-buildings">Airport</a><br>
+			<a href="List-of-units">Cargo plane</a><br>
+			<a href="List-of-buildings">Military base</a>
 		</td>
 	</tr>
 	<tr>
@@ -1076,7 +1080,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Condonimium</a><br>
+			<a href="List-of-buildings">Condominium</a><br>
 			<a href="List-of-buildings">Tower block</a>
 		</td>
 	</tr>
@@ -1206,7 +1210,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Precast concrete</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Condonimium</a><br>
+			<a href="List-of-technologies">Condominium</a><br>
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
@@ -1365,6 +1369,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Military factory</a>
 			<a href="List-of-units">Tank</a>
 		</td>
 	</tr>

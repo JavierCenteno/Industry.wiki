@@ -1,132 +1,1444 @@
 
-| Building | Resources | Unlocked at |
-| -------- | --------- | ----------- |
-| Aircraft factory | | [Ideal gas law](./List-of-technologies "Ideal gas law") |
-| Apartments | | [Condonimium](./List-of-technologies "Condonimium") |
-| Appliance factory | | [Transistor](./List-of-technologies "Transistor") |
-| Arcade | | [Computer](./List-of-technologies "Computer") |
-| Armory | | |
-| Art school | | |
-| Assembly plant | | [Assembly line](./List-of-technologies "Assembly line") |
-| Asylum | | [Psychology](./List-of-technologies "Psychology") |
-| Bank | | |
-| Bee farm | | |
-| Biology college | | |
-| Biomass plant | | |
-| Bowling alley | | |
-| Bus station | | [Internal combustion](./List-of-technologies "Internal combustion") |
-| Cannery | | [Canning](./List-of-technologies "Canning") |
-| Casino | | |
-| Cemetery | | |
-| Chemical plant | | [Chemistry](./List-of-technologies "Chemistry") |
-| Cigar factory | | |
-| Movie theater | | [Film](./List-of-technologies "Film") |
-| Circuit factory | | [Transistor](./List-of-technologies "Transistor") |
-| Clinic | | |
-| Cloth factory | | |
-| Coal plant | | [Dynamo](./List-of-technologies "Dynamo") |
-| Computer factory | | [Computer](./List-of-technologies "Computer") |
-| Concrete factory | | |
-| Condonimium | | [Float glass](./List-of-technologies "Float glass") |
-| Conventillo | | |
-| Council | | |
-| Crematorium | | |
-| Dam | | [Turbine](./List-of-technologies "Turbine") |
-| Desalination plant | | [Molecular biology](./List-of-technologies "Molecular biology") |
-| Nightclub | | |
-| Distillery | | |
-| Dump | | |
-| Electrical factory | | |
-| Elementary school | | [Mandatory education](./List-of-technologies "Mandatory education") |
-| Embassy | | |
-| Factory farm | | |
-| Farm | | |
-| Fertilizer factory | | |
-| Fort | | |
-| Fuel plant | | [Dynamo](./List-of-technologies "Dynamo") |
-| Furnace | | |
-| Fusion plant | | [Cold fusion](./List-of-technologies "Cold fusion") |
-| Gas plant | | [Combined cycle](./List-of-technologies "Combined cycle") |
-| Gear factory | | |
-| Genetic institute | | [Genetic engineering](./List-of-technologies "Genetic engineering") |
-| Geothermal plant | | [Turbine](./List-of-technologies "Turbine") |
-| Government | | |
-| Gymnasium | | |
-| High school | | [Mandatory education](./List-of-technologies "Mandatory education") |
-| Hospital | | |
-| Hotel | | |
-| House | | |
-| Hydroponic farm | | |
-| Igloo | | |
-| Jail | | |
-| Library | | |
-| Logging camp | | |
-| Longhouse | | |
-| Marefactory | | |
-| Market | | |
-| Metal mill | | |
-| Military base | | |
-| Military factory | | |
-| Mine | | |
-| Ministry | | |
-| Missile silo | | [Rocket engine](./List-of-technologies "Rocket engine") |
-| Motel | | |
-| Newspaper | | |
-| Nuclear plant | | [Mass–energy equivalence](./List-of-technologies "Mass–energy equivalence") |
-| Nursery | | |
-| Office | | |
-| Oil refinery | | [Refining](./List-of-technologies "Refining") |
-| Paper factory | | |
-| Parliament | | [Separation of powers](./List-of-technologies "Separation of powers") |
-| Peat plant | | [Dynamo](./List-of-technologies "Dynamo") |
-| Pharmaceutical factory | | [Antibiotics](./List-of-technologies "Antibiotics") |
-| Piscifactory | | |
-| Plastic factory | | [Plastic](./List-of-technologies "Plastic") |
-| Plattenbau | | [Precast concrete](./List-of-technologies "Precast concrete") |
-| Politechnic college | | |
-| Pool | | [Electrorefining](./List-of-technologies "Electrorefining") |
-| Psychology college | | [Psychology](./List-of-technologies "Psychology") |
-| Pub | | |
-| Quarry | | |
-| Quarters | | |
-| Radio station | | [Radio](./List-of-technologies "Radio") |
-| Ranch | | |
-| Recycling station | | [Plastic recycling](./List-of-technologies "Plastic recycling") |
-| Refectory | | |
-| Rig | | [Internal combustion](./List-of-technologies "Internal combustion") |
-| Rubber factory | | [Vulcanization](./List-of-technologies "Vulcanization") |
-| Sawmill | | |
-| Sea platform | | [Torpedo](./List-of-technologies "Torpedo") |
-| Seed bank | | [Torpedo](./List-of-technologies "Torpedo") |
-| Shipyard | | |
-| Slaughterhouse | | |
-| Slum | | |
-| Solar plant | | [Turbine](./List-of-technologies "Turbine") |
-| Space program | | [Spaceship](./List-of-technologies "Spaceship") |
-| Stadium | | |
-| Steel mill | | [Steel](./List-of-technologies "Steel") |
-| Stock market | | [Stock](./List-of-technologies "Stock") |
-| Study | | |
-| Substation | | [Alternating current](./List-of-technologies "Alternating current") |
-| Subway station | | [Subway](./List-of-technologies "Subway") |
-| Telecom tower | | [Semaphores](./List-of-technologies "Semaphores") |
-| Tenement | | [Condonimium](./List-of-technologies "Condonimium") |
-| Tepee | | |
-| Theater | | |
-| Tidal plant | | [Turbine](./List-of-technologies "Turbine") |
-| Tower block | | [Float glass](./List-of-technologies "Float glass") |
-| Townhouse | | |
-| Trading factory | | |
-| Train station | | [Locomotive](./List-of-technologies "Locomotive") |
-| Transfer station | | |
-| Trench | | |
-| Tribunal | | |
-| TV station | | [Television](./List-of-technologies "Television") |
-| Vehicle factory | | [Internal combustion](./List-of-technologies "Internal combustion") |
-| Watch tower | | |
-| Water pump | | [Steam pump](./List-of-technologies "Steam pump") |
-| Waterworks | | [Epidemiology](./List-of-technologies "Epidemiology") |
-| Well | | [Steam pump](./List-of-technologies "Steam pump") |
-| Wind turbine | | [Turbine](./List-of-technologies "Turbine") |
-| Workshop | | |
-| Yarn mill | | |
+<table>
+	<tr>
+		<th>
+			Unit
+		</th>
+		<th>
+			Resources
+		</th>
+		<th>
+			Unlocked at
+		</th>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Aircraft factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Ideal gas law</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Airport</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Apartments</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Condominium</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Appliance factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Arcade</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Armory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Art school</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Assembly plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Assembly line</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Asylum</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Psychology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Bank</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Bee farm</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Biomass plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Bowling alley</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Bus station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Cannery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Canning</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Casino</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Cemetery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Chemical plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Chemistry</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Cigar factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Movie theater</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Film</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Circuit factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Clinic</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Cloth factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Coal plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamo</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Computer factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Concrete factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Condominium</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Float glass</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Conventillo</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Council</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Crematorium</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Epidemiology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Dam</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Desalination plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Molecular biology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Nightclub</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Distillery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Dump</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Electrical factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Voltaic pile</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Elementary school</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Mandatory education</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Embassy</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Factory farm</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Biochemistry</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Farm</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Fertilizer factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Fish farm</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Biology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Fort</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Fuel plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamo</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Furnace</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Fusion plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Cold fusion</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Gas plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Combined cycle</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Gear factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Genetic institute</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Genetic engineering</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Geothermal plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Government</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Gymnasium</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">High school</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Mandatory education</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Hospital</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Hotel</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">House</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Hydroponic farm</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Hydroponics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Igloo</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Jail</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Library</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Logging camp</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Longhouse</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Market</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Metal mill</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Military base</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Flight</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Military factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Tank</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Mine</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Ministry</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Missile silo</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Rocket engine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Motel</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Newspaper</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Nuclear plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Mass–energy equivalence</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Nursery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Office</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Oil refinery</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Refining</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Paper factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Parliament</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Separation of powers</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Peat plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Dynamo</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Pharmaceutical factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Antibiotics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Plastic factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Plastic</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Plattenbau</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Precast concrete</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Pool</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Electrorefining</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Psychology college</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Psychology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Pub</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Quarry</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Quarters</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Radio station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Ranch</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Recycling station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Plastic recycling</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Refectory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Rig</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Rubber factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Vulcanization</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Sawmill</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Sea platform</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Torpedo</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Seed bank</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Taxonomy</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Shipyard</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Slaughterhouse</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Slum</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Solar plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Space program</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Spaceship</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Stadium</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Steel mill</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Stock market</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Stock</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Study</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Substation</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Alternating current</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Subway station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Subway</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Telecom tower</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Semaphores</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tenement</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Condominium</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tenement</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Condominium</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tepee</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Theater</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tidal plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tower block</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Float glass</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Townhouse</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Trading factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Train station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Locomotive</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Transfer station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Epidemiology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Trench</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Tribunal</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">TV station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Television</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Vehicle factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Watch tower</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Water pump</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam pump</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Waterworks</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Epidemiology</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Well</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Steam pump</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Wind turbine</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Workshop</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Yarn mill</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
