@@ -317,7 +317,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Electric machine</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Electrical factory</a>
 		</td>
 	</tr>
 </table>
@@ -645,7 +645,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Factory farm</a>
 		</td>
 	</tr>
 	<tr>
@@ -1046,7 +1046,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-technologies">Mass–energy equivalence</a>
+			<a href="List-of-technologies">Mass&dash;energy equivalence</a>
 		</td>
 		<td>
 			<a href="List-of-technologies">Quantum mechanics</a>
@@ -1123,7 +1123,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Laser</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Mass–energy equivalence</a><br>
+			<a href="List-of-technologies">Mass&dash;energy equivalence</a><br>
 			<a href="List-of-technologies">Optical fiber</a><br>
 			<a href="List-of-technologies">X-ray</a>
 		</td>
@@ -1377,7 +1377,8 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-buildings">Appliance factory</a><br>
-			<a href="List-of-buildings">Circuit factory</a>
+			<a href="List-of-buildings">Circuit factory</a><br>
+			<a href="List-of-buildings">Nightclub</a>
 		</td>
 	</tr>
 </table>
@@ -1538,7 +1539,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Nuclear fussion</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Mass–energy equivalence</a>
+			<a href="List-of-technologies">Mass&dash;energy equivalence</a>
 		</td>
 		<td>
 			Nothing
@@ -1608,7 +1609,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
-			<a href="List-of-technologies">Mass-energy equivalence</a><br>
+			<a href="List-of-technologies">Mass&dash;energy equivalence</a><br>
 			<a href="List-of-technologies">Rocket engine</a><br>
 			<a href="List-of-technologies">Submarine</a>
 		</td>
