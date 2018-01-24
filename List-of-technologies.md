@@ -1123,7 +1123,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Laser</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Mass&dash;energy equivalence</a><br>
+			<a href="List-of-technologies">Mass-energy equivalence</a><br>
 			<a href="List-of-technologies">Optical fiber</a><br>
 			<a href="List-of-technologies">X-ray</a>
 		</td>
@@ -1539,7 +1539,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Nuclear fussion</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Mass&dash;energy equivalence</a>
+			<a href="List-of-technologies">Mass-energy equivalence</a>
 		</td>
 		<td>
 			Nothing
@@ -1609,7 +1609,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
-			<a href="List-of-technologies">Mass&dash;energy equivalence</a><br>
+			<a href="List-of-technologies">Mass-energy equivalence</a><br>
 			<a href="List-of-technologies">Rocket engine</a><br>
 			<a href="List-of-technologies">Submarine</a>
 		</td>
