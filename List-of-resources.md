@@ -1,9 +1,48 @@
+<table>
+	<tr>
+		<th>
+			Resource
+		</th>
+		<th>
+			Attributes
+		</th>
+		<th>
+			Obtained at
+		</th>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.32.png?raw=true.jpg" alt="Asphalt">Asphalt</a>
+		</td>
+		<td>
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.32.png?raw=true.jpg" alt="Barley grain">Barley grain</a>
+		</td>
+		<td>
+			Edible, Oily, Perishable, Seed
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.32.png?raw=true.jpg" alt="Bauxite">Bauxite</a>
+		</td>
+		<td>
+			Mineral, Solid
+		</td>
+		<td>
+		</td>
+	</tr>
+</table>
 
 | Icon | Resource name | Attributes |
 | ---- | ------------- | ---------- |
-| ![Asphalt](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.64.png?raw=true "Asphalt") | Asphalt | |
-| ![Barley grain](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.64.png?raw=true "Barley grain") | Barley grain | Edible, Oily, Perishable, Seed |
-| ![Bauxite](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.64.png?raw=true "Bauxite") | Bauxite | Mineral, Solid |
 | ![Beer](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/beer.64.png?raw=true "Beer") | Beer | Luxury |
 | ![Brick](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/brick.64.png?raw=true "Brick") | Brick | |
 | ![Cinnabar](https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/cinnabar.64.png?raw=true "Cinnabar") | Cinnabar | Mineral, Solid |
