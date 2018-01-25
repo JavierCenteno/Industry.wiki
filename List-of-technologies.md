@@ -1850,7 +1850,7 @@ Technologies that make up the Space Era, starting by default in the year 2050.
 	</tr>
 	<tr>
 		<td>
-			Theory of everything
+			<a href="Theory-of-everything">Theory of everything</a>
 		</td>
 		<td>
 			All other technologies
