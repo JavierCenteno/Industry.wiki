@@ -12,7 +12,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.32.png?raw=true.jpg" alt="Asphalt">Asphalt</a>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.32.png?raw=true.jpg" height="16" alt="Asphalt">Asphalt</a>
 		</td>
 		<td>
 		</td>
@@ -21,7 +21,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.32.png?raw=true.jpg" alt="Barley grain">Barley grain</a>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.32.png?raw=true.jpg" height="16" alt="Barley grain">Barley grain</a>
 		</td>
 		<td>
 			Edible, Oily, Perishable, Seed
@@ -31,7 +31,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.32.png?raw=true.jpg" alt="Bauxite">Bauxite</a>
+			<a href="List-of-resources"><img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/bauxite.32.png?raw=true.jpg" height="16" alt="Bauxite">Bauxite</a>
 		</td>
 		<td>
 			Mineral, Solid
