@@ -251,10 +251,10 @@
 	</tr>
 	<tr>
 		<td>
-			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/coffee.64.png?raw=true.jpg" alt="Coffee">
+			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/coffeebean.64.png?raw=true.jpg" alt="Coffee beans">
 		</td>
 		<td>
-			<a href="List-of-resources">Coffee</a>
+			<a href="List-of-resources">Coffee beans</a>
 		</td>
 		<td>
 			Cannable, Luxury, Perishable, Seed
@@ -459,7 +459,7 @@
 	</tr>
 	<tr>
 		<td>
-			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaves.64.png?raw=true.jpg" alt="Hemp leaves">
+			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/hempleaf.64.png?raw=true.jpg" alt="Hemp leaves">
 		</td>
 		<td>
 			<a href="List-of-resources">Hemp leaves</a>
@@ -797,7 +797,7 @@
 	</tr>
 	<tr>
 		<td>
-			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/tealeaves.64.png?raw=true.jpg" alt="Tea leaves">
+			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/tealeaf.64.png?raw=true.jpg" alt="Tea leaves">
 		</td>
 		<td>
 			<a href="List-of-resources">Tea leaves</a>
