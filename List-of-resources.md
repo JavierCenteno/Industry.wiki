@@ -381,7 +381,7 @@
 	</tr>
 	<tr>
 		<td>
-			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/feldspar.64.png?raw=true.jpg" alt="Fuel">
+			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/fuel.64.png?raw=true.jpg" alt="Fuel">
 		</td>
 		<td>
 			<a href="List-of-resources">Fuel</a>
