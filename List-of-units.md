@@ -170,6 +170,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-units">Cruise ship</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-units">Destroyer</a>
 		</td>
 		<td>

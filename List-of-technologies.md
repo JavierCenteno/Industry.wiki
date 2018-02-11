@@ -439,6 +439,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-units">Cruise ship</a><br>
 			<a href="List-of-units">Research vessel</a><br>
 			<a href="List-of-buildings">Rig</a><br>
 			<a href="List-of-units">Tanker</a>
@@ -739,7 +740,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Rifling</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-units">Artillery</a>
 		</td>
 	</tr>
 	<tr>
@@ -1296,7 +1297,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Machine gun</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-units">Infantry</a>
 		</td>
 	</tr>
 	<tr>
