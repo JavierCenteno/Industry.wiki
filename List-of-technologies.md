@@ -1057,7 +1057,8 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-units">Aircraft carrier</a><br>
 			<a href="List-of-buildings">Airport</a><br>
-			<a href="List-of-units">Cargo plane</a><br>
+			<a href="List-of-units">Bomber</a><br>
+			<a href="List-of-units">Fighter</a><br>
 			<a href="List-of-buildings">Military base</a>
 		</td>
 	</tr>
@@ -1106,7 +1107,10 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Turbine</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-units">Airliner</a><br>
+			<a href="List-of-units">Cargo plane</a><br>
+			<a href="List-of-units">Jet bomber</a><br>
+			<a href="List-of-units">Jet fighter</a>
 		</td>
 	</tr>
 	<tr>

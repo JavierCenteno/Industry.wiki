@@ -11,7 +11,7 @@
 			Unlocked at
 		</th>
 		<th>
-			Obsolete with
+			Made obsolete by
 		</th>
 	</tr>
 	<tr>
@@ -23,6 +23,20 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Flight</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Airliner</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Jet engine</a>
 		</td>
 		<td>
 			None
@@ -95,7 +109,7 @@
 			<a href="List-of-technologies">Flight</a>
 		</td>
 		<td>
-			None
+			<a href="List-of-units">Jet bomber</a>
 		</td>
 	</tr>
 	<tr>
@@ -134,7 +148,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Flight</a>
+			<a href="List-of-technologies">Jet engine</a>
 		</td>
 		<td>
 			None
@@ -221,7 +235,7 @@
 			<a href="List-of-technologies">Flight</a>
 		</td>
 		<td>
-			None
+			<a href="List-of-units">Jet fighter</a>
 		</td>
 	</tr>
 	<tr>
@@ -334,6 +348,34 @@
 		</td>
 		<td>
 			<a href="List-of-units">Battleship</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Jet bomber</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Jet engine</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Jet fighter</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Jet engine</a>
+		</td>
+		<td>
+			None
 		</td>
 	</tr>
 	<tr>
@@ -529,7 +571,7 @@
 			<a href="List-of-technologies">Rigid airship</a>
 		</td>
 		<td>
-			None
+			<a href="List-of-units">Airliner</a>
 		</td>
 	</tr>
 </table>
