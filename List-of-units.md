@@ -137,7 +137,7 @@
 			None
 		</td>
 		<td>
-			None
+			<a href="List-of-units">Road train</a>
 		</td>
 	</tr>
 	<tr>
@@ -460,6 +460,20 @@
 		</td>
 		<td>
 			<a href="List-of-units">Infantry</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Road train</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
+		</td>
+		<td>
+			None
 		</td>
 	</tr>
 	<tr>

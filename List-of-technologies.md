@@ -609,6 +609,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-units">Bagger</a><br>
 			<a href="List-of-buildings">Bus station</a><br>
 			<a href="List-of-connections">Highway</a><br>
+			<a href="List-of-units">Road train</a><br>
 			<a href="List-of-buildings">Vehicle factory</a>
 		</td>
 	</tr>
