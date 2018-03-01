@@ -184,20 +184,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Dredge</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Steam engine</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Emigrant</a>
 		</td>
 		<td>

@@ -281,7 +281,6 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam pump</a>
 		</td>
 		<td>
-			<a href="List-of-units">Dredge</a><br>
 			<a href="List-of-units">Gunboat</a><br>
 			<a href="List-of-units">Steamship</a><br>
 			<a href="List-of-units">Tugboat</a>
