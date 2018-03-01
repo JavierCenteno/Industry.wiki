@@ -58,20 +58,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Bagger</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Aerodynamics</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Battleship</a>
 		</td>
 		<td>
