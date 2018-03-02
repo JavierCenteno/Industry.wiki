@@ -35,6 +35,17 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-connections">Freeway</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-connections">Gasoduct</a>
 		</td>
 		<td>
@@ -42,17 +53,6 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam pump</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-connections">Highway</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Aerodynamics</a>
 		</td>
 	</tr>
 	<tr>

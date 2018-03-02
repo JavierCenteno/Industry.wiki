@@ -885,6 +885,17 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-technologies">Rebar</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-technologies">Social security</a>
 		</td>
 		<td>
@@ -1107,8 +1118,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Turbine</a>
 		</td>
 		<td>
-			<a href="List-of-units">Airliner</a><br>
-			<a href="List-of-units">Cargo plane</a><br>
 			<a href="List-of-units">Jet bomber</a><br>
 			<a href="List-of-units">Jet fighter</a>
 		</td>
@@ -1176,6 +1185,42 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-technologies">Radar</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Jet engine</a><br>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-units">Airliner</a><br>
+			<a href="List-of-units">Cargo plane</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Spectroscopy</a><br>
+			<a href="List-of-technologies">Telephone</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Radio station</a>
+		</td>
+	</tr>
+		<tr>
+		<td>
+			<a href="List-of-technologies">Robotics</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Tabulating machine</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-technologies">Oncology</a>
 		</td>
 		<td>
@@ -1215,7 +1260,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Condominium</a><br>
-			<a href="List-of-technologies">Steel</a>
+			<a href="List-of-technologies">Rebar</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Plattenbau</a>
@@ -1234,18 +1279,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-technologies">Radio</a>
-		</td>
-		<td>
-			<a href="List-of-technologies">Spectroscopy</a><br>
-			<a href="List-of-technologies">Telephone</a>
-		</td>
-		<td>
-			<a href="List-of-buildings">Radio station</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-technologies">Rigid airship</a>
 		</td>
 		<td>
@@ -1253,17 +1286,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Zeppelin</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-technologies">Robotics</a>
-		</td>
-		<td>
-			<a href="List-of-technologies">Tabulating machine</a>
-		</td>
-		<td>
-			Nothing
 		</td>
 	</tr>
 	<tr>
@@ -1304,6 +1326,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Submarine</a>
 		</td>
 		<td>
+			<a href="List-of-technologies">Radar</a><br>
 			<a href="List-of-technologies">Steel</a><br>
 			<a href="List-of-technologies">Steerable airship</a><br>
 			<a href="List-of-technologies">Torpedo</a><br>
@@ -1353,19 +1376,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-technologies">Television</a>
-		</td>
-		<td>
-			<a href="List-of-technologies">Cathode rays</a><br>
-			<a href="List-of-technologies">Film</a><br>
-			<a href="List-of-technologies">Radio</a>
-		</td>
-		<td>
-			<a href="List-of-buildings">TV station</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-technologies">Tank</a>
 		</td>
 		<td>
@@ -1375,6 +1385,19 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-buildings">Military factory</a>
 			<a href="List-of-units">Tank</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Television</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Cathode rays</a><br>
+			<a href="List-of-technologies">Film</a><br>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">TV station</a>
 		</td>
 	</tr>
 	<tr>
@@ -1476,9 +1499,8 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Cybernetics</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Computer</a><br>
+			<a href="List-of-technologies">Internet</a><br>
 			<a href="List-of-technologies">Neurobiology</a><br>
-			<a href="List-of-technologies">Radio</a><br>
 			<a href="List-of-technologies">Robotics</a>
 		</td>
 		<td>

@@ -36,7 +36,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Jet engine</a>
+			<a href="List-of-technologies">Radar</a>
 		</td>
 		<td>
 			None
@@ -134,7 +134,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Jet engine</a>
+			<a href="List-of-technologies">Radar</a>
 		</td>
 		<td>
 			None
