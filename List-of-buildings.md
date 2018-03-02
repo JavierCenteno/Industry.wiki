@@ -30,7 +30,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Flight</a>
+			<a href="List-of-technologies">Radar</a>
 		</td>
 	</tr>
 	<tr>
@@ -79,7 +79,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Art school</a>
+			<a href="List-of-buildings">Art college</a>
 		</td>
 		<td>
 			None
@@ -113,6 +113,17 @@
 	<tr>
 		<td>
 			<a href="List-of-buildings">Bank</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Bar</a>
 		</td>
 		<td>
 			None
@@ -157,6 +168,17 @@
 	<tr>
 		<td>
 			<a href="List-of-buildings">Bowling alley</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Brickworks</a>
 		</td>
 		<td>
 			None
@@ -233,17 +255,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Movie theater</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Film</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Circuit factory</a>
 		</td>
 		<td>
@@ -284,6 +295,17 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamo</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Communication tower</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Semaphores</a>
 		</td>
 	</tr>
 	<tr>
@@ -376,17 +398,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Nightclub</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Transistor</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Distillery</a>
 		</td>
 		<td>
@@ -398,6 +409,17 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Drug factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Antibiotics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Dump</a>
 		</td>
 		<td>
@@ -405,17 +427,6 @@
 		</td>
 		<td>
 			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Electrical factory</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Voltaic pile</a>
 		</td>
 	</tr>
 	<tr>
@@ -497,6 +508,17 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Foundry</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Fuel plant</a>
 		</td>
 		<td>
@@ -504,17 +526,6 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamo</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Furnace</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
 		</td>
 	</tr>
 	<tr>
@@ -541,28 +552,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Gear factory</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Genetic institute</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Genetic engineering</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Geothermal plant</a>
 		</td>
 		<td>
@@ -574,7 +563,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Government</a>
+			<a href="List-of-buildings">Glass workshop</a>
 		</td>
 		<td>
 			None
@@ -585,7 +574,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Gymnasium</a>
+			<a href="List-of-buildings">Government</a>
 		</td>
 		<td>
 			None
@@ -662,28 +651,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Jail</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Library</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Logging camp</a>
 		</td>
 		<td>
@@ -739,7 +706,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Military factory</a>
+			<a href="List-of-buildings">Military vehicle factory</a>
 		</td>
 		<td>
 			None
@@ -789,7 +756,18 @@
 			None
 		</td>
 		<td>
+			<a href="List-of-technologies">Television</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Movie theater</a>
+		</td>
+		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Film</a>
 		</td>
 	</tr>
 	<tr>
@@ -805,13 +783,24 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Nightclub</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Nuclear plant</a>
 		</td>
 		<td>
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Mass–energy equivalence</a>
+			<a href="List-of-technologies">Massï¿½energy equivalence</a>
 		</td>
 	</tr>
 	<tr>
@@ -882,17 +871,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Pharmaceutical factory</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Antibiotics</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Plastic factory</a>
 		</td>
 		<td>
@@ -937,6 +915,17 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Prison</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Psychology college</a>
 		</td>
 		<td>
@@ -944,17 +933,6 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Psychology</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Pub</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
 		</td>
 	</tr>
 	<tr>
@@ -1003,7 +981,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Recycling station</a>
+			<a href="List-of-buildings">Recycling plant</a>
 		</td>
 		<td>
 			None
@@ -1015,6 +993,17 @@
 	<tr>
 		<td>
 			<a href="List-of-buildings">Refectory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Resort</a>
 		</td>
 		<td>
 			None
@@ -1081,6 +1070,17 @@
 	<tr>
 		<td>
 			<a href="List-of-buildings">Shipyard</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Shoe factory</a>
 		</td>
 		<td>
 			None
@@ -1197,28 +1197,6 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Subway</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Telecom tower</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Semaphores</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-buildings">Tenement</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Condominium</a>
 		</td>
 	</tr>
 	<tr>
@@ -1399,6 +1377,28 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Wave plant</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Weather station</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Radar</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Well</a>
 		</td>
 		<td>
@@ -1417,6 +1417,17 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Turbine</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Wire factory</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Voltaic pile</a>
 		</td>
 	</tr>
 	<tr>

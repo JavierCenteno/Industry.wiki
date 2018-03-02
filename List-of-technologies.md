@@ -100,7 +100,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
-			<a href="List-of-buildings">Telecom tower</a>
+			<a href="List-of-buildings">Communication tower</a>
 		</td>
 	</tr>
 	<tr>
@@ -978,6 +978,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-buildings">Geothermal plant</a><br>
 			<a href="List-of-buildings">Solar plant</a><br>
 			<a href="List-of-buildings">Tidal Plant</a><br>
+			<a href="List-of-buildings">Wave plant</a><br>
 			<a href="List-of-buildings">Wind turbine</a>
 		</td>
 	</tr>
@@ -1080,7 +1081,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Aircraft carrier</a><br>
-			<a href="List-of-buildings">Airport</a><br>
 			<a href="List-of-units">Bomber</a><br>
 			<a href="List-of-units">Fighter</a><br>
 			<a href="List-of-buildings">Military base</a>
@@ -1206,7 +1206,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Airliner</a><br>
-			<a href="List-of-units">Cargo plane</a>
+			<a href="List-of-buildings">Airport</a><br>
+			<a href="List-of-units">Cargo plane</a><br>
+			<a href="List-of-buildings">Weather station</a>
 		</td>
 	</tr>
 	<tr>
@@ -1410,6 +1412,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Radio</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Motel</a><br>
 			<a href="List-of-buildings">TV station</a>
 		</td>
 	</tr>
