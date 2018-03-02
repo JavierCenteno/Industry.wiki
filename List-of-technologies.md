@@ -721,6 +721,19 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-technologies">Heat pump</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Canning</a><br>
+			<a href="List-of-technologies">Dynamo</a><br>
+			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-technologies">Hydroponics</a>
 		</td>
 		<td>
