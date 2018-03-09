@@ -409,6 +409,17 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Dock</a>
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Drug factory</a>
 		</td>
 		<td>
