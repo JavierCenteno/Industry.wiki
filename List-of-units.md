@@ -1,3 +1,24 @@
+## Unit categories
+
+<table>
+	<tr>
+		<td>
+			Air
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Land
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Water
+		</td>
+	</tr>
+</table>
+
+## Units
 
 <table>
 	<tr>
@@ -17,7 +38,7 @@
 			Made obsolete by
 		</th>
 	</tr>
-	<tr style="color:blue">
+	<tr>
 		<td>
 			<a href="List-of-units">Aircraft carrier</a>
 		</td>
@@ -34,7 +55,7 @@
 			None
 		</td>
 	</tr>
-	<tr style="color:red">
+	<tr>
 		<td>
 			<a href="List-of-units">Airliner</a>
 		</td>
@@ -51,7 +72,7 @@
 			None
 		</td>
 	</tr>
-	<tr style="color:green">
+	<tr>
 		<td>
 			<a href="List-of-units">Artillery</a>
 		</td>

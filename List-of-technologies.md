@@ -1,4 +1,3 @@
-
 ## Era of Workshops
 
 Technologies that make up the Era of Workshops, starting by default in the year 1700.

@@ -1,3 +1,74 @@
+## Building categories
+
+<table>
+	<tr>
+		<td>
+			Education and research
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Electricity
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Health
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Heavy industry
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Housing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Infrastructure
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Leisure
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Light industry
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Military
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Native
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Political
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Primary industry
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Services
+		</td>
+	</tr>
+</table>
+
+## Buildings
 
 <table>
 	<tr>
