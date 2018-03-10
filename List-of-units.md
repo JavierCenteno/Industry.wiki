@@ -5,7 +5,7 @@
 			Unit
 		</th>
 		<th>
-			Cathegory
+			Category
 		</th>
 		<th>
 			Resources
