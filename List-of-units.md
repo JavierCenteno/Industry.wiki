@@ -17,7 +17,7 @@
 			Made obsolete by
 		</th>
 	</tr>
-	<tr>
+	<tr style="color:blue">
 		<td>
 			<a href="List-of-units">Aircraft carrier</a>
 		</td>
@@ -34,7 +34,7 @@
 			None
 		</td>
 	</tr>
-	<tr>
+	<tr style="color:red">
 		<td>
 			<a href="List-of-units">Airliner</a>
 		</td>
@@ -51,7 +51,7 @@
 			None
 		</td>
 	</tr>
-	<tr>
+	<tr style="color:green">
 		<td>
 			<a href="List-of-units">Artillery</a>
 		</td>
