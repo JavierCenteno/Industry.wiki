@@ -486,6 +486,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Chemistry</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biofuel plant</a><br>
 			<a href="List-of-buildings">Oil refinery</a>
 		</td>
 	</tr>
