@@ -13,11 +13,6 @@
 	</tr>
 	<tr>
 		<td>
-			Health
-		</td>
-	</tr>
-	<tr>
-		<td>
 			Heavy industry
 		</td>
 	</tr>
@@ -59,6 +54,11 @@
 	<tr>
 		<td>
 			Primary industry
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Public health
 		</td>
 	</tr>
 	<tr>
@@ -202,7 +202,7 @@
 			<a href="List-of-buildings">Asylum</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -370,7 +370,7 @@
 			<a href="List-of-buildings">Cemetery</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -426,7 +426,7 @@
 			<a href="List-of-buildings">Clinic</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -552,7 +552,7 @@
 			<a href="List-of-buildings">Crematorium</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -636,7 +636,7 @@
 			<a href="List-of-buildings">Dump</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -860,7 +860,7 @@
 			<a href="List-of-buildings">Hospital</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -1350,7 +1350,7 @@
 			<a href="List-of-buildings">Recycling plant</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -1742,7 +1742,7 @@
 			<a href="List-of-buildings">Transfer station</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
@@ -1840,7 +1840,7 @@
 			<a href="List-of-buildings">Waterworks</a>
 		</td>
 		<td>
-			Health
+			Public health
 		</td>
 		<td>
 			None
