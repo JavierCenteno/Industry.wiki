@@ -1667,17 +1667,6 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-units">Spacecraft carrier</a>
 		</td>
 	</tr>
-	<tr>
-		<td>
-			<a href="List-of-technologies">Telomeres</a>
-		</td>
-		<td>
-			<a href="List-of-technologies">Oncology</a>
-		</td>
-		<td>
-			Nothing
-		</td>
-	</tr>
 </table>
 
 ## Information Era
@@ -1732,6 +1721,17 @@ Technologies that make up the Information Era, starting by default in the year 2
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-technologies">Blockchain</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Internet</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-technologies">Cold fusion</a>
 		</td>
 		<td>
@@ -1747,6 +1747,20 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Genetic engineering</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Cryonics</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Nanotechnology</a><br>
+			<a href="List-of-technologies">Oncology</a><br>
+			<a href="List-of-technologies">Organ transplants</a>
+			<a href="List-of-technologies">Stem cells</a>
 		</td>
 		<td>
 			Nothing
@@ -1787,19 +1801,6 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Computer</a><br>
 			<a href="List-of-technologies">Plastic recycling</a><br>
 			<a href="List-of-technologies">Steel</a>
-		</td>
-		<td>
-			Nothing
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-technologies">Immortality</a>
-		</td>
-		<td>
-			<a href="List-of-technologies">Nanotechnology</a><br>
-			<a href="List-of-technologies">Stem cells</a><br>
-			<a href="List-of-technologies">Telomeres</a>
 		</td>
 		<td>
 			Nothing
