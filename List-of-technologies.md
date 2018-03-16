@@ -1489,6 +1489,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Float glass</a><br>
+			<a href="List-of-technologies">Information theory</a><br>
 			<a href="List-of-technologies">Laser</a><br>
 			<a href="List-of-technologies">Optical fiber</a><br>
 			<a href="List-of-technologies">Plastic</a><br>
@@ -1533,7 +1534,7 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Molecular biology</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Genetic institute</a><br>
+			Nothing
 		</td>
 	</tr>
 	<tr>
@@ -1549,11 +1550,21 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-technologies">Information theory</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-technologies">Internet</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Computer</a><br>
-			<a href="List-of-technologies">Radio</a>
+			<a href="List-of-technologies">Computer</a>
 		</td>
 		<td>
 			Nothing
