@@ -955,6 +955,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Mall</a>
+		</td>
+		<td>
+			Services
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Rebar</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Market</a>
 		</td>
 		<td>
@@ -1552,7 +1566,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Steel</a>
+			<a href="List-of-technologies">Rebar</a>
 		</td>
 	</tr>
 	<tr>
@@ -1623,6 +1637,20 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Subway</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Supermarket</a>
+		</td>
+		<td>
+			Services
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Standard container</a>
 		</td>
 	</tr>
 	<tr>

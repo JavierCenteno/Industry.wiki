@@ -905,7 +905,8 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
-			Nothing
+			<a href="List-of-buildings">Mall</a><br>
+			<a href="List-of-buildings">Stadium</a>
 		</td>
 	</tr>
 	<tr>
@@ -927,7 +928,6 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Stadium</a><br>
 			<a href="List-of-buildings">Steel mill</a>
 		</td>
 	</tr>
@@ -1320,10 +1320,12 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Standard container</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Steel</a>
+			<a href="List-of-technologies">Steel</a><br>
+			<a href="List-of-technologies">Torpedo</a>
 		</td>
 		<td>
-			<a href="List-of-units">Freighter</a>
+			<a href="List-of-units">Freighter</a><br>
+			<a href="List-of-buildings">Supermarket</a>
 		</td>
 	</tr>
 	<tr>
