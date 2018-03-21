@@ -1837,6 +1837,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Vivarium</a>
+		</td>
+		<td>
+			Leisure
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Hydroponics</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Watch tower</a>
 		</td>
 		<td>

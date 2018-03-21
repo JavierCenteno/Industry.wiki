@@ -742,7 +742,8 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Froth flotation</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Hydroponic farm</a>
+			<a href="List-of-buildings">Hydroponic farm</a><br>
+			<a href="List-of-buildings">Vivarium</a>
 		</td>
 	</tr>
 	<tr>
