@@ -1095,6 +1095,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Museum</a>
+		</td>
+		<td>
+			Leisure
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Newspaper</a>
 		</td>
 		<td>
