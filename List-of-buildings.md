@@ -1305,20 +1305,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-buildings">Psychology college</a>
-		</td>
-		<td>
-			Education and research
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Psychology</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-buildings">Quarry</a>
 		</td>
 		<td>
@@ -1533,6 +1519,20 @@
 		</td>
 		<td>
 			Housing
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
+			Education and research
 		</td>
 		<td>
 			None

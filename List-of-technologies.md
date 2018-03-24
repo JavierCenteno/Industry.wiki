@@ -11,6 +11,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -20,6 +23,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Clipper</a>
@@ -33,6 +39,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -42,6 +51,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -55,6 +67,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -64,6 +79,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Grenadier</a>
@@ -77,6 +95,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -86,6 +107,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -99,6 +123,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Communication tower</a>
 		</td>
 	</tr>
@@ -108,6 +135,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -121,6 +151,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -130,6 +163,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-connections">Gasoduct</a><br>
@@ -148,6 +184,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			None
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Stock market</a>
 		</td>
 	</tr>
@@ -157,6 +196,9 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 		</td>
 		<td>
 			None
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Seed bank</a>
@@ -177,6 +219,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -188,6 +233,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Octant</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -197,6 +245,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-technologies">Semi-automated loom</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -212,6 +263,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Taxonomy</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Fish farm</a>
 		</td>
 	</tr>
@@ -223,6 +277,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam pump</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Chemical plant</a>
 		</td>
 	</tr>
@@ -232,6 +289,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-technologies">Stock</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Apartments</a><br>
@@ -246,6 +306,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -255,6 +318,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-technologies">Grenade</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -269,6 +335,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -278,6 +347,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam pump</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Gunboat</a><br>
@@ -293,6 +365,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -304,6 +379,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 			<a href="List-of-technologies">Innoculation</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -313,6 +391,9 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-technologies">Electric machine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Electrical factory</a>
@@ -333,6 +414,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -342,6 +426,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -355,6 +442,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Assembly plant</a>
 		</td>
 	</tr>
@@ -366,6 +456,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Biology</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Cannery</a>
 		</td>
 	</tr>
@@ -375,6 +468,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Dynamo</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -389,6 +485,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Vaccines</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -399,6 +498,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Steam engine</a><br>
 			<a href="List-of-technologies">Voltaic pile</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Coal plant</a><br>
@@ -414,6 +516,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Chemistry</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Aircraft factory</a><br>
 			<a href="List-of-units">Research balloon</a>
 		</td>
@@ -426,6 +531,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Biology</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -435,6 +543,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Steam engine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Cruise ship</a><br>
@@ -451,6 +562,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Steam engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-connections">Railway</a><br>
 			<a href="List-of-buildings">Train station</a>
 		</td>
@@ -461,6 +575,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Trade unions</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			Nothing
@@ -474,6 +591,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Lathe</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -483,6 +603,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Biofuel plant</a><br>
@@ -497,6 +620,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Shrapnel shell</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Rifleman</a>
 		</td>
 	</tr>
@@ -506,6 +632,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Spinning mule</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -519,6 +648,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Trade unions</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Parliament</a>
 		</td>
 	</tr>
@@ -530,6 +662,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Trade unions</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -539,6 +674,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Achromat</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -553,6 +691,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Voltaic pile</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-connections">Communication line</a>
 		</td>
 	</tr>
@@ -564,6 +705,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-technologies">Chemistry</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Rubber factory</a>
 		</td>
 	</tr>
@@ -573,6 +717,9 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Chemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -593,6 +740,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -603,6 +753,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-technologies">Aquadynamics</a><br>
 			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Bus station</a><br>
@@ -620,6 +773,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Dynamo</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-connections">Power line</a><br>
 			<a href="List-of-buildings">Substation</a>
 		</td>
@@ -631,6 +787,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-technologies">Automated loom</a><br>
 			<a href="List-of-technologies">Assembly line</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -646,6 +805,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Factory farm</a>
 		</td>
 	</tr>
@@ -655,6 +817,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -670,6 +835,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Refining</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Pool</a>
 		</td>
 	</tr>
@@ -679,6 +847,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Microbiology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Crematorium</a><br>
@@ -695,6 +866,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Inheritance</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -706,6 +880,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Photography</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Movie theater</a>
 		</td>
 	</tr>
@@ -715,6 +892,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -730,6 +910,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Internal combustion</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -740,6 +923,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
 			<a href="List-of-technologies">Froth flotation</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Hydroponic farm</a><br>
@@ -754,6 +940,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Rifling</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Artillery</a>
 		</td>
 	</tr>
@@ -763,6 +952,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Socialism</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Elementary school</a><br>
@@ -778,6 +970,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Cell theory</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -791,6 +986,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Locomotive</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -800,6 +998,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Cell theory</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -814,6 +1015,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Spectroscopy</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -823,6 +1027,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -837,6 +1044,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Spectroscopy</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -847,6 +1057,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-technologies">Refining</a><br>
 			<a href="List-of-technologies">Vulcanization</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Plastic factory</a>
@@ -860,6 +1073,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Milling</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -871,8 +1087,10 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Neurobiology</a>
 		</td>
 		<td>
-			<a href="List-of-buildings">Asylum</a><br>
-			<a href="List-of-buildings">Psychology college</a>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Asylum</a>
 		</td>
 	</tr>
 	<tr>
@@ -881,6 +1099,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Socialism</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			Nothing
@@ -895,6 +1116,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Spectroscopy</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -904,6 +1128,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Mall</a><br>
@@ -918,6 +1145,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Socialism</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -927,6 +1157,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Refining</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Steel mill</a>
@@ -941,6 +1174,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Internal combustion</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Blimp</a>
 		</td>
 	</tr>
@@ -950,6 +1186,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Telegraph</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -964,6 +1203,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Rifling</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Ironclad</a><br>
 			<a href="List-of-buildings">Sea platform</a>
 		</td>
@@ -974,6 +1216,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Dam</a><br>
@@ -992,6 +1237,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-technologies">Assembly line</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1002,6 +1250,9 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-technologies">Cathode rays</a><br>
 			<a href="List-of-technologies">Spectroscopy</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1022,6 +1273,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -1032,6 +1286,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Biochemistry</a><br>
 			<a href="List-of-technologies">Microbiology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Pharmaceutical factory</a>
@@ -1047,6 +1304,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Turbine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1056,6 +1316,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Gas plant</a>
@@ -1070,6 +1333,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Epidemiology</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1080,6 +1346,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Aerodynamics</a><br>
 			<a href="List-of-technologies">Steerable airship</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Aircraft carrier</a><br>
@@ -1096,6 +1365,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Condominium</a><br>
 			<a href="List-of-buildings">Tower block</a>
 		</td>
@@ -1106,6 +1378,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Quantum mechanics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Nuclear plant</a>
@@ -1120,6 +1395,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Evolution</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1131,6 +1409,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Flight</a><br>
 			<a href="List-of-technologies">Torpedo</a><br>
 			<a href="List-of-technologies">Turbine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Jet bomber</a><br>
@@ -1147,6 +1428,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">X-ray</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1158,6 +1442,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">General relativity</a><br>
 			<a href="List-of-technologies">Optical fiber</a><br>
 			<a href="List-of-technologies">X-ray</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1173,6 +1460,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Social security</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Social sciences college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1182,6 +1472,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Desalination plant</a>
@@ -1195,6 +1488,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Phosphate fertilizer</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1205,6 +1501,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Jet engine</a><br>
 			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Airliner</a><br>
@@ -1222,6 +1521,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Telephone</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Radio station</a>
 		</td>
 	</tr>
@@ -1233,6 +1535,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Tabulating machine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1242,6 +1547,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Biochemistry</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1256,6 +1564,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Froth flotation</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1266,6 +1577,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Dynamite</a><br>
 			<a href="List-of-technologies">Plastic</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1280,6 +1594,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Rebar</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Plattenbau</a>
 		</td>
 	</tr>
@@ -1289,6 +1606,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Robotics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1302,6 +1622,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Steerable airship</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Zeppelin</a>
 		</td>
 	</tr>
@@ -1311,6 +1634,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Psychology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			Nothing
@@ -1325,6 +1651,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Torpedo</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Freighter</a><br>
 			<a href="List-of-buildings">Supermarket</a>
 		</td>
@@ -1335,6 +1664,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Machine gun</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Infantry</a>
@@ -1352,6 +1684,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Turbine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-units">Battleship</a><br>
 			<a href="List-of-units">Subchaser</a><br>
 			<a href="List-of-units">Submarine</a>
@@ -1365,6 +1700,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Monorail</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-connections">Subway line</a><br>
 			<a href="List-of-buildings">Subway station</a>
 		</td>
@@ -1375,6 +1713,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Phosphate fertilizer</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1390,6 +1731,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Typewriter</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1400,6 +1744,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		<td>
 			<a href="List-of-technologies">Internal combustion</a><br>
 			<a href="List-of-technologies">Steel</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Military factory</a>
@@ -1416,6 +1763,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-technologies">Radio</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Motel</a><br>
 			<a href="List-of-buildings">TV station</a>
 		</td>
@@ -1426,6 +1776,9 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-technologies">Alternating current</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Appliance factory</a><br>
@@ -1448,6 +1801,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -1458,6 +1814,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		<td>
 			<a href="List-of-technologies">Computer</a><br>
 			<a href="List-of-technologies">Plastic</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1472,6 +1831,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Television</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1481,6 +1843,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Submachine gun</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1500,6 +1865,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Transistor</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Arcade</a><br>
 			<a href="List-of-buildings">Computer factory</a>
 		</td>
@@ -1510,6 +1878,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Float glass</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1525,6 +1896,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Robotics</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1535,6 +1909,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		<td>
 			<a href="List-of-technologies">Genetics</a><br>
 			<a href="List-of-technologies">Molecular biology</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1548,6 +1925,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Rocket engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1557,6 +1937,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Radio</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1570,6 +1953,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Computer</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1579,6 +1965,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Subway</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1593,6 +1982,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Vulcanization</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1602,6 +1994,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">General relativity</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1616,6 +2011,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Transistor</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1626,6 +2024,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		<td>
 			<a href="List-of-technologies">Antibiotics</a><br>
 			<a href="List-of-technologies">Prosthetics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1640,6 +2041,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Plastic</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Recycling station</a><br>
 		</td>
 	</tr>
@@ -1651,6 +2055,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Jet engine</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Missile silo</a><br>
 		</td>
 	</tr>
@@ -1660,6 +2067,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 		</td>
 		<td>
 			<a href="List-of-technologies">Minimum wage</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			Nothing
@@ -1674,6 +2084,9 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">General relativity</a><br>
 			<a href="List-of-technologies">Rocket engine</a><br>
 			<a href="List-of-technologies">Submarine</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			<a href="List-of-units">Destroyer</a><br>
@@ -1696,6 +2109,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -1706,6 +2122,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		<td>
 			<a href="List-of-technologies">Organ transplants</a><br>
 			<a href="List-of-technologies">Prosthetics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1719,6 +2138,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Cybernetics</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1728,6 +2150,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Cybernetics</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1741,6 +2166,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Internet</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1752,6 +2180,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Nuclear fusion</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			<a href="List-of-buildings">Fusion plant</a>
 		</td>
 	</tr>
@@ -1761,6 +2192,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Genetic engineering</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1777,6 +2211,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Stem cells</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1788,6 +2225,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Artificial organs</a><br>
 			<a href="List-of-technologies">Artificial sapience</a><br>
 			<a href="List-of-technologies">Brain-computer interfaces</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Biology college</a>
 		</td>
 		<td>
 			Nothing
@@ -1804,6 +2244,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Rigid Airship</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1817,6 +2260,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Steel</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1826,6 +2272,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Graphene</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1840,6 +2289,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Nuclear fusion</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1850,6 +2302,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		<td>
 			<a href="List-of-technologies">Internet</a><br>
 			<a href="List-of-technologies">Nuclear fusion</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
@@ -1863,6 +2318,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Organ transplants</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1874,6 +2332,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 			<a href="List-of-technologies">Genetic engineering</a>
 		</td>
 		<td>
+			<a href="List-of-buildings">Biology college</a>
+		</td>
+		<td>
 			Nothing
 		</td>
 	</tr>
@@ -1883,6 +2344,9 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Social market</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Social sciences college</a>
 		</td>
 		<td>
 			Nothing
@@ -1903,6 +2367,9 @@ Technologies that make up the Space Era, starting by default in the year 2050.
 			Requirements
 		</th>
 		<th>
+			Researched at
+		</th>
+		<th>
 			Unlocks
 		</th>
 	</tr>
@@ -1912,6 +2379,9 @@ Technologies that make up the Space Era, starting by default in the year 2050.
 		</td>
 		<td>
 			All other technologies
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
 			Nothing
