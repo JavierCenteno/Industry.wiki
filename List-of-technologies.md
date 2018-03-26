@@ -84,7 +84,7 @@ Technologies that make up the Era of Workshops, starting by default in the year 
 			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
-			<a href="List-of-units">Grenadier</a>
+			Nothing
 		</td>
 	</tr>
 	<tr>
@@ -623,7 +623,7 @@ Technologies that make up the Contemporary era, starting by default in the year 
 			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
-			<a href="List-of-units">Rifleman</a>
+			None
 		</td>
 	</tr>
 	<tr>
@@ -760,8 +760,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 		<td>
 			<a href="List-of-buildings">Bus station</a><br>
 			<a href="List-of-connections">Highway</a><br>
-			<a href="List-of-units">Mechanized settler</a><br>
-			<a href="List-of-units">Road train</a><br>
+			<a href="List-of-units">Truck</a><br>
 			<a href="List-of-buildings">Vehicle factory</a>
 		</td>
 	</tr>
@@ -943,7 +942,7 @@ Technologies that make up the Second Industrial Revolution, starting by default 
 			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
-			<a href="List-of-units">Artillery</a>
+			None
 		</td>
 	</tr>
 	<tr>
@@ -1669,7 +1668,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-buildings">Politechnic college</a>
 		</td>
 		<td>
-			<a href="List-of-units">Infantry</a>
+			None
 		</td>
 	</tr>
 	<tr>

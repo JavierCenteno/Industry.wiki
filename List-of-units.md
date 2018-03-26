@@ -83,7 +83,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Machine gun</a>
+			None
 		</td>
 		<td>
 			None
@@ -171,7 +171,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-units">Road train</a>
+			None
 		</td>
 	</tr>
 	<tr>
@@ -346,40 +346,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Grenadier</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Grenade</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-units">Guard</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Gunboat</a>
 		</td>
 		<td>
@@ -406,7 +372,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Submachine gun</a>
+			None
 		</td>
 		<td>
 			None
@@ -482,40 +448,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Mechanized settler</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Aerodynamics</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-units">Musketeer</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-units">Rifleman</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Research balloon</a>
 		</td>
 		<td>
@@ -550,40 +482,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Rifleman</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Rifling</a>
-		</td>
-		<td>
-			<a href="List-of-units">Infantry</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-units">Road train</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Aerodynamics</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Settler</a>
 		</td>
 		<td>
@@ -596,7 +494,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-units">Mechanized settler</a>
+			None
 		</td>
 	</tr>
 	<tr>
@@ -696,6 +594,23 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Internal combustion</a>
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Truck</a>
+		</td>
+		<td>
+			Land
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-technologies">Aerodynamics</a>
 		</td>
 		<td>
 			None
