@@ -142,23 +142,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Cannoneer</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-units">Artillery</a>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Caravan</a>
 		</td>
 		<td>
@@ -189,6 +172,23 @@
 		</td>
 		<td>
 			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-units">Cavalry</a>
+		</td>
+		<td>
+			Land
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			<a href="List-of-units">Tank</a>
 		</td>
 	</tr>
 	<tr>
@@ -427,23 +427,6 @@
 		</td>
 		<td>
 			None
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="List-of-units">Lancer</a>
-		</td>
-		<td>
-			Land
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-units">Tank</a>
 		</td>
 	</tr>
 	<tr>
