@@ -1687,7 +1687,6 @@ Technologies that make up the Great Depression, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Battleship</a><br>
-			<a href="List-of-units">Subchaser</a><br>
 			<a href="List-of-units">Submarine</a>
 		</td>
 	</tr>

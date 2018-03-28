@@ -516,23 +516,6 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="List-of-units">Subchaser</a>
-		</td>
-		<td>
-			Water
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-			<a href="List-of-technologies">Submarine</a>
-		</td>
-		<td>
-			None
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="List-of-units">Submarine</a>
 		</td>
 		<td>
