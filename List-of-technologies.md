@@ -549,7 +549,6 @@ Technologies that make up the Contemporary era, starting by default in the year 
 		</td>
 		<td>
 			<a href="List-of-units">Cruise ship</a><br>
-			<a href="List-of-units">Research vessel</a><br>
 			<a href="List-of-buildings">Rig</a><br>
 			<a href="List-of-units">Tanker</a>
 		</td>
@@ -1508,6 +1507,7 @@ Technologies that make up the Great Depression, starting by default in the year 
 			<a href="List-of-units">Airliner</a><br>
 			<a href="List-of-buildings">Airport</a><br>
 			<a href="List-of-units">Cargo plane</a><br>
+			<a href="List-of-units">Research vessel</a><br>
 			<a href="List-of-buildings">Weather station</a>
 		</td>
 	</tr>

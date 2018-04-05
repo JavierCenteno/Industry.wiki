@@ -457,7 +457,7 @@
 			None
 		</td>
 		<td>
-			<a href="List-of-technologies">Internal combustion</a>
+			<a href="List-of-technologies">Radar</a>
 		</td>
 		<td>
 			None
