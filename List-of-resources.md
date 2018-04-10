@@ -134,19 +134,6 @@
 	</tr>
 	<tr>
 		<td>
-			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/asphalt.64.png?raw=true.jpg" alt="Asphalt">
-		</td>
-		<td>
-			<a href="List-of-resources">Asphalt</a>
-		</td>
-		<td>
-			None
-		</td>
-		<td>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<img src="https://github.com/JavierCenteno/Industry/blob/master/data/graphic/resource/barleygrain.64.png?raw=true.jpg" alt="Barley grain">
 		</td>
 		<td>
