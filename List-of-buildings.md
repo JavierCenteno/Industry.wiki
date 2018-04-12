@@ -381,6 +381,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Chalet</a>
+		</td>
+		<td>
+			Housing
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Chemical plant</a>
 		</td>
 		<td>
@@ -965,6 +979,20 @@
 		</td>
 		<td>
 			<a href="List-of-technologies">Rebar</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Mansion</a>
+		</td>
+		<td>
+			Housing
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
 		</td>
 	</tr>
 	<tr>
