@@ -2092,6 +2092,20 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-units">Spacecraft carrier</a>
 		</td>
 	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Touchscreen</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Computer</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
+			Nothing
+		</td>
+	</tr>
 </table>
 
 ## Information Era
@@ -2148,6 +2162,7 @@ Technologies that make up the Information Era, starting by default in the year 2
 		</td>
 		<td>
 			<a href="List-of-technologies">Cybernetics</a>
+			<a href="List-of-technologies">Touchscreen</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Biology college</a>
