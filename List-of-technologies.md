@@ -1962,7 +1962,8 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-technologies">Maglev</a>
 		</td>
 		<td>
-			<a href="List-of-technologies">Subway</a>
+			<a href="List-of-technologies">Subway</a><br>
+			<a href="List-of-technologies">Superconductivity</a>
 		</td>
 		<td>
 			<a href="List-of-buildings">Politechnic college</a>
@@ -2090,6 +2091,20 @@ Technologies that make up the Digital Era, starting by default in the year 1950.
 			<a href="List-of-units">Destroyer</a><br>
 			<a href="List-of-buildings">Space program</a><br>
 			<a href="List-of-units">Spacecraft carrier</a>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-technologies">Superconductivity</a>
+		</td>
+		<td>
+			<a href="List-of-technologies">Transistor</a>
+		</td>
+		<td>
+			<a href="List-of-buildings">Politechnic college</a>
+		</td>
+		<td>
+			Nothing
 		</td>
 	</tr>
 	<tr>
