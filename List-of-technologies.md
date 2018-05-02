@@ -295,6 +295,7 @@ Technologies that make up the First Industrial Revolution, starting by default i
 		</td>
 		<td>
 			<a href="List-of-buildings">Apartments</a><br>
+			<a href="List-of-buildings">Hotel</a><br>
 			<a href="List-of-buildings">Tenement</a>
 		</td>
 	</tr>

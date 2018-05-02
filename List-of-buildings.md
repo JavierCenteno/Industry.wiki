@@ -894,7 +894,7 @@
 			None
 		</td>
 		<td>
-			None
+			<a href="List-of-technologies">Condominium</a>
 		</td>
 	</tr>
 	<tr>
@@ -931,6 +931,20 @@
 		</td>
 		<td>
 			Native
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="List-of-buildings">Inn</a>
+		</td>
+		<td>
+			Housing
 		</td>
 		<td>
 			None
