@@ -563,6 +563,20 @@
 	</tr>
 	<tr>
 		<td>
+			<a href="List-of-buildings">Creamery</a>
+		</td>
+		<td>
+			Light industry
+		</td>
+		<td>
+			None
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="List-of-buildings">Crematorium</a>
 		</td>
 		<td>
