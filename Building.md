@@ -1,1 +1,0 @@
-Buildings represent immobile elements of a map that have workers and fulfill a task.

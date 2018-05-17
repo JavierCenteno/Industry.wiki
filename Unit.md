@@ -1,1 +1,0 @@
-Units represent moving elements of a map that can be controlled by a player.
